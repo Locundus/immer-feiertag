@@ -1,0 +1,357 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Christentum
+X-WR-CALNAME:Feste: Christentum
+DESCRIPTION:Christentum: Feste und Gedenktage 2027 mit Erklärungen in den 
+ Notizen.
+X-WR-CALDESC:Christentum: Feste und Gedenktage 2027 mit Erklärungen in den
+  Notizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#B388FF
+BEGIN:VEVENT
+UID:epiphanias-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=de:Heilige Drei Könige (Epiphanias)
+DESCRIPTION;LANGUAGE=de:Die Bibel erzählt von Sterndeutern\, die einem Ste
+ rn zum neugeborenen Jesus folgen. Dass es drei Könige waren\, ist später
+ e Überlieferung. Sternsinger ziehen von Haus zu Haus\, sammeln für Kinde
+ r in Not und schreiben mit Kreide einen Segen über die Tür: 20*C+M+B*27.
+  Die Buchstaben stehen für Christus mansionem benedicat\, Christus segne 
+ dieses Haus.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kale
+ nder 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aschermittwoch-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY;LANGUAGE=de:Aschermittwoch
+DESCRIPTION;LANGUAGE=de:Nach dem Karneval beginnt die Fastenzeit. In kathol
+ ischen Gottesdiensten zeichnet der Priester ein Aschekreuz auf die Stirn o
+ der streut Asche aufs Haupt\, als Erinnerung an die eigene Vergänglichkei
+ t. Bis Ostern verzichten viele auf Fleisch\, Alkohol oder andere Gewohnhei
+ ten. Die 40 Tage zählen ohne die Sonntage.\n\nDatum geprüft mit: Wikiped
+ ia\, Date of Easter\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:palmsonntag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY;LANGUAGE=de:Palmsonntag
+DESCRIPTION;LANGUAGE=de:Mit diesem Sonntag beginnt die Karwoche. Jesus zog 
+ nach den Evangelien auf einem Esel in Jerusalem ein\, und die Menge begrü
+ ßte ihn mit Palmzweigen. Hierzulande nimmt man oft Buchsbaum oder Weidenk
+ ätzchen\, die gesegnet und zu Hause aufgehängt werden.\n\nDatum geprüft
+  mit: Wikipedia\, Date of Easter
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:gruendonnerstag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY;LANGUAGE=de:Gründonnerstag
+DESCRIPTION;LANGUAGE=de:Der Tag erinnert an das letzte Abendmahl Jesu mit s
+ einen Jüngern. Nach dem Johannesevangelium wusch er ihnen dabei die Füß
+ e\, was manche Gemeinden bis heute nachvollziehen. In katholischen Kirchen
+  schweigen danach die Glocken bis zur Osternacht. Der Name kommt vermutlic
+ h nicht von der Farbe\, sicher geklärt ist er nicht.\n\nDatum geprüft mi
+ t: Wikipedia\, Date of Easter\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:karfreitag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY;LANGUAGE=de:Karfreitag
+DESCRIPTION;LANGUAGE=de:Christen gedenken der Kreuzigung Jesu. Altäre sind
+  schmucklos\, die Orgel schweigt vielerorts\, und viele essen kein Fleisch
+ . Der erste Teil des Namens stammt vom althochdeutschen Wort für Klage\, 
+ Kara. In Deutschland ist es ein stiller Feiertag.\n\nDatum geprüft mit: W
+ ikipedia\, Date of Easter\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ostern-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270330
+SUMMARY;LANGUAGE=de:Ostern
+DESCRIPTION;LANGUAGE=de:Das wichtigste Fest der Christenheit: Jesus ist nac
+ h christlichem Glauben von den Toten auferstanden. In der Osternacht wird 
+ aus dem Dunkel heraus eine Kerze entzündet und das Licht weitergegeben. E
+ ier stehen für neues Leben\, Osterfeuer und Hase kommen aus dem Brauchtum
+ . Der Termin ist der Sonntag nach dem ersten Frühlingsvollmond nach kirch
+ licher Rechnung.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt
+  Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:christi-himmelfahrt-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY;LANGUAGE=de:Christi Himmelfahrt
+DESCRIPTION;LANGUAGE=de:Am 40. Tag der Osterzeit kehrte Jesus nach biblisch
+ er Erzählung zu Gott zurück. Katholische Gemeinden ziehen betend durch d
+ ie Felder\, evangelische feiern den Gottesdienst gern im Freien. Dass am s
+ elben Tag Vatertag gefeiert wird\, ist eine weltliche Gewohnheit in Deutsc
+ hland.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmund\
+ , Interkultureller Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pfingsten-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270518
+SUMMARY;LANGUAGE=de:Pfingsten
+DESCRIPTION;LANGUAGE=de:Fünfzig Tage nach Ostern\, den Ostersonntag mitgez
+ ählt\, kam nach der Apostelgeschichte der Heilige Geist über die Jünger
+ \, sodass Menschen vieler Sprachen sie verstanden. Pfingsten gilt deshalb 
+ als Geburtstag der Kirche. Taube und Feuerzungen sind die typischen Bilder
+  dafür.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmun
+ d\, Interkultureller Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:fronleichnam-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY;LANGUAGE=de:Fronleichnam
+DESCRIPTION;LANGUAGE=de:Ein katholisches Fest: Eine geweihte Hostie\, für 
+ Gläubige der Leib Christi\, wird in einer kostbaren Monstranz durch die S
+ traßen getragen. Mancherorts liegen Teppiche aus Blüten auf dem Weg. Das
+  Wort stammt aus dem Mittelhochdeutschen und bedeutet Leib des Herrn.\n\nD
+ atum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmund\, Interkult
+ ureller Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mariae-himmelfahrt-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY;LANGUAGE=de:Mariä Himmelfahrt
+DESCRIPTION;LANGUAGE=de:Katholiken feiern\, dass Maria mit Leib und Seele i
+ n den Himmel aufgenommen wurde. Zum Tag gehören Sträuße aus Heilkräute
+ rn\, die in der Kirche gesegnet werden und das Haus schützen sollen. In v
+ ielen Ländern Südeuropas ist es das große Sommerfest.\n\nDatum geprüft
+  mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Dive
+ rsity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:erntedank-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY;LANGUAGE=de:Erntedankfest
+DESCRIPTION;LANGUAGE=de:Vor dem Altar liegen Brot\, Obst\, Gemüse und Ähr
+ en. Gemeinden danken für die Ernte und geben die Gaben danach oft an Tafe
+ ln oder Hilfseinrichtungen weiter. In Deutschland ist der erste Sonntag im
+  Oktober üblich.\n\nZum Datum: Einzelne Gemeinden wählen einen anderen S
+ onntag.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 
+ 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:reformationstag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY;LANGUAGE=de:Reformationstag
+DESCRIPTION;LANGUAGE=de:Am 31. Oktober 1517 machte Martin Luther seine 95 T
+ hesen gegen den Ablasshandel bekannt. Ob er sie wirklich an die Tür der W
+ ittenberger Schlosskirche schlug\, ist umstritten. Evangelische Christen e
+ rinnern an den Beginn der Reformation\, die Kirche\, Sprache und Politik i
+ n Europa verändert hat.\n\nDatum geprüft mit: Stadt Dortmund\, Interkult
+ ureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:allerheiligen-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY;LANGUAGE=de:Allerheiligen
+DESCRIPTION;LANGUAGE=de:Katholiken gedenken aller Heiligen\, auch der unbek
+ annten. Viele Familien besuchen schon an diesem Tag die Gräber\, schmück
+ en sie mit Gestecken und zünden rote Grablichter an. In mehreren Bundesl
+ ändern ist es ein stiller Feiertag.\n\nDatum geprüft mit: Stadt Dortmund
+ \, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:allerseelen-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY;LANGUAGE=de:Allerseelen
+DESCRIPTION;LANGUAGE=de:Am Tag nach Allerheiligen betet die katholische Kir
+ che für die Verstorbenen. Gräber werden gesegnet\, Namen der Toten des J
+ ahres verlesen. In manchen Gegenden backt man Seelen oder Seelenzöpfe\, d
+ ie früher an Kinder und Arme verschenkt wurden.\n\nDatum geprüft mit: St
+ adt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Ka
+ lender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:buss-und-bettag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY;LANGUAGE=de:Buß- und Bettag
+DESCRIPTION;LANGUAGE=de:Ein evangelischer Tag zum Innehalten: Was ist schie
+ fgelaufen\, persönlich und in der Gesellschaft\, und was lässt sich änd
+ ern? Er liegt elf Tage vor dem ersten Advent. Gesetzlicher Feiertag ist er
+  nur noch in Sachsen\, seit er 1995 anderswo zugunsten der Pflegeversicher
+ ung gestrichen wurde.\n\nDatum geprüft mit: Stadt Dortmund\, Interkulture
+ ller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:erster-advent-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY;LANGUAGE=de:Erster Advent
+DESCRIPTION;LANGUAGE=de:Advent heißt Ankunft. Mit dem vierten Sonntag vor 
+ Weihnachten beginnen das neue Kirchenjahr und die Vorbereitung auf das Fes
+ t. Am Kranz brennt die erste von vier Kerzen. Der Adventskranz geht auf de
+ n Hamburger Theologen Johann Hinrich Wichern zurück\, der ihn 1839 für K
+ inder in Not aufhängte.\n\nDatum geprüft mit: Stadt Dortmund\, Interkult
+ ureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:nikolaus-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY;LANGUAGE=de:Nikolaustag
+DESCRIPTION;LANGUAGE=de:Nikolaus war im 4. Jahrhundert Bischof von Myra in 
+ der heutigen Türkei. Legenden erzählen\, wie er heimlich Armen half\, et
+ wa mit Gold für drei Schwestern ohne Mitgift. Deshalb stellen Kinder am V
+ orabend Schuhe oder Stiefel vor die Tür und finden morgens Nüsse\, Manda
+ rinen und Süßes darin.\n\nDatum geprüft mit: Stadt Dortmund\, Interkult
+ ureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachten-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271227
+SUMMARY;LANGUAGE=de:Weihnachten
+DESCRIPTION;LANGUAGE=de:Christen feiern die Geburt Jesu in Bethlehem. In De
+ utschland liegt der Schwerpunkt auf dem Heiligabend am 24. Dezember mit Kr
+ ippenspiel oder Christmette\, Baum und Bescherung\, in anderen Ländern au
+ f dem Morgen des 25. Das tatsächliche Geburtsdatum ist unbekannt\, der De
+ zembertermin ist seit dem 4. Jahrhundert belegt.\n\nDatum geprüft mit: St
+ adt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Ka
+ lender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

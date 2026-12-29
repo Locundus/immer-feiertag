@@ -1,0 +1,287 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Judentum
+X-WR-CALNAME:Feste: Judentum
+DESCRIPTION:Judentum: Feste und Gedenktage 2027 mit Erklärungen in den Not
+ izen.
+X-WR-CALDESC:Judentum: Feste und Gedenktage 2027 mit Erklärungen in den No
+ tizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#5B8CFF
+BEGIN:VEVENT
+UID:tu-bischwat-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY;LANGUAGE=de:Tu biSchwat
+DESCRIPTION;LANGUAGE=de:Das Neujahr der Bäume. In Israel blühen um diese 
+ Zeit die ersten Mandelbäume. Man isst Früchte\, besonders solche aus der
+  Bibel wie Feigen\, Datteln\, Trauben und Granatäpfel\, und pflanzt Bäum
+ e. Heute denken viele an diesem Tag auch über den Schutz der Umwelt nach.
+ \n\nZum Datum: Beginnt am Abend davor: Freitag\, 22. Januar\, mit Sonnenun
+ tergang.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt 
+ Köln\, Diversity-Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:purim-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY;LANGUAGE=de:Purim
+DESCRIPTION;LANGUAGE=de:Laut und ausgelassen: Im Buch Ester rettet die jüd
+ ische Königin ihr Volk vor den Mordplänen des Ministers Haman. In der Sy
+ nagoge wird die Geschichte vorgelesen\, und sobald Hamans Name fällt\, ma
+ chen alle Krach. Dazu gehören Verkleidungen\, Geschenke mit Essen\, Gaben
+  an Arme und dreieckiges Gebäck namens Hamantaschen.\n\nZum Datum: Beginn
+ t am Abend davor: Montag\, 22. März\, mit Sonnenuntergang. In Jerusalem w
+ ird einen Tag später gefeiert.\n\nDatum geprüft mit: Hebcal\, jüdische 
+ Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pessach-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270430
+SUMMARY;LANGUAGE=de:Pessach
+DESCRIPTION;LANGUAGE=de:Pessach erzählt vom Auszug aus der Sklaverei in Ä
+ gypten. Am Sederabend sitzt die Familie um einen Teller mit symbolischen S
+ peisen\, liest die Haggada und lässt das jüngste Kind vier Fragen stelle
+ n. Weil es beim Aufbruch keine Zeit gab\, den Teig gehen zu lassen\, isst 
+ man die ganze Woche ungesäuertes Brot\, Matze\, und meidet alles Gesäuer
+ te.\n\nZum Datum: Beginnt am Abend davor: Mittwoch\, 21. April\, mit Sonne
+ nuntergang. In Israel und in vielen liberalen Gemeinden dauert das Fest ei
+ nen Tag kürzer\, bis zum 28. April.\n\nDatum geprüft mit: Hebcal\, jüdi
+ sche Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jom-haschoa-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY;LANGUAGE=de:Jom haScho’a
+DESCRIPTION;LANGUAGE=de:Gedenktag für die sechs Millionen Jüdinnen und Ju
+ den\, die im Nationalsozialismus ermordet wurden\, und für den jüdischen
+  Widerstand. In Israel stehen beim Klang der Sirenen Verkehr und Alltag f
+ ür zwei Minuten still. Gemeinden weltweit zünden Kerzen an und lesen Nam
+ en vor. Kein Festtag\, sondern ein stilles Erinnern.\n\nZum Datum: Beginnt
+  am Abend davor: Montag\, 3. Mai\, mit Sonnenuntergang.\n\nDatum geprüft 
+ mit: Hebcal\, jüdische Feiertage 2027\; Stadt Köln\, Diversity-Kalender 
+ 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:lag-baomer-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY;LANGUAGE=de:Lag baOmer
+DESCRIPTION;LANGUAGE=de:Zwischen Pessach und Schawuot werden 49 Tage gezäh
+ lt\, die in vielen Gemeinden als ernste Zeit gelten. Der 33. Tag ist die A
+ usnahme: Es gibt Lagerfeuer\, Musik\, Ausflüge und viele Hochzeiten. Übe
+ rlieferungen verbinden ihn mit dem Ende einer Seuche unter den Schülern d
+ es Rabbi Akiva und mit Rabbi Schimon bar Jochai.\n\nZum Datum: Beginnt am 
+ Abend davor: Montag\, 24. Mai\, mit Sonnenuntergang.\n\nDatum geprüft mit
+ : Hebcal\, jüdische Feiertage 2027\; Stadt Köln\, Diversity-Kalender 202
+ 7
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:schawuot-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270613
+SUMMARY;LANGUAGE=de:Schawuot
+DESCRIPTION;LANGUAGE=de:Sieben Wochen nach Pessach feiert das Judentum\, da
+ ss Israel am Sinai die Tora erhielt. Manche lernen die ganze Nacht hindurc
+ h. Synagogen werden mit Grün geschmückt\, gelesen wird das Buch Rut\, un
+ d auf dem Tisch stehen gern Milchspeisen wie Käsekuchen. Zugleich ist es 
+ ein altes Erntefest.\n\nZum Datum: Beginnt am Abend davor: Donnerstag\, 10
+ . Juni\, mit Sonnenuntergang. In Israel und in vielen liberalen Gemeinden 
+ nur am 11. Juni.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\
+ ; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:tischa-beaw-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY;LANGUAGE=de:Tischa beAw
+DESCRIPTION;LANGUAGE=de:Der traurigste Tag im jüdischen Jahr erinnert an d
+ ie Zerstörung des Ersten und des Zweiten Tempels in Jerusalem und an weit
+ ere Katastrophen der jüdischen Geschichte. Gläubige fasten rund 25 Stund
+ en\, sitzen auf dem Boden oder auf niedrigen Hockern und hören die Klagel
+ ieder. Festgrüße sind unpassend.\n\nZum Datum: Beginnt am Abend davor: M
+ ittwoch\, 11. August\, mit Sonnenuntergang.\n\nDatum geprüft mit: Hebcal\
+ , jüdische Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender 20
+ 27
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rosch-haschana-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY;LANGUAGE=de:Rosch ha-Schana\, Neujahr 5788
+DESCRIPTION;LANGUAGE=de:Das jüdische Neujahr ist festlich und nachdenklich
+  zugleich. In der Synagoge erklingt das Schofar\, ein Widderhorn\, das auf
+ rütteln soll. Zu Hause taucht man Apfelstücke in Honig und wünscht sich
+  Schana towa\, ein gutes Jahr. Es beginnen zehn Tage\, in denen man das ei
+ gene Verhalten prüft und andere um Verzeihung bittet.\n\nZum Datum: Begin
+ nt am Abend davor: Freitag\, 1. Oktober\, mit Sonnenuntergang.\n\nDatum ge
+ prüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt Dortmund\, Interkult
+ ureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jom-kippur-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY;LANGUAGE=de:Jom Kippur
+DESCRIPTION;LANGUAGE=de:Der Versöhnungstag ist der heiligste Tag des jüdi
+ schen Jahres. Rund 25 Stunden lang wird weder gegessen noch getrunken\, vi
+ ele verbringen den Tag in der Synagoge und tragen Weiß. Am Abend zuvor er
+ öffnet das Gebet Kol Nidre\, am Ende steht ein langer Ton des Schofars. I
+ n Israel sind die Straßen fast leer.\n\nZum Datum: Beginnt am Abend davor
+ : Sonntag\, 10. Oktober\, mit Sonnenuntergang.\n\nDatum geprüft mit: Hebc
+ al\, jüdische Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender
+  2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sukkot-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271023
+SUMMARY;LANGUAGE=de:Sukkot\, Laubhüttenfest
+DESCRIPTION;LANGUAGE=de:Eine Woche lang isst man in einer selbst gebauten H
+ ütte\, manche schlafen auch darin. Durch das Dach aus Zweigen soll man di
+ e Sterne sehen können. Die Hütte erinnert an die Wanderung durch die Wü
+ ste und daran\, wie wenig selbstverständlich ein festes Dach ist. Zum Geb
+ et gehört ein Strauß aus Palmzweig\, Myrte und Weide\, dazu die Zitrusfr
+ ucht Etrog.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 15. Oktober\, 
+ mit Sonnenuntergang.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2
+ 027\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:schemini-azeret-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY;LANGUAGE=de:Schemini Azeret
+DESCRIPTION;LANGUAGE=de:Direkt nach Sukkot folgt ein eigener Feiertag\, wö
+ rtlich die Versammlung am achten Tag. Von nun an bittet man im Gebet um Re
+ gen für das Land Israel. In vielen Gemeinden gehört auch das Totengedenk
+ en Jiskor dazu.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 22. Oktobe
+ r\, mit Sonnenuntergang. In Israel fällt dieser Tag mit Simchat Tora zusa
+ mmen.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt Kö
+ ln\, Diversity-Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:simchat-tora-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY;LANGUAGE=de:Simchat Tora
+DESCRIPTION;LANGUAGE=de:Die Lesung der fünf Bücher Mose ist einmal durch 
+ und beginnt sofort von vorn. Aus Freude darüber werden die Torarollen sin
+ gend und tanzend durch die Synagoge getragen. Kinder laufen mit Fähnchen 
+ mit und bekommen Süßigkeiten.\n\nZum Datum: Beginnt am Abend davor: Sams
+ tag\, 23. Oktober\, mit Sonnenuntergang. In Israel und in vielen liberalen
+  Gemeinden bereits am 23. Oktober.\n\nDatum geprüft mit: Hebcal\, jüdisc
+ he Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:chanukka-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20280102
+SUMMARY;LANGUAGE=de:Chanukka
+DESCRIPTION;LANGUAGE=de:Acht Abende lang brennt am Leuchter jeweils ein Lic
+ ht mehr. Nach der Befreiung des Tempels in Jerusalem im 2. Jahrhundert vor
+  Christus soll geweihtes Öl für einen Tag acht Tage gereicht haben. Daru
+ m gibt es in Öl Gebackenes wie Latkes und Krapfen. Kinder spielen mit dem
+  Kreisel Dreidel. Mit Weihnachten hat das Fest nichts zu tun\, 2027 fällt
+  nur beides zusammen.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 24. 
+ Dezember\, mit Sonnenuntergang. Die erste Kerze brennt am Abend des 24. De
+ zember.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt D
+ ortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Jainismus
+X-WR-CALNAME:Feste: Jainismus
+DESCRIPTION:Jainismus: Feste und Gedenktage 2027 mit Erklärungen in den No
+ tizen.
+X-WR-CALDESC:Jainismus: Feste und Gedenktage 2027 mit Erklärungen in den N
+ otizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#8FD400
+BEGIN:VEVENT
+UID:mahavir-jayanti-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY;LANGUAGE=de:Mahavir Jayanti
+DESCRIPTION;LANGUAGE=de:Jains feiern die Geburt Mahaviras\, des 24. und let
+ zten Tirthankara\, eines Wegbereiters aus dem Leiden. Er lehrte\, keinem L
+ ebewesen zu schaden. Seine Bildnisse werden in Umzügen getragen und gewas
+ chen. Viele spenden\, kaufen Schlachttiere frei oder unterstützen Tierhei
+ me.\n\nZum Datum: Manche Kalender nennen den 18. April.\n\nDatum geprüft 
+ mit: Drik Panchang\, Jain-Kalender 2027
+CATEGORIES:Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-purnima-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY;LANGUAGE=de:Guru Purnima
+DESCRIPTION;LANGUAGE=de:An diesem Vollmond danken Menschen ihren Lehrerinne
+ n und Lehrern\, geistlichen wie weltlichen. Hindus denken besonders an Vya
+ sa\, dem das Epos Mahabharata zugeschrieben wird. Üblich sind Besuche\, B
+ lumen und das gemeinsame Nachdenken darüber\, was man von anderen gelernt
+  hat.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi
+ )\; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus,Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:paryushana-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270905
+SUMMARY;LANGUAGE=de:Paryushana
+DESCRIPTION;LANGUAGE=de:Acht Tage Einkehr: Viele Jains fasten ganz oder tei
+ lweise\, manche trinken nur abgekochtes Wasser. Sie meditieren und hören 
+ Lesungen aus den heiligen Schriften. Es geht darum\, innezuhalten und weni
+ ger Schaden anzurichten\, in Taten\, Worten und Gedanken.\n\nZum Datum: Ei
+ ngetragen ist der Termin der Shvetambara-Tradition\, je nach Kalender eine
+ n Tag früher. Digambaras begehen im Anschluss eine zehntägige Zeit.\n\nD
+ atum geprüft mit: Drik Panchang\, Jain-Kalender 2027
+CATEGORIES:Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:samvatsari-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY;LANGUAGE=de:Samvatsari\, Tag der Vergebung
+DESCRIPTION;LANGUAGE=de:Am letzten Tag von Paryushana bitten Jains Familie\
+ , Freunde und Kollegen um Verzeihung\, auch für Verletzungen\, von denen 
+ sie nichts wissen. Der Satz dazu lautet Micchami Dukkadam\, etwa: Möge da
+ s Schlechte\, das ich getan habe\, vergebens sein. Heute kommt er oft auch
+  per Nachricht aufs Telefon.\n\nZum Datum: Einzelne Kalender nennen den 3.
+  September.\n\nDatum geprüft mit: Drik Panchang\, Jain-Kalender 2027
+CATEGORIES:Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mahavira-nirvana-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY;LANGUAGE=de:Diwali der Jains (Nirvana Mahaviras)
+DESCRIPTION;LANGUAGE=de:Zur selben Zeit\, zu der Hindus Diwali feiern\, eri
+ nnern Jains an Mahaviras Tod und seine endgültige Befreiung. Der Überlie
+ ferung nach zündeten Fürsten damals Lampen an\, weil das Licht der Erken
+ ntnis erloschen war. Viele fasten\, beten und verzichten bewusst auf Feuer
+ werk\, das Tiere gefährdet.\n\nZum Datum: Folgt dem Diwali-Termin. Für B
+ erlin fällt Diwali rechnerisch auf den 28. Oktober.\n\nDatum geprüft mit
+ : Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 
+ 2027 (Berlin)
+CATEGORIES:Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

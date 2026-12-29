@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Bahá’í
+X-WR-CALNAME:Feste: Bahá’í
+DESCRIPTION:Bahá’í: Feste und Gedenktage 2027 mit Erklärungen in den N
+ otizen.
+X-WR-CALDESC:Bahá’í: Feste und Gedenktage 2027 mit Erklärungen in den 
+ Notizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#B3C22A
+BEGIN:VEVENT
+UID:bahai-naw-ruz-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY;LANGUAGE=de:Naw-Rúz\, Neujahr der Bahá’í
+DESCRIPTION;LANGUAGE=de:Mit der Tagundnachtgleiche beginnt das Jahr 184 der
+  Bahá’í-Zeitrechnung. Zugleich endet eine 19-tägige Fastenzeit\, daru
+ m gehört ein gemeinsames Essen dazu. Das Fest geht auf das altpersische N
+ ouruz zurück\, denn die Religion entstand im 19. Jahrhundert im Iran. Fes
+ te Rituale gibt es kaum\, jede Gemeinde gestaltet den Tag selbst.\n\nZum D
+ atum: Beginnt am Abend davor: Samstag\, 20. März\, mit Sonnenuntergang.\n
+ \nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 2027\; bahai.or
+ g\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ridvan-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270503
+SUMMARY;LANGUAGE=de:Riḍván-Fest
+DESCRIPTION;LANGUAGE=de:1863 verkündete Bahá’u’lláh in einem Garten 
+ bei Bagdad\, dass er der von Gott Verheißene sei. Der Garten bekam den Na
+ men Riḍván\, Paradies. Zwölf Tage lang wird daran erinnert\, am ersten
+ \, neunten und zwölften Tag ruht die Arbeit. In dieser Zeit wählen die G
+ emeinden auch ihre örtlichen Räte.\n\nZum Datum: Beginnt am Abend davor:
+  Dienstag\, 20. April\, mit Sonnenuntergang.\n\nDatum geprüft mit: Bahá'
+ í-Gemeinde Kanada\, Feiertage 2027\; bahai.org\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:erklaerung-bab-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY;LANGUAGE=de:Erklärung des Báb
+DESCRIPTION;LANGUAGE=de:Am Abend des 22. Mai 1844 erklärte ein junger Kauf
+ mann in Schiras einem Suchenden\, dass mit ihm eine neue Zeit beginne. Er 
+ nannte sich Báb\, das Tor. Für Bahá’í ist dieser Abend der Anfang ih
+ rer Religion. Gemeinden erinnern daran nach Sonnenuntergang mit Gebeten un
+ d Erzählungen.\n\nZum Datum: Beginnt am Abend davor: Sonntag\, 23. Mai\, 
+ mit Sonnenuntergang.\n\nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Fei
+ ertage 2027\; bahai.org\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:hinscheiden-bahaullah-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY;LANGUAGE=de:Hinscheiden Bahá’u’lláhs
+DESCRIPTION;LANGUAGE=de:Bahá’u’lláh\, der Stifter der Religion\, star
+ b 1892 bei Akko im heutigen Israel\, nach Jahrzehnten in Gefangenschaft un
+ d Verbannung. Gläubige versammeln sich in den frühen Morgenstunden zum G
+ edenken. Seine Grabstätte in Bahdschí ist für sie der heiligste Ort der
+  Welt.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 28. Mai\, mit Sonne
+ nuntergang.\n\nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 20
+ 27\; bahai.org\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:martyrium-bab-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY;LANGUAGE=de:Märtyrertod des Báb
+DESCRIPTION;LANGUAGE=de:Der Báb wurde 1850 in Täbris wegen seiner Lehre 
+ öffentlich erschossen\, er war erst 30 Jahre alt. Bahá’í gedenken sei
+ ner gegen Mittag\, der Stunde der Hinrichtung\, mit Gebeten. Sein Schrein 
+ mit der goldenen Kuppel steht heute in Haifa.\n\nZum Datum: Beginnt am Abe
+ nd davor: Freitag\, 9. Juli\, mit Sonnenuntergang.\n\nDatum geprüft mit: 
+ Bahá'í-Gemeinde Kanada\, Feiertage 2027\; bahai.org\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:geburt-bab-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY;LANGUAGE=de:Geburt des Báb
+DESCRIPTION;LANGUAGE=de:Der Báb kam 1819 in Schiras zur Welt. Er kündigte
+  einen weiteren Boten Gottes an\, den Bahá’í in Bahá’u’lláh erke
+ nnen. Weil beide Geburtstage nach dem Mondkalender aufeinander folgen\, fe
+ iert man sie als Zwillingsfest\, mit Musik\, Essen und Gästen.\n\nZum Dat
+ um: Beginnt am Abend davor: Freitag\, 29. Oktober\, mit Sonnenuntergang.\n
+ \nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 2027\; bahai.or
+ g\, Kalender\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:geburt-bahaullah-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY;LANGUAGE=de:Geburt Bahá’u’lláhs
+DESCRIPTION;LANGUAGE=de:Der zweite Tag des Zwillingsfestes gilt Bahá’u
+ ’lláh\, geboren 1817 in Teheran. Er lehrte die Einheit der Menschheit\,
+  die Gleichberechtigung von Mann und Frau und den gemeinsamen Ursprung all
+ er Religionen. Viele Gemeinden laden Freunde und Nachbarn ein.\n\nZum Datu
+ m: Beginnt am Abend davor: Samstag\, 30. Oktober\, mit Sonnenuntergang.\n\
+ nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 2027\; bahai.org
+ \, Kalender\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

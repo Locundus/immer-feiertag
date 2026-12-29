@@ -1,0 +1,416 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Hinduismus
+X-WR-CALNAME:Feste: Hinduismus
+DESCRIPTION:Hinduismus: Feste und Gedenktage 2027 mit Erklärungen in den N
+ otizen.
+X-WR-CALDESC:Hinduismus: Feste und Gedenktage 2027 mit Erklärungen in den 
+ Notizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#FF7A00
+BEGIN:VEVENT
+UID:makar-sankranti-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY;LANGUAGE=de:Makar Sankranti und Pongal
+DESCRIPTION;LANGUAGE=de:Die Sonne tritt nach indischer Rechnung in das Zeic
+ hen Steinbock\, die Tage werden spürbar länger. Im Norden lässt man Dra
+ chen steigen und verschenkt Süßes aus Sesam und Rohzucker. In Tamil Nadu
+  heißt das Erntefest Pongal: Frischer Reis kocht mit Milch auf\, bis er 
+ über den Topfrand quillt\, als Zeichen für Fülle.\n\nZum Datum: Manche 
+ Kalender nennen den 14. Januar. In Tamil Nadu dauert Pongal mehrere Tage.\
+ n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; St
+ adt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vasant-panchami-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY;LANGUAGE=de:Vasant Panchami
+DESCRIPTION;LANGUAGE=de:Der Tag kündigt den Frühling an und gehört Saras
+ wati\, der Göttin von Wissen\, Musik und Sprache. Viele tragen Gelb wie d
+ ie blühenden Senffelder. Bücher und Instrumente werden vor ihr Bild gele
+ gt\, und mancherorts schreiben kleine Kinder an diesem Tag ihre ersten Buc
+ hstaben.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-De
+ lhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:maha-shivaratri-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY;LANGUAGE=de:Maha Shivaratri
+DESCRIPTION;LANGUAGE=de:Die große Nacht Shivas wird eher still als ausgela
+ ssen begangen. Viele fasten\, bleiben bis zum Morgen wach und übergießen
+  das Lingam\, ein Sinnbild Shivas\, mit Wasser oder Milch. Erzählt wird u
+ nter anderem von Shivas Hochzeit mit Parvati und von seinem kosmischen Tan
+ z.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\;
+  Drik Panchang\, Hindukalender 2027 (Berlin)\; Stadt Dortmund\, Interkultu
+ reller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:holi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY;LANGUAGE=de:Holi
+DESCRIPTION;LANGUAGE=de:Beim Fest der Farben bewerfen sich Freunde und Frem
+ de mit buntem Pulver und Wasser\, und für einen Tag zählen Rang und Alte
+ r weniger. Am Abend davor brennt das Holika-Feuer. Es erinnert an Prahlada
+ \, der wegen seines Glaubens an Vishnu verbrannt werden sollte und unverse
+ hrt blieb\, während die Dämonin Holika in den Flammen umkam.\n\nZum Datu
+ m: Schon am Vorabend wird gefeiert: Sonntag\, 21. März. Der genaue Tag ka
+ nn in Indien von Region zu Region um einen Tag abweichen.\n\nDatum geprüf
+ t mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hi
+ ndukalender 2027 (Berlin)\; Stadt Dortmund\, Interkultureller Kalender 202
+ 7
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ugadi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY;LANGUAGE=de:Ugadi und Gudi Padwa
+DESCRIPTION;LANGUAGE=de:Neujahr nach dem Mondkalender in Karnataka\, Andhra
+  Pradesh\, Telangana und Maharashtra. Zu Ugadi mischt man eine Speise aus 
+ süßen\, sauren\, salzigen\, scharfen und bitteren Zutaten\, denn das neu
+ e Jahr wird von allem etwas bringen. In Maharashtra steht vor vielen Häus
+ ern die Gudi\, ein geschmückter Stab mit Stoff und Gefäß.\n\nDatum gepr
+ üft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\,
+  Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:solarneujahr-indien-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY;LANGUAGE=de:Puthandu\, tamilisches Neujahr
+DESCRIPTION;LANGUAGE=de:In Tamil Nadu und in tamilischen Familien weltweit 
+ beginnt das neue Sonnenjahr. Morgens fällt der erste Blick auf ein Tablet
+ t mit Früchten\, Blumen\, Gold und einem Spiegel. Danach geht es in den T
+ empel und zum gemeinsamen Essen. Andere Regionen Südasiens feiern um dies
+ elbe Zeit ihr eigenes Neujahr.\n\nZum Datum: Verwandte Neujahrsfeste\, etw
+ a in Bengalen oder Kerala\, können einen Tag später liegen.\n\nDatum gep
+ rüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Stadt Köln\, 
+ Diversity-Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rama-navami-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY;LANGUAGE=de:Rama Navami
+DESCRIPTION;LANGUAGE=de:Gefeiert wird die Geburt Ramas\, des Helden im Epos
+  Ramayana und einer Gestalt Vishnus. Er gilt als Vorbild für Pflichtgefü
+ hl und Gerechtigkeit. In Tempeln und Familien wird aus dem Epos gelesen un
+ d gesungen\, kleine Rama-Figuren werden in Wiegen gelegt. Mit dem Tag ende
+ n die neun Nächte des Frühlings.\n\nZum Datum: Für Berlin nennt Drik Pa
+ nchang je nach Tradition den 14. oder 15. April.\n\nDatum geprüft mit: Dr
+ ik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalend
+ er 2027 (Berlin)\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rath-yatra-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY;LANGUAGE=de:Rath Yatra\, Wagenfest von Puri
+DESCRIPTION;LANGUAGE=de:In Puri an der indischen Ostküste verlassen Jagann
+ ath\, sein Bruder Balabhadra und seine Schwester Subhadra ihren Tempel. Me
+ nschenmengen ziehen die drei gewaltigen Holzwagen an Seilen durch die Stad
+ t. So kommen die Götter auch zu denen\, die den Tempel sonst nicht betret
+ en. Umzüge gibt es inzwischen in vielen Ländern.\n\nZum Datum: Umzüge a
+ ußerhalb Indiens finden oft an einem anderen Tag im Sommer statt.\n\nDatu
+ m geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panc
+ hang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-purnima-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY;LANGUAGE=de:Guru Purnima
+DESCRIPTION;LANGUAGE=de:An diesem Vollmond danken Menschen ihren Lehrerinne
+ n und Lehrern\, geistlichen wie weltlichen. Hindus denken besonders an Vya
+ sa\, dem das Epos Mahabharata zugeschrieben wird. Üblich sind Besuche\, B
+ lumen und das gemeinsame Nachdenken darüber\, was man von anderen gelernt
+  hat.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi
+ )\; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus,Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:raksha-bandhan-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY;LANGUAGE=de:Raksha Bandhan
+DESCRIPTION;LANGUAGE=de:Schwestern binden ihren Brüdern ein geschmücktes 
+ Band ums Handgelenk\, das Rakhi. Es steht für Zuneigung und den Wunsch na
+ ch Schutz\, der Bruder antwortet mit einem Geschenk und seinem Versprechen
+ . Das Band knüpft man auch unter Cousins\, Freunden und Nachbarn\, und vi
+ ele Familien verstehen den Schutz heute als gegenseitig.\n\nDatum geprüft
+  mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hin
+ dukalender 2027 (Berlin)\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:janmashtami-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY;LANGUAGE=de:Krishna Janmashtami
+DESCRIPTION;LANGUAGE=de:Krishna soll um Mitternacht geboren sein\, deshalb 
+ gipfelt das Fest in der Nacht. Viele fasten bis dahin\, singen und schauke
+ ln eine kleine Krishna-Figur in der Wiege. In Maharashtra bilden junge Leu
+ te Menschentürme\, um einen hoch aufgehängten Topf mit Quark zu zerschla
+ gen\, in Anlehnung an Krishnas Streiche als Kind.\n\nZum Datum: Manche Gem
+ einden feiern einen Tag später.\n\nDatum geprüft mit: Drik Panchang\, Hi
+ ndukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
+ \; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ganesh-chaturthi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY;LANGUAGE=de:Ganesh Chaturthi
+DESCRIPTION;LANGUAGE=de:Ganesha mit dem Elefantenkopf räumt Hindernisse au
+ s dem Weg und wird vor jedem Neubeginn angerufen. Zu seinem Fest kommen Fi
+ guren aus Ton in Häuser und auf Plätze\, dazu gibt es Modak\, gefüllte 
+ süße Teigtaschen. Nach bis zu zehn Tagen wird die Figur in einem Umzug z
+ um Wasser getragen und darin aufgelöst.\n\nZum Datum: Für Berlin nennt D
+ rik Panchang den 3. September. Das Versenken der Figuren folgt in Indien a
+ m 14. September.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027
+  (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)\; Stadt Dortmun
+ d\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:onam-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY;LANGUAGE=de:Onam
+DESCRIPTION;LANGUAGE=de:Kerala feiert die Ernte und die jährliche Heimkehr
+  des sagenhaften Königs Mahabali\, unter dem alle Menschen gleich gewesen
+  sein sollen. Vor den Türen entstehen Teppiche aus Blüten\, auf Bananenb
+ lättern wird ein Festessen mit vielen kleinen Gerichten serviert. Auf dem
+  Wasser treten lange Schlangenboote gegeneinander an. Viele feiern unabhä
+ ngig von ihrer Religion mit.\n\nDatum geprüft mit: Drik Panchang\, Hinduk
+ alender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:navaratri-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271009
+SUMMARY;LANGUAGE=de:Navaratri und Durga Puja
+DESCRIPTION;LANGUAGE=de:Neun Nächte lang wird die Göttin in ihren verschi
+ edenen Gestalten verehrt. In Gujarat tanzt man Garba im Kreis\, oft bis ti
+ ef in die Nacht. In Bengalen stehen an den letzten Tagen kunstvolle Zelte 
+ mit Figuren der Göttin Durga\, die den Büffeldämon besiegt. Viele faste
+ n oder verzichten auf bestimmte Speisen.\n\nDatum geprüft mit: Drik Panch
+ ang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 
+ (Berlin)\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dussehra-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY;LANGUAGE=de:Dussehra (Vijayadashami)
+DESCRIPTION;LANGUAGE=de:Der zehnte Tag nach Navaratri feiert den Sieg des G
+ uten. Im Norden gehen riesige Figuren des Dämonenkönigs Ravana in Flamme
+ n auf\, den Rama im Ramayana bezwingt. In Bengalen verabschiedet man Durga
+  und trägt ihre Figur zum Fluss. Der Tag gilt als guter Zeitpunkt\, um et
+ was Neues zu beginnen.\n\nDatum geprüft mit: Drik Panchang\, Hindukalende
+ r 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)\; Stadt D
+ ortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:karva-chauth-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY;LANGUAGE=de:Karva Chauth
+DESCRIPTION;LANGUAGE=de:Vor allem in Nord- und Westindien fasten verheirate
+ te Frauen von Sonnenaufgang bis Mondaufgang für ein langes Leben ihres Ma
+ nnes\, meist sogar ohne Wasser. Vor der Dämmerung gibt es eine Mahlzeit\,
+  die im Punjab traditionell die Schwiegermutter schenkt (Sargi). Abends tr
+ effen sich die Frauen festlich gekleidet und mit Henna an den Händen und 
+ hören die Geschichte des Tages. Geht der Mond auf\, sehen sie ihn durch e
+ in Sieb an\, bringen ihm Wasser dar und bekommen vom Mann den ersten Schlu
+ ck. Karva ist der kleine Tonkrug\, Chauth der vierte Tag nach Vollmond. He
+ ute fasten manche Männer mit\, andere sehen den Brauch wegen seines Fraue
+ nbildes kritisch.\n\nZum Datum: Entscheidend ist der Mondaufgang am eigene
+ n Ort: in Neu-Delhi gegen 19:35 Uhr\, in Berlin rechnerisch gegen 19:57 Uh
+ r Sommerzeit. Einzelne indische Kalender nennen den 19. Oktober.\n\nDatum 
+ geprüft mit: Drik Panchang\, Karwa Chauth 2027\; Wikipedia\, Karva Chauth
+ \; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY;LANGUAGE=de:Diwali
+DESCRIPTION;LANGUAGE=de:In der dunklen Neumondnacht stehen Öllampen in Fen
+ stern\, auf Treppen und an Wegen. Sie begrüßen Lakshmi\, die Göttin des
+  Wohlstands\, und erinnern vielerorts an Ramas Heimkehr aus dem Exil. Vorh
+ er wird gründlich geputzt\, dann gibt es neue Kleidung\, Süßigkeiten\, 
+ Besuche und oft Feuerwerk. Rund um den Haupttag dauert das Lichterfest in 
+ Indien fünf Tage\, vom 27. bis 31. Oktober.\n\nZum Datum: Für Berlin nen
+ nt Drik Panchang den 28. Oktober\, weil der Neumondtag hier schon am Nachm
+ ittag des 29. endet. Viele Familien richten sich trotzdem nach Indien. Im 
+ Zweifel die Gemeinde vor Ort fragen.\n\nDatum geprüft mit: Drik Panchang\
+ , Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 2027 (Berlin)\; 
+ Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:bhai-dooj-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY;LANGUAGE=de:Bhai Dooj
+DESCRIPTION;LANGUAGE=de:Zum Abschluss der Diwali-Tage laden Schwestern ihre
+  Brüder zum Essen ein\, zeichnen ihnen ein Segenszeichen auf die Stirn un
+ d wünschen ihnen ein langes Leben. Der Bruder bringt ein Geschenk mit. Da
+ hinter steht die Erzählung vom Totengott Yama\, der seine Schwester Yamun
+ a besucht und von ihr herzlich bewirtet wird.\n\nZum Datum: Für Berlin ne
+ nnt Drik Panchang den 30. Oktober.\n\nDatum geprüft mit: Drik Panchang\, 
+ Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 2027 (Berlin)\; St
+ adt Köln\, Diversity-Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:chhath-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY;LANGUAGE=de:Chhath Puja
+DESCRIPTION;LANGUAGE=de:In Bihar\, im Osten von Uttar Pradesh und in Nepal 
+ danken Menschen der Sonne. Sie fasten streng\, stehen in Flüssen oder Tei
+ chen und reichen der untergehenden Sonne Früchte und Gebäck\, am nächst
+ en Morgen auch der aufgehenden. Es gibt keinen Priester in der Mitte\, die
+  Familien vollziehen das Ritual selbst.\n\nZum Datum: Eingetragen ist der 
+ Haupttag mit dem Abendopfer. Das Fest umfasst insgesamt vier Tage.\n\nDatu
+ m geprüft mit: Drik Panchang\, Chhath 2027\; Drik Panchang\, Hindukalende
+ r 2027 (Neu-Delhi)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

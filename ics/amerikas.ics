@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Amerikas
+X-WR-CALNAME:Feste: Amerikas
+DESCRIPTION:Amerikas: Feste und Gedenktage 2027 mit Erklärungen in den Not
+ izen.
+X-WR-CALDESC:Amerikas: Feste und Gedenktage 2027 mit Erklärungen in den No
+ tizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#F06AD8
+BEGIN:VEVENT
+UID:inti-raymi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY;LANGUAGE=de:Inti Raymi\, Sonnenfest (Peru)
+DESCRIPTION;LANGUAGE=de:Zur Wintersonnenwende auf der Südhalbkugel ehrten 
+ die Inka den Sonnengott Inti und baten um seine Rückkehr. Nach der spanis
+ chen Eroberung wurde das Fest verboten. Seit 1944 wird es in Cusco mit Hun
+ derten Mitwirkenden neu aufgeführt\, zum großen Teil auf Quechua.\n\nZum
+  Datum: In Ecuador und Argentinien wird einige Tage früher gefeiert.\n\nD
+ atum geprüft mit: Wikipedia\, Inti Raymi
+CATEGORIES:Amerikas
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20280102
+SUMMARY;LANGUAGE=de:Kwanzaa
+DESCRIPTION;LANGUAGE=de:Der Aktivist Maulana Karenga schuf Kwanzaa 1966 als
+  Fest afroamerikanischer Kultur\, angelehnt an afrikanische Erntefeste. Si
+ eben Tage lang wird je eine Kerze angezündet\, jede steht für einen Grun
+ dsatz wie Einheit\, Selbstbestimmung oder Kreativität. Es ist kein religi
+ öses Fest\, manche feiern es zusätzlich zu Weihnachten.\n\nDatum geprüf
+ t mit: Wikipedia\, Kwanzaa
+CATEGORIES:Amerikas
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

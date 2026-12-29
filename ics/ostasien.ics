@@ -1,0 +1,304 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Ostasien
+X-WR-CALNAME:Feste: Ostasien
+DESCRIPTION:Ostasien: Feste und Gedenktage 2027 mit Erklärungen in den Not
+ izen.
+X-WR-CALDESC:Ostasien: Feste und Gedenktage 2027 mit Erklärungen in den No
+ tizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#FF5A6E
+BEGIN:VEVENT
+UID:setsubun-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY;LANGUAGE=de:Setsubun (Japan)
+DESCRIPTION;LANGUAGE=de:Am Tag vor dem Frühlingsanfang des alten Kalenders
+  treibt Japan das Unglück aus. Jemand setzt eine Dämonenmaske auf\, die 
+ anderen werfen geröstete Sojabohnen und rufen sinngemäß: Dämonen hinau
+ s\, Glück herein. Danach isst man so viele Bohnen\, wie man Jahre zählt.
+ \n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:fruehlingsfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY;LANGUAGE=de:Chinesisches Neujahr (Frühlingsfest)
+DESCRIPTION;LANGUAGE=de:Mit dem Neumond beginnt das Jahr der Ziege. Am Vora
+ bend kommt die Familie zum großen Essen zusammen\, oft nach langer Reise.
+  Rote Schriftbänder hängen an den Türen\, Kinder bekommen Geld in roten
+  Umschlägen\, Löwentänze und Feuerwerk sollen Unglück vertreiben. Gefe
+ iert wird bis zum Laternenfest am 15. Tag.\n\nZum Datum: Schon am Vorabend
+  wird gefeiert: Freitag\, 5. Februar.\n\nDatum geprüft mit: Hong Kong Obs
+ ervatory\, Mondkalender 2027\; Office Holidays\, Vietnam 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:tet-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY;LANGUAGE=de:Tết Nguyên Đán (Vietnam)
+DESCRIPTION;LANGUAGE=de:Das vietnamesische Neujahr ist das wichtigste Famil
+ ienfest des Landes. Vorher werden Schulden beglichen\, das Haus geputzt un
+ d Zweige mit Pfirsich- oder Aprikosenblüten aufgestellt. Auf den Tisch ko
+ mmt gefüllter Klebreis\, im Norden viereckig als Bánh chưng. Wer am ers
+ ten Tag als Erster das Haus betritt\, soll das Glück des Jahres mitbringe
+ n\, also lädt man diese Person gezielt ein.\n\nZum Datum: Schon am Vorabe
+ nd wird gefeiert: Freitag\, 5. Februar.\n\nDatum geprüft mit: Office Holi
+ days\, Vietnam 2027\; Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:seollal-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=de:Seollal (Korea)
+DESCRIPTION;LANGUAGE=de:Zum koreanischen Neujahr verneigen sich die Jünger
+ en tief vor den Älteren und bekommen gute Wünsche und etwas Geld. Morgen
+ s gedenkt man der Ahnen mit einem gedeckten Tisch. Dann gibt es Tteokguk\,
+  eine Suppe mit Scheiben von Reiskuchen\, mit der man nach alter Zählung 
+ ein Jahr älter wird.\n\nZum Datum: 2027 liegt Seollal einen Tag nach dem 
+ chinesischen Neujahr: Der Neumond fällt in China noch auf den 6.\, in Kor
+ ea durch die Zeitzone schon auf den 7. Februar.\n\nDatum geprüft mit: tim
+ eanddate\, Feiertage in Südkorea 2027\; Hong Kong Observatory\, Mondkalen
+ der 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:laternenfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY;LANGUAGE=de:Laternenfest (China)
+DESCRIPTION;LANGUAGE=de:Der erste Vollmond des Mondjahres beendet die Neuja
+ hrszeit. Straßen und Parks leuchten voller Laternen\, an manchen hängen 
+ Rätsel zum Lösen. Gegessen werden Tangyuan\, gefüllte Klöße aus Klebr
+ eis. Ihre runde Form steht für die Familie\, die beisammen ist.\n\nDatum 
+ geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:qingming-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY;LANGUAGE=de:Qingming\, Totengedenken (China)
+DESCRIPTION;LANGUAGE=de:Familien besuchen die Gräber ihrer Vorfahren\, rei
+ nigen sie und legen Speisen\, Blumen und Räucherwerk nieder. Manche verbr
+ ennen Papiergeld für die Verstorbenen. Weil es zugleich das Fest des hell
+ en Frühlings ist\, folgt danach oft ein Ausflug ins Grüne oder ein Nachm
+ ittag mit Drachen.\n\nDatum geprüft mit: Hong Kong Observatory\, Mondkale
+ nder 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:buddhas-geburtstag-ostasien-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY;LANGUAGE=de:Buddhas Geburtstag (Korea\, China)
+DESCRIPTION;LANGUAGE=de:Am achten Tag des vierten Mondmonats feiern Korea\,
+  Hongkong und viele chinesische Gemeinden die Geburt des Buddha. In Korea 
+ schmücken Tausende Lotoslaternen Tempel und Straßen\, und Besucher bekom
+ men dort oft ein einfaches Essen. Auch das Übergießen einer kleinen Budd
+ hafigur mit Wasser gehört dazu.\n\nDatum geprüft mit: timeanddate\, Feie
+ rtage in Südkorea 2027\; Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Buddhismus,Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:drachenbootfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY;LANGUAGE=de:Drachenbootfest (Duanwu)
+DESCRIPTION;LANGUAGE=de:Lange Boote mit Drachenköpfen jagen im Takt der Tr
+ ommel übers Wasser. Erinnert wird an den Dichter Qu Yuan\, der sich aus K
+ ummer über sein Land in einem Fluss ertränkte. Die Menschen sollen Reis 
+ ins Wasser geworfen haben\, um seinen Leib zu schützen. Daher isst man Zo
+ ngzi\, in Blätter gewickelten Klebreis. Korea feiert am selben Tag Dano.\
+ n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY;LANGUAGE=de:Qixi (China)
+DESCRIPTION;LANGUAGE=de:Am siebten Tag des siebten Mondmonats bilden Elster
+ n der Sage nach eine Brücke über die Milchstraße\, damit die Weberin un
+ d der Kuhhirte sich sehen können. Früher baten Mädchen an diesem Abend 
+ um geschickte Hände\, heute gilt das Fest als chinesischer Tag der Verlie
+ bten.\n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:obon-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270816
+SUMMARY;LANGUAGE=de:Obon (Japan)
+DESCRIPTION;LANGUAGE=de:Für einige Tage kehren die Seelen der Ahnen nach H
+ ause zurück. Laternen weisen ihnen den Weg\, Gräber werden gepflegt\, un
+ d abends tanzt die Nachbarschaft den Bon Odori. Zum Abschied lässt man ma
+ ncherorts Lichter auf Flüssen treiben. Halb Japan ist dann auf Reisen zur
+  Familie.\n\nZum Datum: Einige Gegenden\, darunter Teile von Tokio\, begeh
+ en Obon schon Mitte Juli.\n\nDatum geprüft mit: Office Holidays\, Japan 2
+ 027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Ostasien,Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:geisterfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY;LANGUAGE=de:Geisterfest (Zhongyuan\, Vu Lan)
+DESCRIPTION;LANGUAGE=de:Im siebten Mondmonat stehen nach chinesischem Volks
+ glauben die Tore zur Welt der Toten offen. Man stellt Speisen für hungrig
+ e Geister hin und verbrennt Papiergaben. Buddhisten erzählen dazu von Mul
+ ian\, der seine Mutter aus dem Leiden rettete. In Vietnam heißt der Tag V
+ u Lan und ist vor allem den Eltern gewidmet.\n\nZum Datum: Manche Gegenden
+  begehen das Fest einen Tag früher.\n\nDatum geprüft mit: Hong Kong Obse
+ rvatory\, Mondkalender 2027
+CATEGORIES:Ostasien,Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:chuseok-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY;LANGUAGE=de:Chuseok (Korea)
+DESCRIPTION;LANGUAGE=de:Zum koreanischen Erntefest fahren Millionen in ihre
+  Heimatorte. Morgens wird der Ahnen gedacht\, danach besucht man die Gräb
+ er und pflegt sie. Typisch sind Songpyeon\, halbmondförmige Reiskuchen\, 
+ die über Kiefernnadeln gedämpft werden. Auch der Tag davor und danach si
+ nd in Südkorea frei.\n\nDatum geprüft mit: timeanddate\, Feiertage in S
+ üdkorea 2027\; Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mittherbstfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY;LANGUAGE=de:Mittherbstfest (Mondfest)
+DESCRIPTION;LANGUAGE=de:Unter dem Herbstvollmond sitzt die Familie zusammen
+  und teilt Mondkuchen\, gefüllt etwa mit Lotuspaste und Eigelb. Erzählt 
+ wird von Chang’e\, die den Trank der Unsterblichkeit nahm und seither au
+ f dem Mond lebt\, begleitet von einem Hasen. In Vietnam heißt das Fest T
+ ết Trung Thu und gehört den Kindern mit ihren Laternen.\n\nDatum geprü
+ ft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY;LANGUAGE=de:Chongyang\, Doppelneunfest (China)
+DESCRIPTION;LANGUAGE=de:Am neunten Tag des neunten Mondmonats steigt man au
+ f Berge\, trinkt Chrysanthementee oder Chrysanthemenwein und genießt den 
+ Herbst. Die Neun klingt im Chinesischen wie das Wort für lange dauernd. D
+ eshalb ist der Tag heute besonders den älteren Menschen gewidmet.\n\nDatu
+ m geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dongzhi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY;LANGUAGE=de:Dongzhi\, Wintersonnenwende (China)
+DESCRIPTION;LANGUAGE=de:Nach der längsten Nacht nimmt das Licht wieder zu\
+ , und genau das feiert man. Im Norden Chinas gibt es gefüllte Teigtaschen
+ \, im Süden Klöße aus Klebreis in süßer Suppe. Viele Familien essen g
+ emeinsam und denken an ihre Ahnen. Korea begeht den Tag mit einem Brei aus
+  roten Bohnen.\n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender
+  2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

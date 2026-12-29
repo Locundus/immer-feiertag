@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Iran und Kurdistan
+X-WR-CALNAME:Feste: Iran und Kurdistan
+DESCRIPTION:Iran und Kurdistan: Feste und Gedenktage 2027 mit Erklärungen 
+ in den Notizen.
+X-WR-CALDESC:Iran und Kurdistan: Feste und Gedenktage 2027 mit Erklärungen
+  in den Notizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#12B5A0
+BEGIN:VEVENT
+UID:nouruz-1406@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY;LANGUAGE=de:Nouruz und Newroz
+DESCRIPTION;LANGUAGE=de:Das neue Jahr beginnt mit dem Frühling. In Iran\, 
+ Afghanistan und Zentralasien ist Nouruz ein Familienfest. Man deckt den Ha
+ ft-Sin-Tisch mit sieben Dingen\, deren persische Namen mit S beginnen\, et
+ wa Apfel\, Knoblauch und junge Weizensprossen. Kurden feiern Newroz mit gr
+ oßen Feuern\, Musik und Tanz. Sie erzählen vom Schmied Kawa\, der den Ty
+ rannen Dehak stürzte\, und verbinden den Tag oft mit dem Wunsch nach Frei
+ heit.\n\nZum Datum: Schon am Vorabend wird gefeiert: Samstag\, 20. März. 
+ Die Tagundnachtgleiche tritt 2027 am 20. März um 21:24 Uhr deutscher Zeit
+  ein. In Teheran ist es dann fast Mitternacht\, darum gilt der 21. März a
+ ls Neujahrstag des Jahres 1406.\n\nDatum geprüft mit: Wikipedia\, Nowruz 
+ (Mittagsregel\, Tagundnachtgleiche)\; Stadt Köln\, Diversity-Kalender 202
+ 7\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Iran und Kurdistan
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sizdah-bedar-1406@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY;LANGUAGE=de:Sizdah Bedar\, Tag im Grünen
+DESCRIPTION;LANGUAGE=de:Am 13. Tag des neuen Jahres bleibt in Iran kaum jem
+ and zu Hause\, denn das könnte Unglück bringen. Familien packen Essen ei
+ n und verbringen den Tag in Parks und an Flüssen. Die Weizensprossen vom 
+ Neujahrstisch werden ins Wasser geworfen. Zuvor knoten viele zwei Halme zu
+ sammen und wünschen sich etwas.\n\nDatum geprüft mit: Wikipedia\, Nowruz
+  (Mittagsregel\, Tagundnachtgleiche)
+CATEGORIES:Iran und Kurdistan
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:yalda-1406@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY;LANGUAGE=de:Yalda-Nacht
+DESCRIPTION;LANGUAGE=de:In der längsten Nacht des Jahres bleibt man in Ira
+ n\, Afghanistan und bei vielen Kurden bis spät zusammen wach. Auf dem Tis
+ ch stehen Granatäpfel\, Wassermelonen und Nüsse\, das Rot steht für die
+  Morgenröte. Man liest Gedichte von Hafis und sucht in einem zufällig au
+ fgeschlagenen Vers Rat für die Zukunft.\n\nZum Datum: Gemeint ist die Nac
+ ht vom 21. auf den 22. Dezember.\n\nDatum geprüft mit: Wikipedia\, Yaldā
+  Night
+CATEGORIES:Iran und Kurdistan
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

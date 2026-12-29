@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Alevitentum
+X-WR-CALNAME:Feste: Alevitentum
+DESCRIPTION:Alevitentum: Feste und Gedenktage 2027 mit Erklärungen in den 
+ Notizen.
+X-WR-CALDESC:Alevitentum: Feste und Gedenktage 2027 mit Erklärungen in den
+  Notizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#FF7EB6
+BEGIN:VEVENT
+UID:hizir-fasten-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY;LANGUAGE=de:Hızır-Fasten
+DESCRIPTION;LANGUAGE=de:Drei Tage im Winter fasten viele Aleviten zu Ehren 
+ von Hızır\, dem Helfer\, der Menschen in Not beisteht und unerkannt an d
+ ie Tür klopfen kann. Deshalb wird niemand abgewiesen. Zum Abschluss teilt
+  man Speisen\, darunter Kavut aus geröstetem Getreide\, und versammelt si
+ ch zum Cem\, dem gemeinsamen Gottesdienst.\n\nZum Datum: Je nach Herkunfts
+ region fasten Familien in einer anderen Woche zwischen Januar und März.\n
+ \nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\; St
+ adt Köln\, Diversity-Kalender 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sultan-nevruz-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY;LANGUAGE=de:Nevruz\, Geburtstag des heiligen Ali
+DESCRIPTION;LANGUAGE=de:Zum Frühlingsanfang feiern Aleviten zugleich die G
+ eburt Alis\, des Schwiegersohns des Propheten Mohammed\, der für sie eine
+  zentrale Rolle spielt. In den Cem-Häusern wird gemeinsam gebetet\, gesun
+ gen und Saz gespielt\, die Langhalslaute. Frauen und Männer drehen sich d
+ abei im Semah.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Ka
+ lender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:hidirellez-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY;LANGUAGE=de:Hıdırellez
+DESCRIPTION;LANGUAGE=de:In der Nacht zum 6. Mai treffen sich der Sage nach 
+ Hızır\, der dem Land beisteht\, und İlyas\, der über das Wasser wacht.
+  Man legt Wünsche unter einen Rosenstrauch\, springt über Feuer und feie
+ rt den Sommeranfang im Freien. Das Fest verbindet Aleviten\, Sunniten und 
+ Roma in der Türkei und auf dem Balkan.\n\nZum Datum: Schon am Vorabend wi
+ rd gefeiert: Mittwoch\, 5. Mai.\n\nDatum geprüft mit: Stadt Dortmund\, In
+ terkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:muharrem-fasten-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270618
+SUMMARY;LANGUAGE=de:Muharrem-Fasten
+DESCRIPTION;LANGUAGE=de:Zwölf Tage lang trauern Aleviten um Imam Hüseyin 
+ und die Toten von Kerbela im Jahr 680\, je ein Tag steht für einen der zw
+ ölf Imame. Viele verzichten auf Fleisch\, auf klares Wasser und auf Vergn
+ ügungen. Hochzeiten und Feiern werden verschoben. Es ist eine stille Zeit
+ \, keine Festzeit.\n\nZum Datum: Vorausberechnetes Datum. Je nach Mondsich
+ tung\, Land und Gemeinde kann es einen Tag früher oder später sein. Begi
+ nn und Ende können um einen Tag abweichen.\n\nDatum geprüft mit: Stadt D
+ ortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalende
+ r 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:asure-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY;LANGUAGE=de:Aşure-Tag
+DESCRIPTION;LANGUAGE=de:Nach dem Muharrem-Fasten kochen Familien Aşure\, e
+ ine süße Speise aus vielen Zutaten\, meist zwölf: Weizen\, Bohnen\, Kic
+ hererbsen\, getrocknete Früchte\, Nüsse. Sie wird an Nachbarn verteilt\,
+  ganz gleich\, woran diese glauben. Aleviten danken damit für das Überle
+ ben von Zeynel Abidin\, Hüseyins Sohn.\n\nZum Datum: Vorausberechnetes Da
+ tum. Je nach Mondsichtung\, Land und Gemeinde kann es einen Tag früher od
+ er später sein. Kann um einen Tag abweichen.\n\nDatum geprüft mit: Stadt
+  Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalen
+ der 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:haci-bektas-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270819
+SUMMARY;LANGUAGE=de:Gedenken an Hacı Bektaş Veli
+DESCRIPTION;LANGUAGE=de:Der Mystiker Hacı Bektaş Veli lebte im 13. Jahrhu
+ ndert in Anatolien und lehrte Toleranz\, Bildung auch für Frauen und Güt
+ e im Alltag. An seinem Grab in der Stadt Hacıbektaş treffen sich jedes J
+ ahr sehr viele Menschen zu Cem\, Musik und Gesprächen.\n\nDatum geprüft 
+ mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diver
+ sity-Kalender 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

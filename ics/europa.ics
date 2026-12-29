@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Europäische Bräuche
+X-WR-CALNAME:Feste: Europäische Bräuche
+DESCRIPTION:Europäische Bräuche: Feste und Gedenktage 2027 mit Erklärung
+ en in den Notizen.
+X-WR-CALDESC:Europäische Bräuche: Feste und Gedenktage 2027 mit Erklärun
+ gen in den Notizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#8FA0FF
+BEGIN:VEVENT
+UID:weiberfastnacht-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY;LANGUAGE=de:Weiberfastnacht
+DESCRIPTION;LANGUAGE=de:Am Donnerstag vor Aschermittwoch übernehmen im Rhe
+ inland die Frauen das Kommando\, stürmen Rathäuser und schneiden Männer
+ n die Krawatte ab. Der Brauch geht auf Bonn-Beuel zurück\, wo Wäscherinn
+ en 1824 ein eigenes Komitee gründeten. Im Südwesten heißt der Tag Schmo
+ tziger Donnerstag\, benannt nach dem in Schmalz gebackenen Gebäck.\n\nDat
+ um geprüft mit: Wikipedia\, Date of Easter\; Stadt Köln\, Diversity-Kale
+ nder 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rosenmontag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY;LANGUAGE=de:Rosenmontag
+DESCRIPTION;LANGUAGE=de:Der Höhepunkt des rheinischen Karnevals. In Köln\
+ , Düsseldorf und Mainz rollen Wagen mit bissigen politischen Figuren durc
+ h die Stadt\, und es regnet Süßigkeiten\, Kamelle genannt. Vor der Faste
+ nzeit durfte man noch einmal über die Stränge schlagen und sich über di
+ e Mächtigen lustig machen. In Köln ruft man Alaaf\, anderswo Helau.\n\nD
+ atum geprüft mit: Wikipedia\, Date of Easter\; Stadt Köln\, Diversity-Ka
+ lender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:st-patrick-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY;LANGUAGE=de:Saint Patrick’s Day (Irland)
+DESCRIPTION;LANGUAGE=de:Patrick kam im 5. Jahrhundert als Sklave aus Britan
+ nien nach Irland\, floh und kehrte als Missionar zurück. Mit dem dreiblä
+ ttrigen Klee soll er die Dreifaltigkeit erklärt haben. Der irische Nation
+ alfeiertag wird vor allem durch Ausgewanderte in den USA zum weltweiten St
+ raßenfest in Grün.\n\nDatum geprüft mit: Stadt Köln\, Diversity-Kalend
+ er 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:walpurgisnacht-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY;LANGUAGE=de:Walpurgisnacht
+DESCRIPTION;LANGUAGE=de:In der Nacht zum 1. Mai sollen sich die Hexen auf d
+ em Blocksberg treffen\, dem Brocken im Harz. Dort wird bis heute verkleide
+ t gefeiert. Benannt ist die Nacht ausgerechnet nach einer Heiligen\, der 
+ Äbtissin Walburga. In Schweden begrüßt man an diesem Abend mit großen 
+ Feuern und Chorgesang den Frühling\, anderswo stellt man Maibäume auf.\n
+ \nDatum geprüft mit: Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:midsommar-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY;LANGUAGE=de:Midsommar (Schweden)
+DESCRIPTION;LANGUAGE=de:Wenn es kaum noch dunkel wird\, tanzt Schweden mit 
+ Blumenkränzen im Haar um eine geschmückte Stange\, auch das Lied von den
+  kleinen Fröschen gehört dazu. Es gibt Hering\, neue Kartoffeln und Erdb
+ eeren. Wer sieben Sorten Blumen unter das Kopfkissen legt\, träumt angebl
+ ich von der großen Liebe.\n\nZum Datum: Schon am Vorabend wird gefeiert: 
+ Freitag\, 25. Juni. Am meisten gefeiert wird am Freitag\, dem 25. Juni.\n\
+ nDatum geprüft mit: Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:martinstag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY;LANGUAGE=de:Martinstag
+DESCRIPTION;LANGUAGE=de:Kinder ziehen mit Laternen durch die Straßen\, vor
+ neweg oft ein Reiter im roten Mantel. Martin\, ein römischer Soldat\, tei
+ lte der Legende nach seinen Mantel mit einem frierenden Bettler und wurde 
+ später Bischof von Tours. Früher endete an diesem Tag das bäuerliche Ja
+ hr\, daher kommen Martinsgans und Weckmann. Im Rheinland beginnt zugleich 
+ die Karnevalszeit.\n\nDatum geprüft mit: Stadt Dortmund\, Interkulturelle
+ r Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

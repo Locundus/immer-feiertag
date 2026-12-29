@@ -1,0 +1,220 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Orthodoxe Kirchen
+X-WR-CALNAME:Feste: Orthodoxe Kirchen
+DESCRIPTION:Orthodoxe Kirchen: Feste und Gedenktage 2027 mit Erklärungen i
+ n den Notizen.
+X-WR-CALDESC:Orthodoxe Kirchen: Feste und Gedenktage 2027 mit Erklärungen 
+ in den Notizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#E0B400
+BEGIN:VEVENT
+UID:armenische-weihnacht-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=de:Armenisches Weihnachten und Theophanie
+DESCRIPTION;LANGUAGE=de:Die Armenisch-Apostolische Kirche feiert Geburt und
+  Taufe Jesu an einem einzigen Tag. So war es in der frühen Kirche vielero
+ rts üblich\, bevor sich der 25. Dezember verbreitete. Im Gottesdienst wir
+ d Wasser gesegnet und mit nach Hause genommen.\n\nZum Datum: Die armenisch
+ e Gemeinde in Jerusalem feiert nach altem Kalender später im Januar.\n\nD
+ atum geprüft mit: Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:orthodoxe-weihnacht-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY;LANGUAGE=de:Weihnachten nach altem Kalender
+DESCRIPTION;LANGUAGE=de:Die Kirchen in Russland\, Serbien und Georgien sowi
+ e Kopten und Äthiopier halten am alten Kalender fest\, der 13 Tage nachge
+ ht. Ihr Weihnachten liegt deshalb am 7. Januar. Nach langem Fasten isst ma
+ n am Vorabend vielerorts ohne Fleisch\, sobald der erste Stern zu sehen is
+ t. In Äthiopien heißt das Fest Genna\, dort gehört auch ein Hockeyspiel
+  gleichen Namens dazu.\n\nZum Datum: Schon am Vorabend wird gefeiert: Mitt
+ woch\, 6. Januar. Griechische\, rumänische und bulgarische Orthodoxe feie
+ rn am 25. Dezember. Die Orthodoxe Kirche der Ukraine hat 2023 ebenfalls do
+ rthin gewechselt.\n\nDatum geprüft mit: Office Holidays\, Äthiopien 2027
+ \; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:timkat-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY;LANGUAGE=de:Theophanie nach altem Kalender und Timkat
+DESCRIPTION;LANGUAGE=de:Gefeiert wird die Taufe Jesu im Jordan. In Osteurop
+ a werden Gewässer gesegnet\, und manche tauchen ins eiskalte Wasser. In 
+ Äthiopien und Eritrea heißt das Fest Timkat: In festlichen Zügen werden
+  die Tabots\, heilige Tafeln der Kirchen\, zum Wasser getragen\, dort wird
+  die Nacht durchgebetet und am Morgen das Wasser gesegnet.\n\nZum Datum: S
+ chon am Vorabend wird gefeiert: Montag\, 18. Januar. Kirchen mit neuem Kal
+ ender feiern Theophanie am 6. Januar.\n\nDatum geprüft mit: Office Holida
+ ys\, Äthiopien 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:orthodoxer-karfreitag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY;LANGUAGE=de:Orthodoxer Karfreitag
+DESCRIPTION;LANGUAGE=de:Die Gemeinde trauert um den gekreuzigten Christus. 
+ Ein besticktes Tuch mit dem Bild des toten Jesus\, das Epitaph\, liegt mit
+  Blumen geschmückt in der Kirche und wird am Abend in einer Prozession ge
+ tragen. Viele fasten besonders streng.\n\nDatum geprüft mit: Wikipedia\, 
+ Date of Easter\; Office Holidays\, Äthiopien 2027\; Stadt Dortmund\, Inte
+ rkultureller Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:orthodoxes-ostern-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270504
+SUMMARY;LANGUAGE=de:Orthodoxes Ostern (Pascha)
+DESCRIPTION;LANGUAGE=de:In der Nacht zum Sonntag wartet die Gemeinde im Dun
+ keln\, bis um Mitternacht das Osterlicht weitergereicht wird. Man begrüß
+ t sich mit Christus ist auferstanden und antwortet: Er ist wahrhaftig aufe
+ rstanden. Danach endet das lange Fasten mit rot gefärbten Eiern\, Lamm un
+ d süßem Osterbrot. Berechnet wird das Fest nach dem alten julianischen K
+ alender\, 2027 liegt es fünf Wochen nach dem westlichen Ostern.\n\nDatum 
+ geprüft mit: Wikipedia\, Date of Easter\; Office Holidays\, Äthiopien 20
+ 27\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:orthodoxes-pfingsten-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270622
+SUMMARY;LANGUAGE=de:Orthodoxes Pfingsten
+DESCRIPTION;LANGUAGE=de:Fünfzig Tage nach Pascha feiern orthodoxe Christen
+  das Kommen des Heiligen Geistes und zugleich die Dreifaltigkeit. Kirchen 
+ werden in vielen Ländern mit frischen Zweigen\, Gras und Blumen geschmüc
+ kt. Im Gottesdienst kniet die Gemeinde zum ersten Mal seit Ostern wieder z
+ um Gebet.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmu
+ nd\, Interkultureller Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vardavar-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY;LANGUAGE=de:Vardavar
+DESCRIPTION;LANGUAGE=de:Wer in Armenien an diesem Tag trocken bleiben will\
+ , bleibt besser zu Hause: Auf den Straßen übergießen sich alle mit Wass
+ er. Die Kirche feiert dabei die Verklärung Christi. Der Wasserbrauch ist 
+ wohl älter als das Christentum und wird oft mit der Göttin Astghik verbu
+ nden. Das Fest liegt 98 Tage nach Ostern.\n\nDatum geprüft mit: Stadt Kö
+ ln\, Diversity-Kalender 2027\; Wikipedia\, Date of Easter
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mariae-entschlafung-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY;LANGUAGE=de:Mariä Entschlafung
+DESCRIPTION;LANGUAGE=de:Orthodoxe Christen gedenken des Todes der Gottesmut
+ ter und glauben\, dass Christus sie zu sich nahm. Zwei Wochen Fasten gehen
+  voraus. In Griechenland ist der Tag eines der größten Feste des Jahres\
+ , viele fahren in ihr Heimatdorf\, und auf der Insel Tinos kommen Pilger z
+ u einer verehrten Marienikone.\n\nZum Datum: Kirchen mit altem Kalender\, 
+ etwa in Russland und Serbien\, feiern am 28. August.\n\nDatum geprüft mit
+ : Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversit
+ y-Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:enkutatash-2020@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY;LANGUAGE=de:Enkutatash\, äthiopisches Neujahr 2020
+DESCRIPTION;LANGUAGE=de:In Äthiopien beginnt das Jahr 2020. Der dortige Ka
+ lender hat 13 Monate und liegt sieben bis acht Jahre hinter unserem. Die g
+ roße Regenzeit geht zu Ende\, überall blühen gelbe Blumen\, die Adey Ab
+ eba. Mädchen ziehen singend von Haus zu Haus\, Familien essen zusammen. I
+ n Eritrea wird das Neujahr zur selben Zeit gefeiert.\n\nZum Datum: Sonst l
+ iegt das Fest am 11. September. 2027 ist es der 12.\, weil das äthiopisch
+ e Jahr davor einen Schalttag hatte.\n\nDatum geprüft mit: Wikipedia\, Enk
+ utatash\; Office Holidays\, Äthiopien 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:meskel-2020@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY;LANGUAGE=de:Meskel
+DESCRIPTION;LANGUAGE=de:Der Legende nach zeigte der Rauch eines Feuers der 
+ Kaiserin Helena\, wo das Kreuz Christi vergraben lag. Am Vorabend brennt d
+ arum in Äthiopien und Eritrea ein großer Holzstoß\, geschmückt mit gel
+ ben Blumen\, die Demera. Viele zeichnen sich mit der Asche ein Kreuz auf d
+ ie Stirn und deuten\, wohin der Rauch zieht.\n\nZum Datum: Schon am Vorabe
+ nd wird gefeiert: Montag\, 27. September. 2027 fällt der 17. Meskerem auf
+  den 28. September\, weil ein äthiopisches Schaltjahr vorausging. Manche 
+ Listen nennen den üblichen 27.\n\nDatum geprüft mit: Wikipedia\, Meskel\
+ ; Office Holidays\, Äthiopien 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,249 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste: Islam
+X-WR-CALNAME:Feste: Islam
+DESCRIPTION:Islam: Feste und Gedenktage 2027 mit Erklärungen in den Notize
+ n.
+X-WR-CALDESC:Islam: Feste und Gedenktage 2027 mit Erklärungen in den Notiz
+ en.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-APPLE-CALENDAR-COLOR:#1FBF6B
+BEGIN:VEVENT
+UID:himmelfahrt-mohammeds-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY;LANGUAGE=de:Nacht der Himmelsreise (Miradsch)
+DESCRIPTION;LANGUAGE=de:Nach islamischer Überlieferung wurde der Prophet M
+ ohammed in einer einzigen Nacht von Mekka nach Jerusalem getragen und von 
+ dort durch die Himmel. Dabei erhielt er den Auftrag zum täglichen Gebet. 
+ Viele verbringen den Abend mit Gebet\, Koranlesung und Erzählungen. In de
+ r Türkei werden die Moscheen beleuchtet\, daher der Name Miraç Kandili.\
+ n\nZum Datum: Beginnt am Abend davor: Montag\, 4. Januar\, mit Sonnenunter
+ gang. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und Gemeinde ka
+ nn es einen Tag früher oder später sein. Nicht alle Muslime begehen dies
+ e Nacht.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 2027 (T
+ ürkei)\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:berat-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY;LANGUAGE=de:Nacht der Vergebung (Berat)
+DESCRIPTION;LANGUAGE=de:In der Mitte des Monats Schaban\, gut zwei Wochen v
+ or Ramadan\, bitten viele Muslime um Vergebung und versöhnen sich mit and
+ eren. Manche beten lange\, fasten am folgenden Tag oder besuchen Gräber. 
+ Für viele beginnt damit die innere Vorbereitung auf den Fastenmonat.\n\nZ
+ um Datum: Beginnt am Abend davor: Freitag\, 22. Januar\, mit Sonnenunterga
+ ng. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und Gemeinde kann
+  es einen Tag früher oder später sein. Nicht alle Muslime begehen diese 
+ Nacht.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 2027 (Tü
+ rkei)\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ramadan-beginn-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY;LANGUAGE=de:Ramadan beginnt
+DESCRIPTION;LANGUAGE=de:Der erste Fastentag. Einen Mondmonat lang essen und
+  trinken gläubige Muslime von der Morgendämmerung bis Sonnenuntergang ni
+ chts. Kinder\, Kranke\, Schwangere und Reisende sind ausgenommen. Es geht 
+ um Selbstbeherrschung\, Dankbarkeit und Mitgefühl\, und viele spenden meh
+ r als sonst. Abends beim Iftar isst man gemeinsam\, oft beginnend mit Datt
+ eln und Wasser. Üblicher Gruß: Ramadan Mubarak oder Ramadan Karim.\n\nZu
+ m Datum: Beginnt am Abend davor: Sonntag\, 7. Februar\, mit Sonnenuntergan
+ g. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und Gemeinde kann 
+ es einen Tag früher oder später sein. Der Monat dauert 29 oder 30 Tage.\
+ n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 2027 (Türkei)\;
+  The National\, Ramadan 2027 und Mondsichtung\; Stadt Dortmund\, Interkult
+ ureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:lailat-al-qadr-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY;LANGUAGE=de:Nacht der Bestimmung (Lailat al-Qadr)
+DESCRIPTION;LANGUAGE=de:In dieser Nacht begann nach islamischem Glauben die
+  Offenbarung des Korans. Er selbst nennt sie besser als tausend Monate. Vi
+ ele bleiben wach\, beten und lesen im Koran. In der Türkei heißt sie Kad
+ ir Gecesi.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 5. März\, mit 
+ Sonnenuntergang. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und 
+ Gemeinde kann es einen Tag früher oder später sein. Das genaue Datum gil
+ t als verborgen. Verbreitet ist die 27. Nacht des Ramadan\, viele achten a
+ uf alle ungeraden Nächte der letzten zehn Tage.\n\nDatum geprüft mit: İ
+ slam ve İhsan\, religiöse Tage 2027 (Türkei)\; Stadt Köln\, Diversity-
+ Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-fitr-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY;LANGUAGE=de:Fest des Fastenbrechens (Eid al-Fitr)
+DESCRIPTION;LANGUAGE=de:Der Ramadan ist geschafft. Nach dem Festgebet am Mo
+ rgen besucht man Familie und Freunde\, trägt schöne Kleidung und bekommt
+  überall etwas Süßes angeboten. Kinder erhalten Geschenke oder Geld. Sc
+ hon vorher geben Muslime eine Spende\, damit auch Ärmere feiern können. 
+ Im Deutschen hört man oft Zuckerfest\, viele sagen lieber Ramadanfest. Ü
+ blicher Gruß: Eid Mubarak.\n\nZum Datum: Beginnt am Abend davor: Montag\,
+  8. März\, mit Sonnenuntergang. Vorausberechnetes Datum. Je nach Mondsich
+ tung\, Land und Gemeinde kann es einen Tag früher oder später sein. Wird
+  die Mondsichel am 29. Fastentag nicht gesehen\, beginnt das Fest am 10. M
+ ärz.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 2027 (Tür
+ kei)\; The National\, Ramadan 2027 und Mondsichtung\; Stadt Dortmund\, Int
+ erkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-adha-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270520
+SUMMARY;LANGUAGE=de:Opferfest (Eid al-Adha)
+DESCRIPTION;LANGUAGE=de:Das höchste Fest im Islam fällt in die Zeit der P
+ ilgerfahrt nach Mekka. Es erinnert an Abraham\, der bereit war\, seinen So
+ hn zu opfern\, bis Gott ihn davon befreite und ein Tier an dessen Stelle t
+ rat. Wer es sich leisten kann\, lässt ein Tier schlachten und teilt das F
+ leisch mit Familie\, Nachbarn und Bedürftigen. Viele spenden stattdessen 
+ Geld.\n\nZum Datum: Beginnt am Abend davor: Samstag\, 15. Mai\, mit Sonnen
+ untergang. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und Gemein
+ de kann es einen Tag früher oder später sein. Einige Länder rechnen mit
+  dem 17. Mai.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 20
+ 27 (Türkei)\; timeanddate\, Feiertage im Iran 2027\; Stadt Dortmund\, Int
+ erkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:islamisches-neujahr-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY;LANGUAGE=de:Islamisches Neujahr 1449
+DESCRIPTION;LANGUAGE=de:Mit dem Monat Muharram beginnt das Jahr 1449. Gezä
+ hlt wird ab der Hidschra\, dem Auszug Mohammeds und seiner Gefährten von 
+ Mekka nach Medina im Jahr 622. Der Tag wird meist ruhig begangen\, ohne Fe
+ uerwerk. Weil das reine Mondjahr rund elf Tage kürzer ist als das Sonnenj
+ ahr\, wandern alle islamischen Feste durch die Jahreszeiten.\n\nZum Datum:
+  Beginnt am Abend davor: Samstag\, 5. Juni\, mit Sonnenuntergang. Vorausbe
+ rechnetes Datum. Je nach Mondsichtung\, Land und Gemeinde kann es einen Ta
+ g früher oder später sein.\n\nDatum geprüft mit: İslam ve İhsan\, rel
+ igiöse Tage 2027 (Türkei)\; Stadt Dortmund\, Interkultureller Kalender 2
+ 027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aschura-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY;LANGUAGE=de:Aschura
+DESCRIPTION;LANGUAGE=de:Für Schiiten ist es ein Tag tiefer Trauer: Im Jahr
+  680 wurde Hussein\, der Enkel des Propheten\, bei Kerbela im heutigen Ira
+ k getötet. Umzüge und Trauerspiele halten die Erinnerung wach. Viele Sun
+ niten fasten freiwillig und denken an die Rettung des Mose vor dem Pharao.
+  Fröhliche Festgrüße passen an diesem Tag nicht.\n\nZum Datum: Beginnt 
+ am Abend davor: Montag\, 14. Juni\, mit Sonnenuntergang. Vorausberechnetes
+  Datum. Je nach Mondsichtung\, Land und Gemeinde kann es einen Tag früher
+  oder später sein.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse T
+ age 2027 (Türkei)\; timeanddate\, Feiertage im Iran 2027\; Stadt Dortmund
+ \, Interkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mawlid-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY;LANGUAGE=de:Geburtstag des Propheten (Mawlid)
+DESCRIPTION;LANGUAGE=de:Viele Muslime erinnern an die Geburt Mohammeds mit 
+ Gedichten\, Gesang\, Vorträgen und gemeinsamen Mahlzeiten. In manchen Lä
+ ndern ziehen geschmückte Umzüge durch die Straßen. Andere lehnen den Fe
+ sttag ab\, weil der Prophet selbst ihn nicht eingeführt hat. In der Türk
+ ei heißt der Abend Mevlid Kandili.\n\nZum Datum: Beginnt am Abend davor: 
+ Freitag\, 13. August\, mit Sonnenuntergang. Vorausberechnetes Datum. Je na
+ ch Mondsichtung\, Land und Gemeinde kann es einen Tag früher oder später
+  sein. Schiiten feiern einige Tage später\, der iranische Kalender nennt 
+ vorläufig den 20. August.\n\nDatum geprüft mit: İslam ve İhsan\, relig
+ iöse Tage 2027 (Türkei)\; timeanddate\, Feiertage im Iran 2027\; Stadt D
+ ortmund\, Interkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:himmelfahrt-mohammeds-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY;LANGUAGE=de:Nacht der Himmelsreise (Miradsch)
+DESCRIPTION;LANGUAGE=de:Die Nacht erinnert an die Reise des Propheten Moham
+ med von Mekka nach Jerusalem und durch die Himmel. Weil das islamische Jah
+ r kürzer ist als das Sonnenjahr\, kommt sie 2027 zweimal vor\, im Januar 
+ und noch einmal im Dezember.\n\nZum Datum: Beginnt am Abend davor: Freitag
+ \, 24. Dezember\, mit Sonnenuntergang. Vorausberechnetes Datum. Je nach Mo
+ ndsichtung\, Land und Gemeinde kann es einen Tag früher oder später sein
+ . Nicht alle Muslime begehen diese Nacht.\n\nDatum geprüft mit: İslam ve
+  İhsan\, religiöse Tage 2027 (Türkei)\; Stadt Dortmund\, Interkulturell
+ er Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

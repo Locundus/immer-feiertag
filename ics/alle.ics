@@ -1,0 +1,2729 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Feste der Kulturen//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Feste der Kulturen
+X-WR-CALNAME:Feste der Kulturen
+DESCRIPTION:Feste und Gedenktage vieler Kulturen 2027 mit Erklärungen in d
+ en Notizen.
+X-WR-CALDESC:Feste und Gedenktage vieler Kulturen 2027 mit Erklärungen in 
+ den Notizen.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:himmelfahrt-mohammeds-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY;LANGUAGE=de:Nacht der Himmelsreise (Miradsch)
+DESCRIPTION;LANGUAGE=de:Nach islamischer Überlieferung wurde der Prophet M
+ ohammed in einer einzigen Nacht von Mekka nach Jerusalem getragen und von 
+ dort durch die Himmel. Dabei erhielt er den Auftrag zum täglichen Gebet. 
+ Viele verbringen den Abend mit Gebet\, Koranlesung und Erzählungen. In de
+ r Türkei werden die Moscheen beleuchtet\, daher der Name Miraç Kandili.\
+ n\nZum Datum: Beginnt am Abend davor: Montag\, 4. Januar\, mit Sonnenunter
+ gang. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und Gemeinde ka
+ nn es einen Tag früher oder später sein. Nicht alle Muslime begehen dies
+ e Nacht.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 2027 (T
+ ürkei)\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:armenische-weihnacht-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=de:Armenisches Weihnachten und Theophanie
+DESCRIPTION;LANGUAGE=de:Die Armenisch-Apostolische Kirche feiert Geburt und
+  Taufe Jesu an einem einzigen Tag. So war es in der frühen Kirche vielero
+ rts üblich\, bevor sich der 25. Dezember verbreitete. Im Gottesdienst wir
+ d Wasser gesegnet und mit nach Hause genommen.\n\nZum Datum: Die armenisch
+ e Gemeinde in Jerusalem feiert nach altem Kalender später im Januar.\n\nD
+ atum geprüft mit: Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:epiphanias-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY;LANGUAGE=de:Heilige Drei Könige (Epiphanias)
+DESCRIPTION;LANGUAGE=de:Die Bibel erzählt von Sterndeutern\, die einem Ste
+ rn zum neugeborenen Jesus folgen. Dass es drei Könige waren\, ist später
+ e Überlieferung. Sternsinger ziehen von Haus zu Haus\, sammeln für Kinde
+ r in Not und schreiben mit Kreide einen Segen über die Tür: 20*C+M+B*27.
+  Die Buchstaben stehen für Christus mansionem benedicat\, Christus segne 
+ dieses Haus.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kale
+ nder 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:orthodoxe-weihnacht-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY;LANGUAGE=de:Weihnachten nach altem Kalender
+DESCRIPTION;LANGUAGE=de:Die Kirchen in Russland\, Serbien und Georgien sowi
+ e Kopten und Äthiopier halten am alten Kalender fest\, der 13 Tage nachge
+ ht. Ihr Weihnachten liegt deshalb am 7. Januar. Nach langem Fasten isst ma
+ n am Vorabend vielerorts ohne Fleisch\, sobald der erste Stern zu sehen is
+ t. In Äthiopien heißt das Fest Genna\, dort gehört auch ein Hockeyspiel
+  gleichen Namens dazu.\n\nZum Datum: Schon am Vorabend wird gefeiert: Mitt
+ woch\, 6. Januar. Griechische\, rumänische und bulgarische Orthodoxe feie
+ rn am 25. Dezember. Die Orthodoxe Kirche der Ukraine hat 2023 ebenfalls do
+ rthin gewechselt.\n\nDatum geprüft mit: Office Holidays\, Äthiopien 2027
+ \; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-gobind-singh-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY;LANGUAGE=de:Geburtstag von Guru Gobind Singh
+DESCRIPTION;LANGUAGE=de:Der zehnte Guru gründete 1699 die Khalsa\, die Gem
+ einschaft der getauften Sikhs\, und bestimmte die heilige Schrift zu seine
+ m Nachfolger. Er war Dichter und Heerführer. Im Gurdwara\, dem Gebetshaus
+  der Sikhs\, wird aus der Schrift gelesen und gesungen\, danach essen alle
+  gemeinsam.\n\nZum Datum: Nach dem festen Nanakshahi-Kalender feiern manch
+ e Gemeinden am 5. Januar.\n\nDatum geprüft mit: University of Southern Ca
+ lifornia\, Sikh Holy Days\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Sikhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:makar-sankranti-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY;LANGUAGE=de:Makar Sankranti und Pongal
+DESCRIPTION;LANGUAGE=de:Die Sonne tritt nach indischer Rechnung in das Zeic
+ hen Steinbock\, die Tage werden spürbar länger. Im Norden lässt man Dra
+ chen steigen und verschenkt Süßes aus Sesam und Rohzucker. In Tamil Nadu
+  heißt das Erntefest Pongal: Frischer Reis kocht mit Milch auf\, bis er 
+ über den Topfrand quillt\, als Zeichen für Fülle.\n\nZum Datum: Manche 
+ Kalender nennen den 14. Januar. In Tamil Nadu dauert Pongal mehrere Tage.\
+ n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; St
+ adt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:timkat-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY;LANGUAGE=de:Theophanie nach altem Kalender und Timkat
+DESCRIPTION;LANGUAGE=de:Gefeiert wird die Taufe Jesu im Jordan. In Osteurop
+ a werden Gewässer gesegnet\, und manche tauchen ins eiskalte Wasser. In 
+ Äthiopien und Eritrea heißt das Fest Timkat: In festlichen Zügen werden
+  die Tabots\, heilige Tafeln der Kirchen\, zum Wasser getragen\, dort wird
+  die Nacht durchgebetet und am Morgen das Wasser gesegnet.\n\nZum Datum: S
+ chon am Vorabend wird gefeiert: Montag\, 18. Januar. Kirchen mit neuem Kal
+ ender feiern Theophanie am 6. Januar.\n\nDatum geprüft mit: Office Holida
+ ys\, Äthiopien 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:berat-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY;LANGUAGE=de:Nacht der Vergebung (Berat)
+DESCRIPTION;LANGUAGE=de:In der Mitte des Monats Schaban\, gut zwei Wochen v
+ or Ramadan\, bitten viele Muslime um Vergebung und versöhnen sich mit and
+ eren. Manche beten lange\, fasten am folgenden Tag oder besuchen Gräber. 
+ Für viele beginnt damit die innere Vorbereitung auf den Fastenmonat.\n\nZ
+ um Datum: Beginnt am Abend davor: Freitag\, 22. Januar\, mit Sonnenunterga
+ ng. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und Gemeinde kann
+  es einen Tag früher oder später sein. Nicht alle Muslime begehen diese 
+ Nacht.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 2027 (Tü
+ rkei)\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:tu-bischwat-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY;LANGUAGE=de:Tu biSchwat
+DESCRIPTION;LANGUAGE=de:Das Neujahr der Bäume. In Israel blühen um diese 
+ Zeit die ersten Mandelbäume. Man isst Früchte\, besonders solche aus der
+  Bibel wie Feigen\, Datteln\, Trauben und Granatäpfel\, und pflanzt Bäum
+ e. Heute denken viele an diesem Tag auch über den Schutz der Umwelt nach.
+ \n\nZum Datum: Beginnt am Abend davor: Freitag\, 22. Januar\, mit Sonnenun
+ tergang.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt 
+ Köln\, Diversity-Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:setsubun-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY;LANGUAGE=de:Setsubun (Japan)
+DESCRIPTION;LANGUAGE=de:Am Tag vor dem Frühlingsanfang des alten Kalenders
+  treibt Japan das Unglück aus. Jemand setzt eine Dämonenmaske auf\, die 
+ anderen werfen geröstete Sojabohnen und rufen sinngemäß: Dämonen hinau
+ s\, Glück herein. Danach isst man so viele Bohnen\, wie man Jahre zählt.
+ \n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:weiberfastnacht-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY;LANGUAGE=de:Weiberfastnacht
+DESCRIPTION;LANGUAGE=de:Am Donnerstag vor Aschermittwoch übernehmen im Rhe
+ inland die Frauen das Kommando\, stürmen Rathäuser und schneiden Männer
+ n die Krawatte ab. Der Brauch geht auf Bonn-Beuel zurück\, wo Wäscherinn
+ en 1824 ein eigenes Komitee gründeten. Im Südwesten heißt der Tag Schmo
+ tziger Donnerstag\, benannt nach dem in Schmalz gebackenen Gebäck.\n\nDat
+ um geprüft mit: Wikipedia\, Date of Easter\; Stadt Köln\, Diversity-Kale
+ nder 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:fruehlingsfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY;LANGUAGE=de:Chinesisches Neujahr (Frühlingsfest)
+DESCRIPTION;LANGUAGE=de:Mit dem Neumond beginnt das Jahr der Ziege. Am Vora
+ bend kommt die Familie zum großen Essen zusammen\, oft nach langer Reise.
+  Rote Schriftbänder hängen an den Türen\, Kinder bekommen Geld in roten
+  Umschlägen\, Löwentänze und Feuerwerk sollen Unglück vertreiben. Gefe
+ iert wird bis zum Laternenfest am 15. Tag.\n\nZum Datum: Schon am Vorabend
+  wird gefeiert: Freitag\, 5. Februar.\n\nDatum geprüft mit: Hong Kong Obs
+ ervatory\, Mondkalender 2027\; Office Holidays\, Vietnam 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:tet-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY;LANGUAGE=de:Tết Nguyên Đán (Vietnam)
+DESCRIPTION;LANGUAGE=de:Das vietnamesische Neujahr ist das wichtigste Famil
+ ienfest des Landes. Vorher werden Schulden beglichen\, das Haus geputzt un
+ d Zweige mit Pfirsich- oder Aprikosenblüten aufgestellt. Auf den Tisch ko
+ mmt gefüllter Klebreis\, im Norden viereckig als Bánh chưng. Wer am ers
+ ten Tag als Erster das Haus betritt\, soll das Glück des Jahres mitbringe
+ n\, also lädt man diese Person gezielt ein.\n\nZum Datum: Schon am Vorabe
+ nd wird gefeiert: Freitag\, 5. Februar.\n\nDatum geprüft mit: Office Holi
+ days\, Vietnam 2027\; Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:losar-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=de:Losar\, tibetisches Neujahr
+DESCRIPTION;LANGUAGE=de:Zuerst wird das alte Jahr hinausgekehrt: Haus putze
+ n\, eine Suppe mit Teigklößen essen\, in denen kleine Botschaften verste
+ ckt sind\, und Unheil mit Feuer und Lärm vertreiben. Dann folgen Tage mit
+  Besuchen\, neuen Gebetsfahnen\, Gaben auf dem Hausaltar und Klostertänze
+ n in Masken. Man wünscht sich Tashi Delek.\n\nZum Datum: Gefeiert wird me
+ hrere Tage. In Teilen des Himalaja\, etwa in Nepal\, gelten andere Termine
+ .\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\;
+  Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:seollal-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY;LANGUAGE=de:Seollal (Korea)
+DESCRIPTION;LANGUAGE=de:Zum koreanischen Neujahr verneigen sich die Jünger
+ en tief vor den Älteren und bekommen gute Wünsche und etwas Geld. Morgen
+ s gedenkt man der Ahnen mit einem gedeckten Tisch. Dann gibt es Tteokguk\,
+  eine Suppe mit Scheiben von Reiskuchen\, mit der man nach alter Zählung 
+ ein Jahr älter wird.\n\nZum Datum: 2027 liegt Seollal einen Tag nach dem 
+ chinesischen Neujahr: Der Neumond fällt in China noch auf den 6.\, in Kor
+ ea durch die Zeitzone schon auf den 7. Februar.\n\nDatum geprüft mit: tim
+ eanddate\, Feiertage in Südkorea 2027\; Hong Kong Observatory\, Mondkalen
+ der 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ramadan-beginn-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY;LANGUAGE=de:Ramadan beginnt
+DESCRIPTION;LANGUAGE=de:Der erste Fastentag. Einen Mondmonat lang essen und
+  trinken gläubige Muslime von der Morgendämmerung bis Sonnenuntergang ni
+ chts. Kinder\, Kranke\, Schwangere und Reisende sind ausgenommen. Es geht 
+ um Selbstbeherrschung\, Dankbarkeit und Mitgefühl\, und viele spenden meh
+ r als sonst. Abends beim Iftar isst man gemeinsam\, oft beginnend mit Datt
+ eln und Wasser. Üblicher Gruß: Ramadan Mubarak oder Ramadan Karim.\n\nZu
+ m Datum: Beginnt am Abend davor: Sonntag\, 7. Februar\, mit Sonnenuntergan
+ g. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und Gemeinde kann 
+ es einen Tag früher oder später sein. Der Monat dauert 29 oder 30 Tage.\
+ n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 2027 (Türkei)\;
+  The National\, Ramadan 2027 und Mondsichtung\; Stadt Dortmund\, Interkult
+ ureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rosenmontag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY;LANGUAGE=de:Rosenmontag
+DESCRIPTION;LANGUAGE=de:Der Höhepunkt des rheinischen Karnevals. In Köln\
+ , Düsseldorf und Mainz rollen Wagen mit bissigen politischen Figuren durc
+ h die Stadt\, und es regnet Süßigkeiten\, Kamelle genannt. Vor der Faste
+ nzeit durfte man noch einmal über die Stränge schlagen und sich über di
+ e Mächtigen lustig machen. In Köln ruft man Alaaf\, anderswo Helau.\n\nD
+ atum geprüft mit: Wikipedia\, Date of Easter\; Stadt Köln\, Diversity-Ka
+ lender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:hizir-fasten-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270212
+SUMMARY;LANGUAGE=de:Hızır-Fasten
+DESCRIPTION;LANGUAGE=de:Drei Tage im Winter fasten viele Aleviten zu Ehren 
+ von Hızır\, dem Helfer\, der Menschen in Not beisteht und unerkannt an d
+ ie Tür klopfen kann. Deshalb wird niemand abgewiesen. Zum Abschluss teilt
+  man Speisen\, darunter Kavut aus geröstetem Getreide\, und versammelt si
+ ch zum Cem\, dem gemeinsamen Gottesdienst.\n\nZum Datum: Je nach Herkunfts
+ region fasten Familien in einer anderen Woche zwischen Januar und März.\n
+ \nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\; St
+ adt Köln\, Diversity-Kalender 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aschermittwoch-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY;LANGUAGE=de:Aschermittwoch
+DESCRIPTION;LANGUAGE=de:Nach dem Karneval beginnt die Fastenzeit. In kathol
+ ischen Gottesdiensten zeichnet der Priester ein Aschekreuz auf die Stirn o
+ der streut Asche aufs Haupt\, als Erinnerung an die eigene Vergänglichkei
+ t. Bis Ostern verzichten viele auf Fleisch\, Alkohol oder andere Gewohnhei
+ ten. Die 40 Tage zählen ohne die Sonntage.\n\nDatum geprüft mit: Wikiped
+ ia\, Date of Easter\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vasant-panchami-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY;LANGUAGE=de:Vasant Panchami
+DESCRIPTION;LANGUAGE=de:Der Tag kündigt den Frühling an und gehört Saras
+ wati\, der Göttin von Wissen\, Musik und Sprache. Viele tragen Gelb wie d
+ ie blühenden Senffelder. Bücher und Instrumente werden vor ihr Bild gele
+ gt\, und mancherorts schreiben kleine Kinder an diesem Tag ihre ersten Buc
+ hstaben.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-De
+ lhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:parinirvana-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY;LANGUAGE=de:Parinirvana-Tag
+DESCRIPTION;LANGUAGE=de:Mahayana-Buddhisten denken an den Tod des Buddha\, 
+ der nach der Überlieferung mit 80 Jahren starb und endgültig ins Nirvana
+  einging. Der Tag lädt dazu ein\, über Vergänglichkeit nachzudenken und
+  sich an verstorbene Menschen zu erinnern. Man meditiert und liest aus den
+  Schriften über Buddhas letzte Tage.\n\nZum Datum: Manche Gemeinden begeh
+ en den Tag am 8. Februar.\n\nDatum geprüft mit: Stadt Dortmund\, Interkul
+ tureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:laternenfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY;LANGUAGE=de:Laternenfest (China)
+DESCRIPTION;LANGUAGE=de:Der erste Vollmond des Mondjahres beendet die Neuja
+ hrszeit. Straßen und Parks leuchten voller Laternen\, an manchen hängen 
+ Rätsel zum Lösen. Gegessen werden Tangyuan\, gefüllte Klöße aus Klebr
+ eis. Ihre runde Form steht für die Familie\, die beisammen ist.\n\nDatum 
+ geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:magha-puja-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY;LANGUAGE=de:Magha Puja (Makha Bucha)
+DESCRIPTION;LANGUAGE=de:Der Überlieferung nach kamen 1250 Schüler ohne Ve
+ rabredung zum Buddha\, und er fasste seine Lehre für sie zusammen: Schlec
+ htes lassen\, Gutes tun\, den Geist reinigen. In Thailand\, Laos und Kambo
+ dscha gehen Gläubige am Abend mit Kerze\, Räucherstäbchen und Lotosblü
+ te dreimal um den Tempel.\n\nZum Datum: Eingetragen ist der thailändische
+  Termin.\n\nDatum geprüft mit: Office Holidays\, Thailand 2027\; Stadt Do
+ rtmund\, Interkultureller Kalender 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:lailat-al-qadr-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY;LANGUAGE=de:Nacht der Bestimmung (Lailat al-Qadr)
+DESCRIPTION;LANGUAGE=de:In dieser Nacht begann nach islamischem Glauben die
+  Offenbarung des Korans. Er selbst nennt sie besser als tausend Monate. Vi
+ ele bleiben wach\, beten und lesen im Koran. In der Türkei heißt sie Kad
+ ir Gecesi.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 5. März\, mit 
+ Sonnenuntergang. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und 
+ Gemeinde kann es einen Tag früher oder später sein. Das genaue Datum gil
+ t als verborgen. Verbreitet ist die 27. Nacht des Ramadan\, viele achten a
+ uf alle ungeraden Nächte der letzten zehn Tage.\n\nDatum geprüft mit: İ
+ slam ve İhsan\, religiöse Tage 2027 (Türkei)\; Stadt Köln\, Diversity-
+ Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:maha-shivaratri-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY;LANGUAGE=de:Maha Shivaratri
+DESCRIPTION;LANGUAGE=de:Die große Nacht Shivas wird eher still als ausgela
+ ssen begangen. Viele fasten\, bleiben bis zum Morgen wach und übergießen
+  das Lingam\, ein Sinnbild Shivas\, mit Wasser oder Milch. Erzählt wird u
+ nter anderem von Shivas Hochzeit mit Parvati und von seinem kosmischen Tan
+ z.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\;
+  Drik Panchang\, Hindukalender 2027 (Berlin)\; Stadt Dortmund\, Interkultu
+ reller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-fitr-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270312
+SUMMARY;LANGUAGE=de:Fest des Fastenbrechens (Eid al-Fitr)
+DESCRIPTION;LANGUAGE=de:Der Ramadan ist geschafft. Nach dem Festgebet am Mo
+ rgen besucht man Familie und Freunde\, trägt schöne Kleidung und bekommt
+  überall etwas Süßes angeboten. Kinder erhalten Geschenke oder Geld. Sc
+ hon vorher geben Muslime eine Spende\, damit auch Ärmere feiern können. 
+ Im Deutschen hört man oft Zuckerfest\, viele sagen lieber Ramadanfest. Ü
+ blicher Gruß: Eid Mubarak.\n\nZum Datum: Beginnt am Abend davor: Montag\,
+  8. März\, mit Sonnenuntergang. Vorausberechnetes Datum. Je nach Mondsich
+ tung\, Land und Gemeinde kann es einen Tag früher oder später sein. Wird
+  die Mondsichel am 29. Fastentag nicht gesehen\, beginnt das Fest am 10. M
+ ärz.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 2027 (Tür
+ kei)\; The National\, Ramadan 2027 und Mondsichtung\; Stadt Dortmund\, Int
+ erkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:st-patrick-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY;LANGUAGE=de:Saint Patrick’s Day (Irland)
+DESCRIPTION;LANGUAGE=de:Patrick kam im 5. Jahrhundert als Sklave aus Britan
+ nien nach Irland\, floh und kehrte als Missionar zurück. Mit dem dreiblä
+ ttrigen Klee soll er die Dreifaltigkeit erklärt haben. Der irische Nation
+ alfeiertag wird vor allem durch Ausgewanderte in den USA zum weltweiten St
+ raßenfest in Grün.\n\nDatum geprüft mit: Stadt Köln\, Diversity-Kalend
+ er 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:bahai-naw-ruz-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY;LANGUAGE=de:Naw-Rúz\, Neujahr der Bahá’í
+DESCRIPTION;LANGUAGE=de:Mit der Tagundnachtgleiche beginnt das Jahr 184 der
+  Bahá’í-Zeitrechnung. Zugleich endet eine 19-tägige Fastenzeit\, daru
+ m gehört ein gemeinsames Essen dazu. Das Fest geht auf das altpersische N
+ ouruz zurück\, denn die Religion entstand im 19. Jahrhundert im Iran. Fes
+ te Rituale gibt es kaum\, jede Gemeinde gestaltet den Tag selbst.\n\nZum D
+ atum: Beginnt am Abend davor: Samstag\, 20. März\, mit Sonnenuntergang.\n
+ \nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 2027\; bahai.or
+ g\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:nouruz-1406@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY;LANGUAGE=de:Nouruz und Newroz
+DESCRIPTION;LANGUAGE=de:Das neue Jahr beginnt mit dem Frühling. In Iran\, 
+ Afghanistan und Zentralasien ist Nouruz ein Familienfest. Man deckt den Ha
+ ft-Sin-Tisch mit sieben Dingen\, deren persische Namen mit S beginnen\, et
+ wa Apfel\, Knoblauch und junge Weizensprossen. Kurden feiern Newroz mit gr
+ oßen Feuern\, Musik und Tanz. Sie erzählen vom Schmied Kawa\, der den Ty
+ rannen Dehak stürzte\, und verbinden den Tag oft mit dem Wunsch nach Frei
+ heit.\n\nZum Datum: Schon am Vorabend wird gefeiert: Samstag\, 20. März. 
+ Die Tagundnachtgleiche tritt 2027 am 20. März um 21:24 Uhr deutscher Zeit
+  ein. In Teheran ist es dann fast Mitternacht\, darum gilt der 21. März a
+ ls Neujahrstag des Jahres 1406.\n\nDatum geprüft mit: Wikipedia\, Nowruz 
+ (Mittagsregel\, Tagundnachtgleiche)\; Stadt Köln\, Diversity-Kalender 202
+ 7\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Iran und Kurdistan
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:palmsonntag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY;LANGUAGE=de:Palmsonntag
+DESCRIPTION;LANGUAGE=de:Mit diesem Sonntag beginnt die Karwoche. Jesus zog 
+ nach den Evangelien auf einem Esel in Jerusalem ein\, und die Menge begrü
+ ßte ihn mit Palmzweigen. Hierzulande nimmt man oft Buchsbaum oder Weidenk
+ ätzchen\, die gesegnet und zu Hause aufgehängt werden.\n\nDatum geprüft
+  mit: Wikipedia\, Date of Easter
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sultan-nevruz-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY;LANGUAGE=de:Nevruz\, Geburtstag des heiligen Ali
+DESCRIPTION;LANGUAGE=de:Zum Frühlingsanfang feiern Aleviten zugleich die G
+ eburt Alis\, des Schwiegersohns des Propheten Mohammed\, der für sie eine
+  zentrale Rolle spielt. In den Cem-Häusern wird gemeinsam gebetet\, gesun
+ gen und Saz gespielt\, die Langhalslaute. Frauen und Männer drehen sich d
+ abei im Semah.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Ka
+ lender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:holi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY;LANGUAGE=de:Holi
+DESCRIPTION;LANGUAGE=de:Beim Fest der Farben bewerfen sich Freunde und Frem
+ de mit buntem Pulver und Wasser\, und für einen Tag zählen Rang und Alte
+ r weniger. Am Abend davor brennt das Holika-Feuer. Es erinnert an Prahlada
+ \, der wegen seines Glaubens an Vishnu verbrannt werden sollte und unverse
+ hrt blieb\, während die Dämonin Holika in den Flammen umkam.\n\nZum Datu
+ m: Schon am Vorabend wird gefeiert: Sonntag\, 21. März. Der genaue Tag ka
+ nn in Indien von Region zu Region um einen Tag abweichen.\n\nDatum geprüf
+ t mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hi
+ ndukalender 2027 (Berlin)\; Stadt Dortmund\, Interkultureller Kalender 202
+ 7
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:hola-mohalla-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270326
+SUMMARY;LANGUAGE=de:Hola Mohalla
+DESCRIPTION;LANGUAGE=de:Guru Gobind Singh setzte neben das Farbenfest Holi 
+ ein eigenes Treffen\, bei dem Mut und Können im Mittelpunkt stehen. In An
+ andpur Sahib im Punjab zeigen Sikhs Reitkunst\, Schwertkampf und die Kampf
+ kunst Gatka. Dazu gehören Gesang\, Dichtung und große Gemeinschaftsküch
+ en für alle.\n\nDatum geprüft mit: University of Southern California\, S
+ ikh Holy Days\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Sikhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:purim-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY;LANGUAGE=de:Purim
+DESCRIPTION;LANGUAGE=de:Laut und ausgelassen: Im Buch Ester rettet die jüd
+ ische Königin ihr Volk vor den Mordplänen des Ministers Haman. In der Sy
+ nagoge wird die Geschichte vorgelesen\, und sobald Hamans Name fällt\, ma
+ chen alle Krach. Dazu gehören Verkleidungen\, Geschenke mit Essen\, Gaben
+  an Arme und dreieckiges Gebäck namens Hamantaschen.\n\nZum Datum: Beginn
+ t am Abend davor: Montag\, 22. März\, mit Sonnenuntergang. In Jerusalem w
+ ird einen Tag später gefeiert.\n\nDatum geprüft mit: Hebcal\, jüdische 
+ Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:gruendonnerstag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY;LANGUAGE=de:Gründonnerstag
+DESCRIPTION;LANGUAGE=de:Der Tag erinnert an das letzte Abendmahl Jesu mit s
+ einen Jüngern. Nach dem Johannesevangelium wusch er ihnen dabei die Füß
+ e\, was manche Gemeinden bis heute nachvollziehen. In katholischen Kirchen
+  schweigen danach die Glocken bis zur Osternacht. Der Name kommt vermutlic
+ h nicht von der Farbe\, sicher geklärt ist er nicht.\n\nDatum geprüft mi
+ t: Wikipedia\, Date of Easter\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:karfreitag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY;LANGUAGE=de:Karfreitag
+DESCRIPTION;LANGUAGE=de:Christen gedenken der Kreuzigung Jesu. Altäre sind
+  schmucklos\, die Orgel schweigt vielerorts\, und viele essen kein Fleisch
+ . Der erste Teil des Namens stammt vom althochdeutschen Wort für Klage\, 
+ Kara. In Deutschland ist es ein stiller Feiertag.\n\nDatum geprüft mit: W
+ ikipedia\, Date of Easter\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ostern-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270330
+SUMMARY;LANGUAGE=de:Ostern
+DESCRIPTION;LANGUAGE=de:Das wichtigste Fest der Christenheit: Jesus ist nac
+ h christlichem Glauben von den Toten auferstanden. In der Osternacht wird 
+ aus dem Dunkel heraus eine Kerze entzündet und das Licht weitergegeben. E
+ ier stehen für neues Leben\, Osterfeuer und Hase kommen aus dem Brauchtum
+ . Der Termin ist der Sonntag nach dem ersten Frühlingsvollmond nach kirch
+ licher Rechnung.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt
+  Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sizdah-bedar-1406@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY;LANGUAGE=de:Sizdah Bedar\, Tag im Grünen
+DESCRIPTION;LANGUAGE=de:Am 13. Tag des neuen Jahres bleibt in Iran kaum jem
+ and zu Hause\, denn das könnte Unglück bringen. Familien packen Essen ei
+ n und verbringen den Tag in Parks und an Flüssen. Die Weizensprossen vom 
+ Neujahrstisch werden ins Wasser geworfen. Zuvor knoten viele zwei Halme zu
+ sammen und wünschen sich etwas.\n\nDatum geprüft mit: Wikipedia\, Nowruz
+  (Mittagsregel\, Tagundnachtgleiche)
+CATEGORIES:Iran und Kurdistan
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:qingming-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY;LANGUAGE=de:Qingming\, Totengedenken (China)
+DESCRIPTION;LANGUAGE=de:Familien besuchen die Gräber ihrer Vorfahren\, rei
+ nigen sie und legen Speisen\, Blumen und Räucherwerk nieder. Manche verbr
+ ennen Papiergeld für die Verstorbenen. Weil es zugleich das Fest des hell
+ en Frühlings ist\, folgt danach oft ein Ausflug ins Grüne oder ein Nachm
+ ittag mit Drachen.\n\nDatum geprüft mit: Hong Kong Observatory\, Mondkale
+ nder 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ugadi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY;LANGUAGE=de:Ugadi und Gudi Padwa
+DESCRIPTION;LANGUAGE=de:Neujahr nach dem Mondkalender in Karnataka\, Andhra
+  Pradesh\, Telangana und Maharashtra. Zu Ugadi mischt man eine Speise aus 
+ süßen\, sauren\, salzigen\, scharfen und bitteren Zutaten\, denn das neu
+ e Jahr wird von allem etwas bringen. In Maharashtra steht vor vielen Häus
+ ern die Gudi\, ein geschmückter Stab mit Stoff und Gefäß.\n\nDatum gepr
+ üft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\,
+  Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:hana-matsuri-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY;LANGUAGE=de:Hana Matsuri\, Buddhas Geburtstag (Japan)
+DESCRIPTION;LANGUAGE=de:In japanischen Tempeln steht eine kleine Figur des 
+ neugeborenen Buddha in einem Häuschen aus Blüten. Besucher gießen süß
+ en Hortensientee über sie. Der Name bedeutet Blumenfest und passt zur Kir
+ schblüte. Andere Länder feiern die Geburt nach dem Mondkalender\, meist 
+ im Mai.\n\nDatum geprüft mit: Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:songkran-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY;LANGUAGE=de:Songkran\, thailändisches Neujahr
+DESCRIPTION;LANGUAGE=de:Mitten in der heißesten Zeit wird Thailand zur Was
+ serschlacht. Ursprünglich ist die Geste sanft: Man gießt duftendes Wasse
+ r über Buddhafiguren und über die Hände der Älteren und bittet um ihre
+ n Segen. Viele fahren zur Familie und bringen Gaben in den Tempel. Laos\, 
+ Kambodscha und Myanmar feiern zur selben Zeit verwandte Feste.\n\nDatum ge
+ prüft mit: Office Holidays\, Thailand 2027\; Stadt Dortmund\, Interkultur
+ eller Kalender 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:carsema-sor-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY;LANGUAGE=de:Çarşema Sor\, jesidisches Neujahr
+DESCRIPTION;LANGUAGE=de:Am Roten Mittwoch kam nach jesidischem Glauben Taus
+ î Melek\, der Engel Pfau\, auf die Erde und brachte ihr Leben. Familien f
+ ärben Eier\, schmücken die Türen mit roten Blumen und Eierschalen und b
+ esuchen die Gräber. In Lalisch im Nordirak\, dem wichtigsten Heiligtum\, 
+ brennen am Vorabend viele Öllichter.\n\nZum Datum: Beginnt am Abend davor
+ : Dienstag\, 13. April\, mit Sonnenuntergang. Regel: erster Mittwoch ab de
+ m 14. April.\n\nDatum geprüft mit: Wikipedia\, Yazidi New Year\; Stadt Do
+ rtmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalender
+  2027
+CATEGORIES:Jesidentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:solarneujahr-indien-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY;LANGUAGE=de:Puthandu\, tamilisches Neujahr
+DESCRIPTION;LANGUAGE=de:In Tamil Nadu und in tamilischen Familien weltweit 
+ beginnt das neue Sonnenjahr. Morgens fällt der erste Blick auf ein Tablet
+ t mit Früchten\, Blumen\, Gold und einem Spiegel. Danach geht es in den T
+ empel und zum gemeinsamen Essen. Andere Regionen Südasiens feiern um dies
+ elbe Zeit ihr eigenes Neujahr.\n\nZum Datum: Verwandte Neujahrsfeste\, etw
+ a in Bengalen oder Kerala\, können einen Tag später liegen.\n\nDatum gep
+ rüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Stadt Köln\, 
+ Diversity-Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vaisakhi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY;LANGUAGE=de:Vaisakhi
+DESCRIPTION;LANGUAGE=de:Im Punjab ist es das Fest der Weizenernte. Für Sik
+ hs ist es vor allem der Gründungstag der Khalsa: 1699 taufte Guru Gobind 
+ Singh die ersten fünf Mitglieder\, die ihr Leben für den Glauben geben w
+ ollten. Gemeinden ziehen singend durch die Straßen\, erneuern den Stoff a
+ m Fahnenmast des Gurdwaras und verteilen Essen an alle.\n\nZum Datum: Manc
+ he Kalender nennen den 13. April. Umzüge in Deutschland finden oft an ein
+ em Wochenende danach statt.\n\nDatum geprüft mit: University of Southern 
+ California\, Sikh Holy Days\; Stadt Dortmund\, Interkultureller Kalender 2
+ 027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Sikhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rama-navami-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY;LANGUAGE=de:Rama Navami
+DESCRIPTION;LANGUAGE=de:Gefeiert wird die Geburt Ramas\, des Helden im Epos
+  Ramayana und einer Gestalt Vishnus. Er gilt als Vorbild für Pflichtgefü
+ hl und Gerechtigkeit. In Tempeln und Familien wird aus dem Epos gelesen un
+ d gesungen\, kleine Rama-Figuren werden in Wiegen gelegt. Mit dem Tag ende
+ n die neun Nächte des Frühlings.\n\nZum Datum: Für Berlin nennt Drik Pa
+ nchang je nach Tradition den 14. oder 15. April.\n\nDatum geprüft mit: Dr
+ ik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalend
+ er 2027 (Berlin)\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mahavir-jayanti-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY;LANGUAGE=de:Mahavir Jayanti
+DESCRIPTION;LANGUAGE=de:Jains feiern die Geburt Mahaviras\, des 24. und let
+ zten Tirthankara\, eines Wegbereiters aus dem Leiden. Er lehrte\, keinem L
+ ebewesen zu schaden. Seine Bildnisse werden in Umzügen getragen und gewas
+ chen. Viele spenden\, kaufen Schlachttiere frei oder unterstützen Tierhei
+ me.\n\nZum Datum: Manche Kalender nennen den 18. April.\n\nDatum geprüft 
+ mit: Drik Panchang\, Jain-Kalender 2027
+CATEGORIES:Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ridvan-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270503
+SUMMARY;LANGUAGE=de:Riḍván-Fest
+DESCRIPTION;LANGUAGE=de:1863 verkündete Bahá’u’lláh in einem Garten 
+ bei Bagdad\, dass er der von Gott Verheißene sei. Der Garten bekam den Na
+ men Riḍván\, Paradies. Zwölf Tage lang wird daran erinnert\, am ersten
+ \, neunten und zwölften Tag ruht die Arbeit. In dieser Zeit wählen die G
+ emeinden auch ihre örtlichen Räte.\n\nZum Datum: Beginnt am Abend davor:
+  Dienstag\, 20. April\, mit Sonnenuntergang.\n\nDatum geprüft mit: Bahá'
+ í-Gemeinde Kanada\, Feiertage 2027\; bahai.org\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pessach-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270430
+SUMMARY;LANGUAGE=de:Pessach
+DESCRIPTION;LANGUAGE=de:Pessach erzählt vom Auszug aus der Sklaverei in Ä
+ gypten. Am Sederabend sitzt die Familie um einen Teller mit symbolischen S
+ peisen\, liest die Haggada und lässt das jüngste Kind vier Fragen stelle
+ n. Weil es beim Aufbruch keine Zeit gab\, den Teig gehen zu lassen\, isst 
+ man die ganze Woche ungesäuertes Brot\, Matze\, und meidet alles Gesäuer
+ te.\n\nZum Datum: Beginnt am Abend davor: Mittwoch\, 21. April\, mit Sonne
+ nuntergang. In Israel und in vielen liberalen Gemeinden dauert das Fest ei
+ nen Tag kürzer\, bis zum 28. April.\n\nDatum geprüft mit: Hebcal\, jüdi
+ sche Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:orthodoxer-karfreitag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY;LANGUAGE=de:Orthodoxer Karfreitag
+DESCRIPTION;LANGUAGE=de:Die Gemeinde trauert um den gekreuzigten Christus. 
+ Ein besticktes Tuch mit dem Bild des toten Jesus\, das Epitaph\, liegt mit
+  Blumen geschmückt in der Kirche und wird am Abend in einer Prozession ge
+ tragen. Viele fasten besonders streng.\n\nDatum geprüft mit: Wikipedia\, 
+ Date of Easter\; Office Holidays\, Äthiopien 2027\; Stadt Dortmund\, Inte
+ rkultureller Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:walpurgisnacht-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY;LANGUAGE=de:Walpurgisnacht
+DESCRIPTION;LANGUAGE=de:In der Nacht zum 1. Mai sollen sich die Hexen auf d
+ em Blocksberg treffen\, dem Brocken im Harz. Dort wird bis heute verkleide
+ t gefeiert. Benannt ist die Nacht ausgerechnet nach einer Heiligen\, der 
+ Äbtissin Walburga. In Schweden begrüßt man an diesem Abend mit großen 
+ Feuern und Chorgesang den Frühling\, anderswo stellt man Maibäume auf.\n
+ \nDatum geprüft mit: Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:orthodoxes-ostern-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270504
+SUMMARY;LANGUAGE=de:Orthodoxes Ostern (Pascha)
+DESCRIPTION;LANGUAGE=de:In der Nacht zum Sonntag wartet die Gemeinde im Dun
+ keln\, bis um Mitternacht das Osterlicht weitergereicht wird. Man begrüß
+ t sich mit Christus ist auferstanden und antwortet: Er ist wahrhaftig aufe
+ rstanden. Danach endet das lange Fasten mit rot gefärbten Eiern\, Lamm un
+ d süßem Osterbrot. Berechnet wird das Fest nach dem alten julianischen K
+ alender\, 2027 liegt es fünf Wochen nach dem westlichen Ostern.\n\nDatum 
+ geprüft mit: Wikipedia\, Date of Easter\; Office Holidays\, Äthiopien 20
+ 27\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jom-haschoa-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY;LANGUAGE=de:Jom haScho’a
+DESCRIPTION;LANGUAGE=de:Gedenktag für die sechs Millionen Jüdinnen und Ju
+ den\, die im Nationalsozialismus ermordet wurden\, und für den jüdischen
+  Widerstand. In Israel stehen beim Klang der Sirenen Verkehr und Alltag f
+ ür zwei Minuten still. Gemeinden weltweit zünden Kerzen an und lesen Nam
+ en vor. Kein Festtag\, sondern ein stilles Erinnern.\n\nZum Datum: Beginnt
+  am Abend davor: Montag\, 3. Mai\, mit Sonnenuntergang.\n\nDatum geprüft 
+ mit: Hebcal\, jüdische Feiertage 2027\; Stadt Köln\, Diversity-Kalender 
+ 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:christi-himmelfahrt-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY;LANGUAGE=de:Christi Himmelfahrt
+DESCRIPTION;LANGUAGE=de:Am 40. Tag der Osterzeit kehrte Jesus nach biblisch
+ er Erzählung zu Gott zurück. Katholische Gemeinden ziehen betend durch d
+ ie Felder\, evangelische feiern den Gottesdienst gern im Freien. Dass am s
+ elben Tag Vatertag gefeiert wird\, ist eine weltliche Gewohnheit in Deutsc
+ hland.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmund\
+ , Interkultureller Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:hidirellez-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY;LANGUAGE=de:Hıdırellez
+DESCRIPTION;LANGUAGE=de:In der Nacht zum 6. Mai treffen sich der Sage nach 
+ Hızır\, der dem Land beisteht\, und İlyas\, der über das Wasser wacht.
+  Man legt Wünsche unter einen Rosenstrauch\, springt über Feuer und feie
+ rt den Sommeranfang im Freien. Das Fest verbindet Aleviten\, Sunniten und 
+ Roma in der Türkei und auf dem Balkan.\n\nZum Datum: Schon am Vorabend wi
+ rd gefeiert: Mittwoch\, 5. Mai.\n\nDatum geprüft mit: Stadt Dortmund\, In
+ terkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:buddhas-geburtstag-ostasien-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY;LANGUAGE=de:Buddhas Geburtstag (Korea\, China)
+DESCRIPTION;LANGUAGE=de:Am achten Tag des vierten Mondmonats feiern Korea\,
+  Hongkong und viele chinesische Gemeinden die Geburt des Buddha. In Korea 
+ schmücken Tausende Lotoslaternen Tempel und Straßen\, und Besucher bekom
+ men dort oft ein einfaches Essen. Auch das Übergießen einer kleinen Budd
+ hafigur mit Wasser gehört dazu.\n\nDatum geprüft mit: timeanddate\, Feie
+ rtage in Südkorea 2027\; Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Buddhismus,Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-al-adha-1448@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270520
+SUMMARY;LANGUAGE=de:Opferfest (Eid al-Adha)
+DESCRIPTION;LANGUAGE=de:Das höchste Fest im Islam fällt in die Zeit der P
+ ilgerfahrt nach Mekka. Es erinnert an Abraham\, der bereit war\, seinen So
+ hn zu opfern\, bis Gott ihn davon befreite und ein Tier an dessen Stelle t
+ rat. Wer es sich leisten kann\, lässt ein Tier schlachten und teilt das F
+ leisch mit Familie\, Nachbarn und Bedürftigen. Viele spenden stattdessen 
+ Geld.\n\nZum Datum: Beginnt am Abend davor: Samstag\, 15. Mai\, mit Sonnen
+ untergang. Vorausberechnetes Datum. Je nach Mondsichtung\, Land und Gemein
+ de kann es einen Tag früher oder später sein. Einige Länder rechnen mit
+  dem 17. Mai.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse Tage 20
+ 27 (Türkei)\; timeanddate\, Feiertage im Iran 2027\; Stadt Dortmund\, Int
+ erkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:pfingsten-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270518
+SUMMARY;LANGUAGE=de:Pfingsten
+DESCRIPTION;LANGUAGE=de:Fünfzig Tage nach Ostern\, den Ostersonntag mitgez
+ ählt\, kam nach der Apostelgeschichte der Heilige Geist über die Jünger
+ \, sodass Menschen vieler Sprachen sie verstanden. Pfingsten gilt deshalb 
+ als Geburtstag der Kirche. Taube und Feuerzungen sind die typischen Bilder
+  dafür.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmun
+ d\, Interkultureller Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vesak-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY;LANGUAGE=de:Vesakh
+DESCRIPTION;LANGUAGE=de:Der wichtigste Tag im Buddhismus. In der Theravada-
+ Tradition fallen Geburt\, Erleuchtung und Tod des Buddha auf diesen einen 
+ Vollmond. Menschen bringen Blumen in die Tempel\, spenden\, essen vegetari
+ sch und zünden Lichter an. Sri Lanka hängt überall bunte Papierlaternen
+  auf und verteilt kostenlos Essen.\n\nZum Datum: Je nach Land und Schule k
+ ann der Termin abweichen. Deutsche Gemeinden feiern oft an einem Wochenend
+ e in der Nähe.\n\nDatum geprüft mit: Office Holidays\, Thailand 2027\; D
+ rik Panchang\, Hindukalender 2027 (Berlin)\; Stadt Dortmund\, Interkulture
+ ller Kalender 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:erklaerung-bab-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY;LANGUAGE=de:Erklärung des Báb
+DESCRIPTION;LANGUAGE=de:Am Abend des 22. Mai 1844 erklärte ein junger Kauf
+ mann in Schiras einem Suchenden\, dass mit ihm eine neue Zeit beginne. Er 
+ nannte sich Báb\, das Tor. Für Bahá’í ist dieser Abend der Anfang ih
+ rer Religion. Gemeinden erinnern daran nach Sonnenuntergang mit Gebeten un
+ d Erzählungen.\n\nZum Datum: Beginnt am Abend davor: Sonntag\, 23. Mai\, 
+ mit Sonnenuntergang.\n\nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Fei
+ ertage 2027\; bahai.org\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:lag-baomer-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY;LANGUAGE=de:Lag baOmer
+DESCRIPTION;LANGUAGE=de:Zwischen Pessach und Schawuot werden 49 Tage gezäh
+ lt\, die in vielen Gemeinden als ernste Zeit gelten. Der 33. Tag ist die A
+ usnahme: Es gibt Lagerfeuer\, Musik\, Ausflüge und viele Hochzeiten. Übe
+ rlieferungen verbinden ihn mit dem Ende einer Seuche unter den Schülern d
+ es Rabbi Akiva und mit Rabbi Schimon bar Jochai.\n\nZum Datum: Beginnt am 
+ Abend davor: Montag\, 24. Mai\, mit Sonnenuntergang.\n\nDatum geprüft mit
+ : Hebcal\, jüdische Feiertage 2027\; Stadt Köln\, Diversity-Kalender 202
+ 7
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:fronleichnam-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY;LANGUAGE=de:Fronleichnam
+DESCRIPTION;LANGUAGE=de:Ein katholisches Fest: Eine geweihte Hostie\, für 
+ Gläubige der Leib Christi\, wird in einer kostbaren Monstranz durch die S
+ traßen getragen. Mancherorts liegen Teppiche aus Blüten auf dem Weg. Das
+  Wort stammt aus dem Mittelhochdeutschen und bedeutet Leib des Herrn.\n\nD
+ atum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmund\, Interkult
+ ureller Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:hinscheiden-bahaullah-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY;LANGUAGE=de:Hinscheiden Bahá’u’lláhs
+DESCRIPTION;LANGUAGE=de:Bahá’u’lláh\, der Stifter der Religion\, star
+ b 1892 bei Akko im heutigen Israel\, nach Jahrzehnten in Gefangenschaft un
+ d Verbannung. Gläubige versammeln sich in den frühen Morgenstunden zum G
+ edenken. Seine Grabstätte in Bahdschí ist für sie der heiligste Ort der
+  Welt.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 28. Mai\, mit Sonne
+ nuntergang.\n\nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 20
+ 27\; bahai.org\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:islamisches-neujahr-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY;LANGUAGE=de:Islamisches Neujahr 1449
+DESCRIPTION;LANGUAGE=de:Mit dem Monat Muharram beginnt das Jahr 1449. Gezä
+ hlt wird ab der Hidschra\, dem Auszug Mohammeds und seiner Gefährten von 
+ Mekka nach Medina im Jahr 622. Der Tag wird meist ruhig begangen\, ohne Fe
+ uerwerk. Weil das reine Mondjahr rund elf Tage kürzer ist als das Sonnenj
+ ahr\, wandern alle islamischen Feste durch die Jahreszeiten.\n\nZum Datum:
+  Beginnt am Abend davor: Samstag\, 5. Juni\, mit Sonnenuntergang. Vorausbe
+ rechnetes Datum. Je nach Mondsichtung\, Land und Gemeinde kann es einen Ta
+ g früher oder später sein.\n\nDatum geprüft mit: İslam ve İhsan\, rel
+ igiöse Tage 2027 (Türkei)\; Stadt Dortmund\, Interkultureller Kalender 2
+ 027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:muharrem-fasten-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270618
+SUMMARY;LANGUAGE=de:Muharrem-Fasten
+DESCRIPTION;LANGUAGE=de:Zwölf Tage lang trauern Aleviten um Imam Hüseyin 
+ und die Toten von Kerbela im Jahr 680\, je ein Tag steht für einen der zw
+ ölf Imame. Viele verzichten auf Fleisch\, auf klares Wasser und auf Vergn
+ ügungen. Hochzeiten und Feiern werden verschoben. Es ist eine stille Zeit
+ \, keine Festzeit.\n\nZum Datum: Vorausberechnetes Datum. Je nach Mondsich
+ tung\, Land und Gemeinde kann es einen Tag früher oder später sein. Begi
+ nn und Ende können um einen Tag abweichen.\n\nDatum geprüft mit: Stadt D
+ ortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalende
+ r 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:drachenbootfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY;LANGUAGE=de:Drachenbootfest (Duanwu)
+DESCRIPTION;LANGUAGE=de:Lange Boote mit Drachenköpfen jagen im Takt der Tr
+ ommel übers Wasser. Erinnert wird an den Dichter Qu Yuan\, der sich aus K
+ ummer über sein Land in einem Fluss ertränkte. Die Menschen sollen Reis 
+ ins Wasser geworfen haben\, um seinen Leib zu schützen. Daher isst man Zo
+ ngzi\, in Blätter gewickelten Klebreis. Korea feiert am selben Tag Dano.\
+ n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:schawuot-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270613
+SUMMARY;LANGUAGE=de:Schawuot
+DESCRIPTION;LANGUAGE=de:Sieben Wochen nach Pessach feiert das Judentum\, da
+ ss Israel am Sinai die Tora erhielt. Manche lernen die ganze Nacht hindurc
+ h. Synagogen werden mit Grün geschmückt\, gelesen wird das Buch Rut\, un
+ d auf dem Tisch stehen gern Milchspeisen wie Käsekuchen. Zugleich ist es 
+ ein altes Erntefest.\n\nZum Datum: Beginnt am Abend davor: Donnerstag\, 10
+ . Juni\, mit Sonnenuntergang. In Israel und in vielen liberalen Gemeinden 
+ nur am 11. Juni.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\
+ ; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:aschura-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY;LANGUAGE=de:Aschura
+DESCRIPTION;LANGUAGE=de:Für Schiiten ist es ein Tag tiefer Trauer: Im Jahr
+  680 wurde Hussein\, der Enkel des Propheten\, bei Kerbela im heutigen Ira
+ k getötet. Umzüge und Trauerspiele halten die Erinnerung wach. Viele Sun
+ niten fasten freiwillig und denken an die Rettung des Mose vor dem Pharao.
+  Fröhliche Festgrüße passen an diesem Tag nicht.\n\nZum Datum: Beginnt 
+ am Abend davor: Montag\, 14. Juni\, mit Sonnenuntergang. Vorausberechnetes
+  Datum. Je nach Mondsichtung\, Land und Gemeinde kann es einen Tag früher
+  oder später sein.\n\nDatum geprüft mit: İslam ve İhsan\, religiöse T
+ age 2027 (Türkei)\; timeanddate\, Feiertage im Iran 2027\; Stadt Dortmund
+ \, Interkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-arjan-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY;LANGUAGE=de:Märtyrertod von Guru Arjan
+DESCRIPTION;LANGUAGE=de:Der fünfte Guru stellte die heilige Schrift der Si
+ khs zusammen und ließ den Goldenen Tempel in Amritsar vollenden. 1606 sta
+ rb er in Lahore nach Folter in der Haft des Mogulherrschers. Weil er in de
+ r größten Sommerhitze litt\, verteilen Sikhs an diesem Tag kühle\, sü
+ ße Getränke an alle\, die vorbeikommen.\n\nZum Datum: Nach anderer Kalen
+ dertradition liegt der Gedenktag an einem anderen Tag im Mai oder Juni.\n\
+ nDatum geprüft mit: University of Southern California\, Sikh Holy Days
+CATEGORIES:Sikhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:asure-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY;LANGUAGE=de:Aşure-Tag
+DESCRIPTION;LANGUAGE=de:Nach dem Muharrem-Fasten kochen Familien Aşure\, e
+ ine süße Speise aus vielen Zutaten\, meist zwölf: Weizen\, Bohnen\, Kic
+ hererbsen\, getrocknete Früchte\, Nüsse. Sie wird an Nachbarn verteilt\,
+  ganz gleich\, woran diese glauben. Aleviten danken damit für das Überle
+ ben von Zeynel Abidin\, Hüseyins Sohn.\n\nZum Datum: Vorausberechnetes Da
+ tum. Je nach Mondsichtung\, Land und Gemeinde kann es einen Tag früher od
+ er später sein. Kann um einen Tag abweichen.\n\nDatum geprüft mit: Stadt
+  Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalen
+ der 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:orthodoxes-pfingsten-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270622
+SUMMARY;LANGUAGE=de:Orthodoxes Pfingsten
+DESCRIPTION;LANGUAGE=de:Fünfzig Tage nach Pascha feiern orthodoxe Christen
+  das Kommen des Heiligen Geistes und zugleich die Dreifaltigkeit. Kirchen 
+ werden in vielen Ländern mit frischen Zweigen\, Gras und Blumen geschmüc
+ kt. Im Gottesdienst kniet die Gemeinde zum ersten Mal seit Ostern wieder z
+ um Gebet.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmu
+ nd\, Interkultureller Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:inti-raymi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY;LANGUAGE=de:Inti Raymi\, Sonnenfest (Peru)
+DESCRIPTION;LANGUAGE=de:Zur Wintersonnenwende auf der Südhalbkugel ehrten 
+ die Inka den Sonnengott Inti und baten um seine Rückkehr. Nach der spanis
+ chen Eroberung wurde das Fest verboten. Seit 1944 wird es in Cusco mit Hun
+ derten Mitwirkenden neu aufgeführt\, zum großen Teil auf Quechua.\n\nZum
+  Datum: In Ecuador und Argentinien wird einige Tage früher gefeiert.\n\nD
+ atum geprüft mit: Wikipedia\, Inti Raymi
+CATEGORIES:Amerikas
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:midsommar-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY;LANGUAGE=de:Midsommar (Schweden)
+DESCRIPTION;LANGUAGE=de:Wenn es kaum noch dunkel wird\, tanzt Schweden mit 
+ Blumenkränzen im Haar um eine geschmückte Stange\, auch das Lied von den
+  kleinen Fröschen gehört dazu. Es gibt Hering\, neue Kartoffeln und Erdb
+ eeren. Wer sieben Sorten Blumen unter das Kopfkissen legt\, träumt angebl
+ ich von der großen Liebe.\n\nZum Datum: Schon am Vorabend wird gefeiert: 
+ Freitag\, 25. Juni. Am meisten gefeiert wird am Freitag\, dem 25. Juni.\n\
+ nDatum geprüft mit: Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:vardavar-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY;LANGUAGE=de:Vardavar
+DESCRIPTION;LANGUAGE=de:Wer in Armenien an diesem Tag trocken bleiben will\
+ , bleibt besser zu Hause: Auf den Straßen übergießen sich alle mit Wass
+ er. Die Kirche feiert dabei die Verklärung Christi. Der Wasserbrauch ist 
+ wohl älter als das Christentum und wird oft mit der Göttin Astghik verbu
+ nden. Das Fest liegt 98 Tage nach Ostern.\n\nDatum geprüft mit: Stadt Kö
+ ln\, Diversity-Kalender 2027\; Wikipedia\, Date of Easter
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rath-yatra-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY;LANGUAGE=de:Rath Yatra\, Wagenfest von Puri
+DESCRIPTION;LANGUAGE=de:In Puri an der indischen Ostküste verlassen Jagann
+ ath\, sein Bruder Balabhadra und seine Schwester Subhadra ihren Tempel. Me
+ nschenmengen ziehen die drei gewaltigen Holzwagen an Seilen durch die Stad
+ t. So kommen die Götter auch zu denen\, die den Tempel sonst nicht betret
+ en. Umzüge gibt es inzwischen in vielen Ländern.\n\nZum Datum: Umzüge a
+ ußerhalb Indiens finden oft an einem anderen Tag im Sommer statt.\n\nDatu
+ m geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panc
+ hang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:martyrium-bab-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY;LANGUAGE=de:Märtyrertod des Báb
+DESCRIPTION;LANGUAGE=de:Der Báb wurde 1850 in Täbris wegen seiner Lehre 
+ öffentlich erschossen\, er war erst 30 Jahre alt. Bahá’í gedenken sei
+ ner gegen Mittag\, der Stunde der Hinrichtung\, mit Gebeten. Sein Schrein 
+ mit der goldenen Kuppel steht heute in Haifa.\n\nZum Datum: Beginnt am Abe
+ nd davor: Freitag\, 9. Juli\, mit Sonnenuntergang.\n\nDatum geprüft mit: 
+ Bahá'í-Gemeinde Kanada\, Feiertage 2027\; bahai.org\, Kalender
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:asalha-puja-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY;LANGUAGE=de:Asalha Puja
+DESCRIPTION;LANGUAGE=de:Nach seiner Erleuchtung hielt der Buddha bei Varana
+ si seine erste Lehrrede vor fünf Gefährten. Damit begann die buddhistisc
+ he Gemeinschaft. Am Tag darauf ziehen sich Mönche in Thailand für die dr
+ ei Monate der Regenzeit in ihre Klöster zurück. Gläubige schenken ihnen
+  dafür große Kerzen.\n\nZum Datum: Der 18. Juli steht in thailändischen
+  und deutschen Kalendern\, einzelne Listen nennen den 19. Juli.\n\nDatum g
+ eprüft mit: Kapook\, thailändischer Kalender Juli 2027\; Stadt Dortmund\
+ , Interkultureller Kalender 2027\; Office Holidays\, Thailand 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-purnima-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY;LANGUAGE=de:Guru Purnima
+DESCRIPTION;LANGUAGE=de:An diesem Vollmond danken Menschen ihren Lehrerinne
+ n und Lehrern\, geistlichen wie weltlichen. Hindus denken besonders an Vya
+ sa\, dem das Epos Mahabharata zugeschrieben wird. Üblich sind Besuche\, B
+ lumen und das gemeinsame Nachdenken darüber\, was man von anderen gelernt
+  hat.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi
+ )\; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus,Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:qixi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY;LANGUAGE=de:Qixi (China)
+DESCRIPTION;LANGUAGE=de:Am siebten Tag des siebten Mondmonats bilden Elster
+ n der Sage nach eine Brücke über die Milchstraße\, damit die Weberin un
+ d der Kuhhirte sich sehen können. Früher baten Mädchen an diesem Abend 
+ um geschickte Hände\, heute gilt das Fest als chinesischer Tag der Verlie
+ bten.\n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:tischa-beaw-5787@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY;LANGUAGE=de:Tischa beAw
+DESCRIPTION;LANGUAGE=de:Der traurigste Tag im jüdischen Jahr erinnert an d
+ ie Zerstörung des Ersten und des Zweiten Tempels in Jerusalem und an weit
+ ere Katastrophen der jüdischen Geschichte. Gläubige fasten rund 25 Stund
+ en\, sitzen auf dem Boden oder auf niedrigen Hockern und hören die Klagel
+ ieder. Festgrüße sind unpassend.\n\nZum Datum: Beginnt am Abend davor: M
+ ittwoch\, 11. August\, mit Sonnenuntergang.\n\nDatum geprüft mit: Hebcal\
+ , jüdische Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender 20
+ 27
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:obon-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270816
+SUMMARY;LANGUAGE=de:Obon (Japan)
+DESCRIPTION;LANGUAGE=de:Für einige Tage kehren die Seelen der Ahnen nach H
+ ause zurück. Laternen weisen ihnen den Weg\, Gräber werden gepflegt\, un
+ d abends tanzt die Nachbarschaft den Bon Odori. Zum Abschied lässt man ma
+ ncherorts Lichter auf Flüssen treiben. Halb Japan ist dann auf Reisen zur
+  Familie.\n\nZum Datum: Einige Gegenden\, darunter Teile von Tokio\, begeh
+ en Obon schon Mitte Juli.\n\nDatum geprüft mit: Office Holidays\, Japan 2
+ 027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Ostasien,Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mawlid-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY;LANGUAGE=de:Geburtstag des Propheten (Mawlid)
+DESCRIPTION;LANGUAGE=de:Viele Muslime erinnern an die Geburt Mohammeds mit 
+ Gedichten\, Gesang\, Vorträgen und gemeinsamen Mahlzeiten. In manchen Lä
+ ndern ziehen geschmückte Umzüge durch die Straßen. Andere lehnen den Fe
+ sttag ab\, weil der Prophet selbst ihn nicht eingeführt hat. In der Türk
+ ei heißt der Abend Mevlid Kandili.\n\nZum Datum: Beginnt am Abend davor: 
+ Freitag\, 13. August\, mit Sonnenuntergang. Vorausberechnetes Datum. Je na
+ ch Mondsichtung\, Land und Gemeinde kann es einen Tag früher oder später
+  sein. Schiiten feiern einige Tage später\, der iranische Kalender nennt 
+ vorläufig den 20. August.\n\nDatum geprüft mit: İslam ve İhsan\, relig
+ iöse Tage 2027 (Türkei)\; timeanddate\, Feiertage im Iran 2027\; Stadt D
+ ortmund\, Interkultureller Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mariae-entschlafung-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY;LANGUAGE=de:Mariä Entschlafung
+DESCRIPTION;LANGUAGE=de:Orthodoxe Christen gedenken des Todes der Gottesmut
+ ter und glauben\, dass Christus sie zu sich nahm. Zwei Wochen Fasten gehen
+  voraus. In Griechenland ist der Tag eines der größten Feste des Jahres\
+ , viele fahren in ihr Heimatdorf\, und auf der Insel Tinos kommen Pilger z
+ u einer verehrten Marienikone.\n\nZum Datum: Kirchen mit altem Kalender\, 
+ etwa in Russland und Serbien\, feiern am 28. August.\n\nDatum geprüft mit
+ : Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversit
+ y-Kalender 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mariae-himmelfahrt-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY;LANGUAGE=de:Mariä Himmelfahrt
+DESCRIPTION;LANGUAGE=de:Katholiken feiern\, dass Maria mit Leib und Seele i
+ n den Himmel aufgenommen wurde. Zum Tag gehören Sträuße aus Heilkräute
+ rn\, die in der Kirche gesegnet werden und das Haus schützen sollen. In v
+ ielen Ländern Südeuropas ist es das große Sommerfest.\n\nDatum geprüft
+  mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Dive
+ rsity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:geisterfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY;LANGUAGE=de:Geisterfest (Zhongyuan\, Vu Lan)
+DESCRIPTION;LANGUAGE=de:Im siebten Mondmonat stehen nach chinesischem Volks
+ glauben die Tore zur Welt der Toten offen. Man stellt Speisen für hungrig
+ e Geister hin und verbrennt Papiergaben. Buddhisten erzählen dazu von Mul
+ ian\, der seine Mutter aus dem Leiden rettete. In Vietnam heißt der Tag V
+ u Lan und ist vor allem den Eltern gewidmet.\n\nZum Datum: Manche Gegenden
+  begehen das Fest einen Tag früher.\n\nDatum geprüft mit: Hong Kong Obse
+ rvatory\, Mondkalender 2027
+CATEGORIES:Ostasien,Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:haci-bektas-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270819
+SUMMARY;LANGUAGE=de:Gedenken an Hacı Bektaş Veli
+DESCRIPTION;LANGUAGE=de:Der Mystiker Hacı Bektaş Veli lebte im 13. Jahrhu
+ ndert in Anatolien und lehrte Toleranz\, Bildung auch für Frauen und Güt
+ e im Alltag. An seinem Grab in der Stadt Hacıbektaş treffen sich jedes J
+ ahr sehr viele Menschen zu Cem\, Musik und Gesprächen.\n\nDatum geprüft 
+ mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diver
+ sity-Kalender 2027
+CATEGORIES:Alevitentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:raksha-bandhan-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY;LANGUAGE=de:Raksha Bandhan
+DESCRIPTION;LANGUAGE=de:Schwestern binden ihren Brüdern ein geschmücktes 
+ Band ums Handgelenk\, das Rakhi. Es steht für Zuneigung und den Wunsch na
+ ch Schutz\, der Bruder antwortet mit einem Geschenk und seinem Versprechen
+ . Das Band knüpft man auch unter Cousins\, Freunden und Nachbarn\, und vi
+ ele Familien verstehen den Schutz heute als gegenseitig.\n\nDatum geprüft
+  mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hin
+ dukalender 2027 (Berlin)\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:janmashtami-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY;LANGUAGE=de:Krishna Janmashtami
+DESCRIPTION;LANGUAGE=de:Krishna soll um Mitternacht geboren sein\, deshalb 
+ gipfelt das Fest in der Nacht. Viele fasten bis dahin\, singen und schauke
+ ln eine kleine Krishna-Figur in der Wiege. In Maharashtra bilden junge Leu
+ te Menschentürme\, um einen hoch aufgehängten Topf mit Quark zu zerschla
+ gen\, in Anlehnung an Krishnas Streiche als Kind.\n\nZum Datum: Manche Gem
+ einden feiern einen Tag später.\n\nDatum geprüft mit: Drik Panchang\, Hi
+ ndukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
+ \; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:paryushana-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270905
+SUMMARY;LANGUAGE=de:Paryushana
+DESCRIPTION;LANGUAGE=de:Acht Tage Einkehr: Viele Jains fasten ganz oder tei
+ lweise\, manche trinken nur abgekochtes Wasser. Sie meditieren und hören 
+ Lesungen aus den heiligen Schriften. Es geht darum\, innezuhalten und weni
+ ger Schaden anzurichten\, in Taten\, Worten und Gedanken.\n\nZum Datum: Ei
+ ngetragen ist der Termin der Shvetambara-Tradition\, je nach Kalender eine
+ n Tag früher. Digambaras begehen im Anschluss eine zehntägige Zeit.\n\nD
+ atum geprüft mit: Drik Panchang\, Jain-Kalender 2027
+CATEGORIES:Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-granth-sahib-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY;LANGUAGE=de:Fest des Guru Granth Sahib
+DESCRIPTION;LANGUAGE=de:1604 wurde die heilige Schrift der Sikhs zum ersten
+  Mal im Goldenen Tempel in Amritsar aufgestellt. Sie enthält Lieder der G
+ urus und auch Verse hinduistischer und muslimischer Dichter. Sikhs behande
+ ln das Buch wie einen lebenden Lehrer: Es liegt erhöht auf Kissen und wir
+ d abends feierlich zur Ruhe gebracht.\n\nZum Datum: Einzelne Kalender nenn
+ en einen anderen Tag\, Köln etwa den 20. August.\n\nDatum geprüft mit: U
+ niversity of Southern California\, Sikh Holy Days\; Stadt Köln\, Diversit
+ y-Kalender 2027
+CATEGORIES:Sikhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ganesh-chaturthi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY;LANGUAGE=de:Ganesh Chaturthi
+DESCRIPTION;LANGUAGE=de:Ganesha mit dem Elefantenkopf räumt Hindernisse au
+ s dem Weg und wird vor jedem Neubeginn angerufen. Zu seinem Fest kommen Fi
+ guren aus Ton in Häuser und auf Plätze\, dazu gibt es Modak\, gefüllte 
+ süße Teigtaschen. Nach bis zu zehn Tagen wird die Figur in einem Umzug z
+ um Wasser getragen und darin aufgelöst.\n\nZum Datum: Für Berlin nennt D
+ rik Panchang den 3. September. Das Versenken der Figuren folgt in Indien a
+ m 14. September.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027
+  (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)\; Stadt Dortmun
+ d\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:samvatsari-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY;LANGUAGE=de:Samvatsari\, Tag der Vergebung
+DESCRIPTION;LANGUAGE=de:Am letzten Tag von Paryushana bitten Jains Familie\
+ , Freunde und Kollegen um Verzeihung\, auch für Verletzungen\, von denen 
+ sie nichts wissen. Der Satz dazu lautet Micchami Dukkadam\, etwa: Möge da
+ s Schlechte\, das ich getan habe\, vergebens sein. Heute kommt er oft auch
+  per Nachricht aufs Telefon.\n\nZum Datum: Einzelne Kalender nennen den 3.
+  September.\n\nDatum geprüft mit: Drik Panchang\, Jain-Kalender 2027
+CATEGORIES:Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:enkutatash-2020@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY;LANGUAGE=de:Enkutatash\, äthiopisches Neujahr 2020
+DESCRIPTION;LANGUAGE=de:In Äthiopien beginnt das Jahr 2020. Der dortige Ka
+ lender hat 13 Monate und liegt sieben bis acht Jahre hinter unserem. Die g
+ roße Regenzeit geht zu Ende\, überall blühen gelbe Blumen\, die Adey Ab
+ eba. Mädchen ziehen singend von Haus zu Haus\, Familien essen zusammen. I
+ n Eritrea wird das Neujahr zur selben Zeit gefeiert.\n\nZum Datum: Sonst l
+ iegt das Fest am 11. September. 2027 ist es der 12.\, weil das äthiopisch
+ e Jahr davor einen Schalttag hatte.\n\nDatum geprüft mit: Wikipedia\, Enk
+ utatash\; Office Holidays\, Äthiopien 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:onam-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY;LANGUAGE=de:Onam
+DESCRIPTION;LANGUAGE=de:Kerala feiert die Ernte und die jährliche Heimkehr
+  des sagenhaften Königs Mahabali\, unter dem alle Menschen gleich gewesen
+  sein sollen. Vor den Türen entstehen Teppiche aus Blüten\, auf Bananenb
+ lättern wird ein Festessen mit vielen kleinen Gerichten serviert. Auf dem
+  Wasser treten lange Schlangenboote gegeneinander an. Viele feiern unabhä
+ ngig von ihrer Religion mit.\n\nDatum geprüft mit: Drik Panchang\, Hinduk
+ alender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:chuseok-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY;LANGUAGE=de:Chuseok (Korea)
+DESCRIPTION;LANGUAGE=de:Zum koreanischen Erntefest fahren Millionen in ihre
+  Heimatorte. Morgens wird der Ahnen gedacht\, danach besucht man die Gräb
+ er und pflegt sie. Typisch sind Songpyeon\, halbmondförmige Reiskuchen\, 
+ die über Kiefernnadeln gedämpft werden. Auch der Tag davor und danach si
+ nd in Südkorea frei.\n\nDatum geprüft mit: timeanddate\, Feiertage in S
+ üdkorea 2027\; Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mittherbstfest-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY;LANGUAGE=de:Mittherbstfest (Mondfest)
+DESCRIPTION;LANGUAGE=de:Unter dem Herbstvollmond sitzt die Familie zusammen
+  und teilt Mondkuchen\, gefüllt etwa mit Lotuspaste und Eigelb. Erzählt 
+ wird von Chang’e\, die den Trank der Unsterblichkeit nahm und seither au
+ f dem Mond lebt\, begleitet von einem Hasen. In Vietnam heißt das Fest T
+ ết Trung Thu und gehört den Kindern mit ihren Laternen.\n\nDatum geprü
+ ft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:meskel-2020@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY;LANGUAGE=de:Meskel
+DESCRIPTION;LANGUAGE=de:Der Legende nach zeigte der Rauch eines Feuers der 
+ Kaiserin Helena\, wo das Kreuz Christi vergraben lag. Am Vorabend brennt d
+ arum in Äthiopien und Eritrea ein großer Holzstoß\, geschmückt mit gel
+ ben Blumen\, die Demera. Viele zeichnen sich mit der Asche ein Kreuz auf d
+ ie Stirn und deuten\, wohin der Rauch zieht.\n\nZum Datum: Schon am Vorabe
+ nd wird gefeiert: Montag\, 27. September. 2027 fällt der 17. Meskerem auf
+  den 28. September\, weil ein äthiopisches Schaltjahr vorausging. Manche 
+ Listen nennen den üblichen 27.\n\nDatum geprüft mit: Wikipedia\, Meskel\
+ ; Office Holidays\, Äthiopien 2027
+CATEGORIES:Orthodoxe Kirchen
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:navaratri-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271009
+SUMMARY;LANGUAGE=de:Navaratri und Durga Puja
+DESCRIPTION;LANGUAGE=de:Neun Nächte lang wird die Göttin in ihren verschi
+ edenen Gestalten verehrt. In Gujarat tanzt man Garba im Kreis\, oft bis ti
+ ef in die Nacht. In Bengalen stehen an den letzten Tagen kunstvolle Zelte 
+ mit Figuren der Göttin Durga\, die den Büffeldämon besiegt. Viele faste
+ n oder verzichten auf bestimmte Speisen.\n\nDatum geprüft mit: Drik Panch
+ ang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 
+ (Berlin)\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rosch-haschana-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY;LANGUAGE=de:Rosch ha-Schana\, Neujahr 5788
+DESCRIPTION;LANGUAGE=de:Das jüdische Neujahr ist festlich und nachdenklich
+  zugleich. In der Synagoge erklingt das Schofar\, ein Widderhorn\, das auf
+ rütteln soll. Zu Hause taucht man Apfelstücke in Honig und wünscht sich
+  Schana towa\, ein gutes Jahr. Es beginnen zehn Tage\, in denen man das ei
+ gene Verhalten prüft und andere um Verzeihung bittet.\n\nZum Datum: Begin
+ nt am Abend davor: Freitag\, 1. Oktober\, mit Sonnenuntergang.\n\nDatum ge
+ prüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt Dortmund\, Interkult
+ ureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:erntedank-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY;LANGUAGE=de:Erntedankfest
+DESCRIPTION;LANGUAGE=de:Vor dem Altar liegen Brot\, Obst\, Gemüse und Ähr
+ en. Gemeinden danken für die Ernte und geben die Gaben danach oft an Tafe
+ ln oder Hilfseinrichtungen weiter. In Deutschland ist der erste Sonntag im
+  Oktober üblich.\n\nZum Datum: Einzelne Gemeinden wählen einen anderen S
+ onntag.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 
+ 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:cejna-cemaiya-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271014
+SUMMARY;LANGUAGE=de:Cejna Cemaiya\, Fest der Versammlung
+DESCRIPTION;LANGUAGE=de:Einmal im Jahr sollen Jesiden möglichst nach Lalis
+ ch pilgern\, wo Scheich Adi begraben liegt\, der ihre Gemeinschaft im 12. 
+ Jahrhundert prägte. Sieben Tage lang gibt es Taufen an der heiligen Quell
+ e\, Gesänge und Tänze um das Licht. Wer nicht reisen kann\, feiert in de
+ r Gemeinde. Seit dem Völkermord von 2014 ist das Wiedersehen für viele b
+ esonders wichtig.\n\nDatum geprüft mit: Wikipedia\, Feast of the Assembly
+ \; Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversi
+ ty-Kalender 2027
+CATEGORIES:Jesidentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:chongyang-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY;LANGUAGE=de:Chongyang\, Doppelneunfest (China)
+DESCRIPTION;LANGUAGE=de:Am neunten Tag des neunten Mondmonats steigt man au
+ f Berge\, trinkt Chrysanthementee oder Chrysanthemenwein und genießt den 
+ Herbst. Die Neun klingt im Chinesischen wie das Wort für lange dauernd. D
+ eshalb ist der Tag heute besonders den älteren Menschen gewidmet.\n\nDatu
+ m geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dussehra-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY;LANGUAGE=de:Dussehra (Vijayadashami)
+DESCRIPTION;LANGUAGE=de:Der zehnte Tag nach Navaratri feiert den Sieg des G
+ uten. Im Norden gehen riesige Figuren des Dämonenkönigs Ravana in Flamme
+ n auf\, den Rama im Ramayana bezwingt. In Bengalen verabschiedet man Durga
+  und trägt ihre Figur zum Fluss. Der Tag gilt als guter Zeitpunkt\, um et
+ was Neues zu beginnen.\n\nDatum geprüft mit: Drik Panchang\, Hindukalende
+ r 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)\; Stadt D
+ ortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:jom-kippur-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY;LANGUAGE=de:Jom Kippur
+DESCRIPTION;LANGUAGE=de:Der Versöhnungstag ist der heiligste Tag des jüdi
+ schen Jahres. Rund 25 Stunden lang wird weder gegessen noch getrunken\, vi
+ ele verbringen den Tag in der Synagoge und tragen Weiß. Am Abend zuvor er
+ öffnet das Gebet Kol Nidre\, am Ende steht ein langer Ton des Schofars. I
+ n Israel sind die Straßen fast leer.\n\nZum Datum: Beginnt am Abend davor
+ : Sonntag\, 10. Oktober\, mit Sonnenuntergang.\n\nDatum geprüft mit: Hebc
+ al\, jüdische Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender
+  2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:sukkot-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271023
+SUMMARY;LANGUAGE=de:Sukkot\, Laubhüttenfest
+DESCRIPTION;LANGUAGE=de:Eine Woche lang isst man in einer selbst gebauten H
+ ütte\, manche schlafen auch darin. Durch das Dach aus Zweigen soll man di
+ e Sterne sehen können. Die Hütte erinnert an die Wanderung durch die Wü
+ ste und daran\, wie wenig selbstverständlich ein festes Dach ist. Zum Geb
+ et gehört ein Strauß aus Palmzweig\, Myrte und Weide\, dazu die Zitrusfr
+ ucht Etrog.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 15. Oktober\, 
+ mit Sonnenuntergang.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2
+ 027\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:karva-chauth-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY;LANGUAGE=de:Karva Chauth
+DESCRIPTION;LANGUAGE=de:Vor allem in Nord- und Westindien fasten verheirate
+ te Frauen von Sonnenaufgang bis Mondaufgang für ein langes Leben ihres Ma
+ nnes\, meist sogar ohne Wasser. Vor der Dämmerung gibt es eine Mahlzeit\,
+  die im Punjab traditionell die Schwiegermutter schenkt (Sargi). Abends tr
+ effen sich die Frauen festlich gekleidet und mit Henna an den Händen und 
+ hören die Geschichte des Tages. Geht der Mond auf\, sehen sie ihn durch e
+ in Sieb an\, bringen ihm Wasser dar und bekommen vom Mann den ersten Schlu
+ ck. Karva ist der kleine Tonkrug\, Chauth der vierte Tag nach Vollmond. He
+ ute fasten manche Männer mit\, andere sehen den Brauch wegen seines Fraue
+ nbildes kritisch.\n\nZum Datum: Entscheidend ist der Mondaufgang am eigene
+ n Ort: in Neu-Delhi gegen 19:35 Uhr\, in Berlin rechnerisch gegen 19:57 Uh
+ r Sommerzeit. Einzelne indische Kalender nennen den 19. Oktober.\n\nDatum 
+ geprüft mit: Drik Panchang\, Karwa Chauth 2027\; Wikipedia\, Karva Chauth
+ \; Drik Panchang\, Hindukalender 2027 (Berlin)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:schemini-azeret-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY;LANGUAGE=de:Schemini Azeret
+DESCRIPTION;LANGUAGE=de:Direkt nach Sukkot folgt ein eigener Feiertag\, wö
+ rtlich die Versammlung am achten Tag. Von nun an bittet man im Gebet um Re
+ gen für das Land Israel. In vielen Gemeinden gehört auch das Totengedenk
+ en Jiskor dazu.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 22. Oktobe
+ r\, mit Sonnenuntergang. In Israel fällt dieser Tag mit Simchat Tora zusa
+ mmen.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt Kö
+ ln\, Diversity-Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:simchat-tora-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY;LANGUAGE=de:Simchat Tora
+DESCRIPTION;LANGUAGE=de:Die Lesung der fünf Bücher Mose ist einmal durch 
+ und beginnt sofort von vorn. Aus Freude darüber werden die Torarollen sin
+ gend und tanzend durch die Synagoge getragen. Kinder laufen mit Fähnchen 
+ mit und bekommen Süßigkeiten.\n\nZum Datum: Beginnt am Abend davor: Sams
+ tag\, 23. Oktober\, mit Sonnenuntergang. In Israel und in vielen liberalen
+  Gemeinden bereits am 23. Oktober.\n\nDatum geprüft mit: Hebcal\, jüdisc
+ he Feiertage 2027\; Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:bandi-chhor-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY;LANGUAGE=de:Bandi Chhor Divas
+DESCRIPTION;LANGUAGE=de:Der Tag der Befreiung: Guru Hargobind durfte die Fe
+ stung Gwalior verlassen\, wollte aber nicht ohne 52 gefangene Fürsten geh
+ en. Er durfte so viele mitnehmen\, wie seinen Umhang fassen konnten\, und 
+ ließ sich einen mit 52 Zipfeln nähen. Der Goldene Tempel wird dafür fes
+ tlich beleuchtet\, zur selben Zeit wie zu Diwali.\n\nZum Datum: Folgt dem 
+ Diwali-Termin und kann in Europa auf den 28. Oktober fallen.\n\nDatum gepr
+ üft mit: University of Southern California\, Sikh Holy Days\; Drik Pancha
+ ng\, Hindukalender 2027 (Neu-Delhi)
+CATEGORIES:Sikhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY;LANGUAGE=de:Diwali
+DESCRIPTION;LANGUAGE=de:In der dunklen Neumondnacht stehen Öllampen in Fen
+ stern\, auf Treppen und an Wegen. Sie begrüßen Lakshmi\, die Göttin des
+  Wohlstands\, und erinnern vielerorts an Ramas Heimkehr aus dem Exil. Vorh
+ er wird gründlich geputzt\, dann gibt es neue Kleidung\, Süßigkeiten\, 
+ Besuche und oft Feuerwerk. Rund um den Haupttag dauert das Lichterfest in 
+ Indien fünf Tage\, vom 27. bis 31. Oktober.\n\nZum Datum: Für Berlin nen
+ nt Drik Panchang den 28. Oktober\, weil der Neumondtag hier schon am Nachm
+ ittag des 29. endet. Viele Familien richten sich trotzdem nach Indien. Im 
+ Zweifel die Gemeinde vor Ort fragen.\n\nDatum geprüft mit: Drik Panchang\
+ , Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 2027 (Berlin)\; 
+ Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:mahavira-nirvana-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY;LANGUAGE=de:Diwali der Jains (Nirvana Mahaviras)
+DESCRIPTION;LANGUAGE=de:Zur selben Zeit\, zu der Hindus Diwali feiern\, eri
+ nnern Jains an Mahaviras Tod und seine endgültige Befreiung. Der Überlie
+ ferung nach zündeten Fürsten damals Lampen an\, weil das Licht der Erken
+ ntnis erloschen war. Viele fasten\, beten und verzichten bewusst auf Feuer
+ werk\, das Tiere gefährdet.\n\nZum Datum: Folgt dem Diwali-Termin. Für B
+ erlin fällt Diwali rechnerisch auf den 28. Oktober.\n\nDatum geprüft mit
+ : Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 
+ 2027 (Berlin)
+CATEGORIES:Jainismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:geburt-bab-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY;LANGUAGE=de:Geburt des Báb
+DESCRIPTION;LANGUAGE=de:Der Báb kam 1819 in Schiras zur Welt. Er kündigte
+  einen weiteren Boten Gottes an\, den Bahá’í in Bahá’u’lláh erke
+ nnen. Weil beide Geburtstage nach dem Mondkalender aufeinander folgen\, fe
+ iert man sie als Zwillingsfest\, mit Musik\, Essen und Gästen.\n\nZum Dat
+ um: Beginnt am Abend davor: Freitag\, 29. Oktober\, mit Sonnenuntergang.\n
+ \nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 2027\; bahai.or
+ g\, Kalender\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:bhai-dooj-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY;LANGUAGE=de:Bhai Dooj
+DESCRIPTION;LANGUAGE=de:Zum Abschluss der Diwali-Tage laden Schwestern ihre
+  Brüder zum Essen ein\, zeichnen ihnen ein Segenszeichen auf die Stirn un
+ d wünschen ihnen ein langes Leben. Der Bruder bringt ein Geschenk mit. Da
+ hinter steht die Erzählung vom Totengott Yama\, der seine Schwester Yamun
+ a besucht und von ihr herzlich bewirtet wird.\n\nZum Datum: Für Berlin ne
+ nnt Drik Panchang den 30. Oktober.\n\nDatum geprüft mit: Drik Panchang\, 
+ Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 2027 (Berlin)\; St
+ adt Köln\, Diversity-Kalender 2027
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:geburt-bahaullah-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY;LANGUAGE=de:Geburt Bahá’u’lláhs
+DESCRIPTION;LANGUAGE=de:Der zweite Tag des Zwillingsfestes gilt Bahá’u
+ ’lláh\, geboren 1817 in Teheran. Er lehrte die Einheit der Menschheit\,
+  die Gleichberechtigung von Mann und Frau und den gemeinsamen Ursprung all
+ er Religionen. Viele Gemeinden laden Freunde und Nachbarn ein.\n\nZum Datu
+ m: Beginnt am Abend davor: Samstag\, 30. Oktober\, mit Sonnenuntergang.\n\
+ nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 2027\; bahai.org
+ \, Kalender\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Bahá’í
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:reformationstag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY;LANGUAGE=de:Reformationstag
+DESCRIPTION;LANGUAGE=de:Am 31. Oktober 1517 machte Martin Luther seine 95 T
+ hesen gegen den Ablasshandel bekannt. Ob er sie wirklich an die Tür der W
+ ittenberger Schlosskirche schlug\, ist umstritten. Evangelische Christen e
+ rinnern an den Beginn der Reformation\, die Kirche\, Sprache und Politik i
+ n Europa verändert hat.\n\nDatum geprüft mit: Stadt Dortmund\, Interkult
+ ureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:allerheiligen-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY;LANGUAGE=de:Allerheiligen
+DESCRIPTION;LANGUAGE=de:Katholiken gedenken aller Heiligen\, auch der unbek
+ annten. Viele Familien besuchen schon an diesem Tag die Gräber\, schmück
+ en sie mit Gestecken und zünden rote Grablichter an. In mehreren Bundesl
+ ändern ist es ein stiller Feiertag.\n\nDatum geprüft mit: Stadt Dortmund
+ \, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:allerseelen-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY;LANGUAGE=de:Allerseelen
+DESCRIPTION;LANGUAGE=de:Am Tag nach Allerheiligen betet die katholische Kir
+ che für die Verstorbenen. Gräber werden gesegnet\, Namen der Toten des J
+ ahres verlesen. In manchen Gegenden backt man Seelen oder Seelenzöpfe\, d
+ ie früher an Kinder und Arme verschenkt wurden.\n\nDatum geprüft mit: St
+ adt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Ka
+ lender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:chhath-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY;LANGUAGE=de:Chhath Puja
+DESCRIPTION;LANGUAGE=de:In Bihar\, im Osten von Uttar Pradesh und in Nepal 
+ danken Menschen der Sonne. Sie fasten streng\, stehen in Flüssen oder Tei
+ chen und reichen der untergehenden Sonne Früchte und Gebäck\, am nächst
+ en Morgen auch der aufgehenden. Es gibt keinen Priester in der Mitte\, die
+  Familien vollziehen das Ritual selbst.\n\nZum Datum: Eingetragen ist der 
+ Haupttag mit dem Abendopfer. Das Fest umfasst insgesamt vier Tage.\n\nDatu
+ m geprüft mit: Drik Panchang\, Chhath 2027\; Drik Panchang\, Hindukalende
+ r 2027 (Neu-Delhi)
+CATEGORIES:Hinduismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:martinstag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY;LANGUAGE=de:Martinstag
+DESCRIPTION;LANGUAGE=de:Kinder ziehen mit Laternen durch die Straßen\, vor
+ neweg oft ein Reiter im roten Mantel. Martin\, ein römischer Soldat\, tei
+ lte der Legende nach seinen Mantel mit einem frierenden Bettler und wurde 
+ später Bischof von Tours. Früher endete an diesem Tag das bäuerliche Ja
+ hr\, daher kommen Martinsgans und Weckmann. Im Rheinland beginnt zugleich 
+ die Karnevalszeit.\n\nDatum geprüft mit: Stadt Dortmund\, Interkulturelle
+ r Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:loi-krathong-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY;LANGUAGE=de:Loi Krathong (Thailand)
+DESCRIPTION;LANGUAGE=de:Bei Vollmond setzt man kleine Körbchen aus Bananen
+ blättern mit Kerze\, Blumen und Räucherstäbchen aufs Wasser. Man dankt 
+ der Flussgöttin\, bittet um Nachsicht für verschmutztes Wasser und läss
+ t Ärger mit davontreiben. In Chiang Mai steigen zum verwandten Fest Yi Pe
+ ng leuchtende Papierlaternen auf.\n\nZum Datum: Der thailändische Kalende
+ r nennt den 13. November\, viele Reiseseiten den 14. Vor einer Reise bitte
+  örtlich prüfen.\n\nDatum geprüft mit: Kapook\, thailändischer Kalende
+ r November 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-nanak-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY;LANGUAGE=de:Geburtstag von Guru Nanak
+DESCRIPTION;LANGUAGE=de:Guru Nanak begründete im 15. Jahrhundert den Sikhi
+ smus und lehrte einen einzigen Gott\, ehrliche Arbeit und das Teilen mit a
+ nderen. Vor dem Fest wird die heilige Schrift ohne Pause vorgelesen\, rund
+  48 Stunden lang. Am Tag selbst gibt es Umzüge\, Gesang und freies Essen 
+ für jeden\, der kommt.\n\nZum Datum: Folgt dem Vollmond. Für Berlin fäl
+ lt der Vollmondtag Kartika Purnima rechnerisch auf den 13. November.\n\nDa
+ tum geprüft mit: University of Southern California\, Sikh Holy Days\; Sta
+ dt Köln\, Diversity-Kalender 2027\; Drik Panchang\, Hindukalender 2027 (B
+ erlin)
+CATEGORIES:Sikhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:buss-und-bettag-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY;LANGUAGE=de:Buß- und Bettag
+DESCRIPTION;LANGUAGE=de:Ein evangelischer Tag zum Innehalten: Was ist schie
+ fgelaufen\, persönlich und in der Gesellschaft\, und was lässt sich änd
+ ern? Er liegt elf Tage vor dem ersten Advent. Gesetzlicher Feiertag ist er
+  nur noch in Sachsen\, seit er 1995 anderswo zugunsten der Pflegeversicher
+ ung gestrichen wurde.\n\nDatum geprüft mit: Stadt Dortmund\, Interkulture
+ ller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:erster-advent-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY;LANGUAGE=de:Erster Advent
+DESCRIPTION;LANGUAGE=de:Advent heißt Ankunft. Mit dem vierten Sonntag vor 
+ Weihnachten beginnen das neue Kirchenjahr und die Vorbereitung auf das Fes
+ t. Am Kranz brennt die erste von vier Kerzen. Der Adventskranz geht auf de
+ n Hamburger Theologen Johann Hinrich Wichern zurück\, der ihn 1839 für K
+ inder in Not aufhängte.\n\nDatum geprüft mit: Stadt Dortmund\, Interkult
+ ureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:nikolaus-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY;LANGUAGE=de:Nikolaustag
+DESCRIPTION;LANGUAGE=de:Nikolaus war im 4. Jahrhundert Bischof von Myra in 
+ der heutigen Türkei. Legenden erzählen\, wie er heimlich Armen half\, et
+ wa mit Gold für drei Schwestern ohne Mitgift. Deshalb stellen Kinder am V
+ orabend Schuhe oder Stiefel vor die Tür und finden morgens Nüsse\, Manda
+ rinen und Süßes darin.\n\nDatum geprüft mit: Stadt Dortmund\, Interkult
+ ureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:bodhi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY;LANGUAGE=de:Bodhi-Tag
+DESCRIPTION;LANGUAGE=de:Siddhartha Gautama setzte sich unter einen Feigenba
+ um und wollte erst wieder aufstehen\, wenn er die Ursache des Leidens vers
+ tanden hätte. Beim Morgenstern erwachte er zum Buddha. Zen-Klöster in Ja
+ pan meditieren in den Tagen davor besonders lange. Zu Hause zünden manche
+  Kerzen an oder schmücken einen kleinen Baum.\n\nZum Datum: In China und 
+ Korea wird der Tag nach dem Mondkalender begangen\, meist im Januar.\n\nDa
+ tum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt 
+ Köln\, Diversity-Kalender 2027
+CATEGORIES:Buddhismus
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:rojiyen-ezi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271217
+SUMMARY;LANGUAGE=de:Fasten zu Ehren Gottes (Rojiyên Êzî)
+DESCRIPTION;LANGUAGE=de:Drei Tage vor dem Fest Îda Êzî essen und trinken
+  Jesiden von der Morgendämmerung bis Sonnenuntergang nichts. Das Fasten i
+ st Gott gewidmet und fällt in die dunkelste Zeit des Jahres. Abends brich
+ t man es gemeinsam\, oft mit Verwandten und Nachbarn.\n\nZum Datum: Je nac
+ h Gemeinde kann der Termin um eine Woche abweichen.\n\nDatum geprüft mit:
+  Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Jesidentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:ida-ezi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY;LANGUAGE=de:Îda Êzî\, Fest zu Ehren Gottes
+DESCRIPTION;LANGUAGE=de:Auf die drei Fastentage folgt am Freitag das Fest. 
+ Man isst zusammen\, besucht einander und gedenkt der Verstorbenen. Kurz vo
+ r der Wintersonnenwende schwingt auch die Freude über die Rückkehr des L
+ ichts mit\, denn die Sonne hat im jesidischen Glauben einen hohen Rang.\n\
+ nZum Datum: Je nach Gemeinde kann der Termin um eine Woche abweichen.\n\nD
+ atum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027
+CATEGORIES:Jesidentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:yalda-1406@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY;LANGUAGE=de:Yalda-Nacht
+DESCRIPTION;LANGUAGE=de:In der längsten Nacht des Jahres bleibt man in Ira
+ n\, Afghanistan und bei vielen Kurden bis spät zusammen wach. Auf dem Tis
+ ch stehen Granatäpfel\, Wassermelonen und Nüsse\, das Rot steht für die
+  Morgenröte. Man liest Gedichte von Hafis und sucht in einem zufällig au
+ fgeschlagenen Vers Rat für die Zukunft.\n\nZum Datum: Gemeint ist die Nac
+ ht vom 21. auf den 22. Dezember.\n\nDatum geprüft mit: Wikipedia\, Yaldā
+  Night
+CATEGORIES:Iran und Kurdistan
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dongzhi-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY;LANGUAGE=de:Dongzhi\, Wintersonnenwende (China)
+DESCRIPTION;LANGUAGE=de:Nach der längsten Nacht nimmt das Licht wieder zu\
+ , und genau das feiert man. Im Norden Chinas gibt es gefüllte Teigtaschen
+ \, im Süden Klöße aus Klebreis in süßer Suppe. Viele Familien essen g
+ emeinsam und denken an ihre Ahnen. Korea begeht den Tag mit einem Brei aus
+  roten Bohnen.\n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender
+  2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:chanukka-5788@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20280102
+SUMMARY;LANGUAGE=de:Chanukka
+DESCRIPTION;LANGUAGE=de:Acht Abende lang brennt am Leuchter jeweils ein Lic
+ ht mehr. Nach der Befreiung des Tempels in Jerusalem im 2. Jahrhundert vor
+  Christus soll geweihtes Öl für einen Tag acht Tage gereicht haben. Daru
+ m gibt es in Öl Gebackenes wie Latkes und Krapfen. Kinder spielen mit dem
+  Kreisel Dreidel. Mit Weihnachten hat das Fest nichts zu tun\, 2027 fällt
+  nur beides zusammen.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 24. 
+ Dezember\, mit Sonnenuntergang. Die erste Kerze brennt am Abend des 24. De
+ zember.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt D
+ ortmund\, Interkultureller Kalender 2027
+CATEGORIES:Judentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:himmelfahrt-mohammeds-1449@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY;LANGUAGE=de:Nacht der Himmelsreise (Miradsch)
+DESCRIPTION;LANGUAGE=de:Die Nacht erinnert an die Reise des Propheten Moham
+ med von Mekka nach Jerusalem und durch die Himmel. Weil das islamische Jah
+ r kürzer ist als das Sonnenjahr\, kommt sie 2027 zweimal vor\, im Januar 
+ und noch einmal im Dezember.\n\nZum Datum: Beginnt am Abend davor: Freitag
+ \, 24. Dezember\, mit Sonnenuntergang. Vorausberechnetes Datum. Je nach Mo
+ ndsichtung\, Land und Gemeinde kann es einen Tag früher oder später sein
+ . Nicht alle Muslime begehen diese Nacht.\n\nDatum geprüft mit: İslam ve
+  İhsan\, religiöse Tage 2027 (Türkei)\; Stadt Dortmund\, Interkulturell
+ er Kalender 2027
+CATEGORIES:Islam
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachten-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271227
+SUMMARY;LANGUAGE=de:Weihnachten
+DESCRIPTION;LANGUAGE=de:Christen feiern die Geburt Jesu in Bethlehem. In De
+ utschland liegt der Schwerpunkt auf dem Heiligabend am 24. Dezember mit Kr
+ ippenspiel oder Christmette\, Baum und Bescherung\, in anderen Ländern au
+ f dem Morgen des 25. Das tatsächliche Geburtsdatum ist unbekannt\, der De
+ zembertermin ist seit dem 4. Jahrhundert belegt.\n\nDatum geprüft mit: St
+ adt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Ka
+ lender 2027
+CATEGORIES:Christentum
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:kwanzaa-2027@feste-der-kulturen
+DTSTAMP:20261229T153610Z
+LAST-MODIFIED:20261229T153610Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20280102
+SUMMARY;LANGUAGE=de:Kwanzaa
+DESCRIPTION;LANGUAGE=de:Der Aktivist Maulana Karenga schuf Kwanzaa 1966 als
+  Fest afroamerikanischer Kultur\, angelehnt an afrikanische Erntefeste. Si
+ eben Tage lang wird je eine Kerze angezündet\, jede steht für einen Grun
+ dsatz wie Einheit\, Selbstbestimmung oder Kreativität. Es ist kein religi
+ öses Fest\, manche feiern es zusätzlich zu Weihnachten.\n\nDatum geprüf
+ t mit: Wikipedia\, Kwanzaa
+CATEGORIES:Amerikas
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR
