@@ -281,20 +281,21 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:losar-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T194841Z
+LAST-MODIFIED:20261229T194841Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY;LANGUAGE=de:Losar\, tibetisches Neujahr
 DESCRIPTION;LANGUAGE=de:Zuerst wird das alte Jahr hinausgekehrt: Haus putze
- n\, eine Suppe mit Teigklößen essen\, in denen kleine Botschaften verste
- ckt sind\, und Unheil mit Feuer und Lärm vertreiben. Dann folgen Tage mit
-  Besuchen\, neuen Gebetsfahnen\, Gaben auf dem Hausaltar und Klostertänze
- n in Masken. Man wünscht sich Tashi Delek.\n\nZum Datum: Gefeiert wird me
- hrere Tage. In Teilen des Himalaja\, etwa in Nepal\, gelten andere Termine
- .\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\;
-  Stadt Köln\, Diversity-Kalender 2027
+ n\, eine Suppe mit Teigklößen essen\, in denen Dinge wie Wolle\, Chili o
+ der Kohle oder Zettel mit deren Namen stecken und scherzhaft den Charakter
+  verraten\, und Unheil mit Feuer und Lärm vertreiben. Dann folgen Tage mi
+ t Besuchen\, neuen Gebetsfahnen\, Gaben auf dem Hausaltar und Klostertänz
+ en in Masken. Man wünscht sich Tashi Delek.\n\nZum Datum: Gefeiert wird m
+ ehrere Tage. In Teilen des Himalaja\, etwa in Nepal\, gelten andere Termin
+ e.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\
+ ; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Buddhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -1832,20 +1833,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:guru-granth-sahib-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T194841Z
+LAST-MODIFIED:20261229T194841Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY;LANGUAGE=de:Fest des Guru Granth Sahib
 DESCRIPTION;LANGUAGE=de:1604 wurde die heilige Schrift der Sikhs zum ersten
   Mal im Goldenen Tempel in Amritsar aufgestellt. Sie enthält Lieder der G
- urus und auch Verse hinduistischer und muslimischer Dichter. Sikhs behande
- ln das Buch wie einen lebenden Lehrer: Es liegt erhöht auf Kissen und wir
- d abends feierlich zur Ruhe gebracht.\n\nZum Datum: Einzelne Kalender nenn
- en einen anderen Tag\, Köln etwa den 20. August.\n\nDatum geprüft mit: U
- niversity of Southern California\, Sikh Holy Days\; Stadt Köln\, Diversit
- y-Kalender 2027
+ urus und auch Verse hinduistischer und muslimischer Dichter. Für Sikhs is
+ t sie seit 1708 der ewige\, lebendige Guru: Sie liegt erhöht auf Kissen u
+ nd wird abends feierlich zur Ruhe gebracht.\n\nZum Datum: Einzelne Kalende
+ r nennen einen anderen Tag\, Köln etwa den 20. August.\n\nDatum geprüft 
+ mit: University of Southern California\, Sikh Holy Days\; Stadt Köln\, Di
+ versity-Kalender 2027
 CATEGORIES:Sikhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -2055,20 +2056,21 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:cejna-cemaiya-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T194841Z
+LAST-MODIFIED:20261229T194841Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271014
 SUMMARY;LANGUAGE=de:Cejna Cemaiya\, Fest der Versammlung
-DESCRIPTION;LANGUAGE=de:Einmal im Jahr sollen Jesiden möglichst nach Lalis
- ch pilgern\, wo Scheich Adi begraben liegt\, der ihre Gemeinschaft im 12. 
- Jahrhundert prägte. Sieben Tage lang gibt es Taufen an der heiligen Quell
- e\, Gesänge und Tänze um das Licht. Wer nicht reisen kann\, feiert in de
- r Gemeinde. Seit dem Völkermord von 2014 ist das Wiedersehen für viele b
- esonders wichtig.\n\nDatum geprüft mit: Wikipedia\, Feast of the Assembly
- \; Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversi
- ty-Kalender 2027
+DESCRIPTION;LANGUAGE=de:Einmal im Leben sollen Jesiden möglichst nach Lali
+ sch pilgern\, wer in der Region lebt\, kommt nach Möglichkeit jedes Jahr 
+ zu diesem Fest. Dort liegt Scheich Adi begraben\, der ihre Gemeinschaft im
+  12. Jahrhundert prägte. Sieben Tage lang gibt es Taufen an der heiligen 
+ Quelle\, Gesänge und Tänze um das Licht. Wer nicht reisen kann\, feiert 
+ in der Gemeinde. Seit dem Völkermord von 2014 ist das Wiedersehen für vi
+ ele besonders wichtig.\n\nDatum geprüft mit: Wikipedia\, Feast of the Ass
+ embly\; Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Di
+ versity-Kalender 2027
 CATEGORIES:Jesidentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -2406,20 +2408,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:chhath-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T194841Z
+LAST-MODIFIED:20261229T194841Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
 SUMMARY;LANGUAGE=de:Chhath Puja
 DESCRIPTION;LANGUAGE=de:In Bihar\, im Osten von Uttar Pradesh und in Nepal 
- danken Menschen der Sonne. Sie fasten streng\, stehen in Flüssen oder Tei
- chen und reichen der untergehenden Sonne Früchte und Gebäck\, am nächst
- en Morgen auch der aufgehenden. Es gibt keinen Priester in der Mitte\, die
-  Familien vollziehen das Ritual selbst.\n\nZum Datum: Eingetragen ist der 
- Haupttag mit dem Abendopfer. Das Fest umfasst insgesamt vier Tage.\n\nDatu
- m geprüft mit: Drik Panchang\, Chhath 2027\; Drik Panchang\, Hindukalende
- r 2027 (Neu-Delhi)
+ danken Menschen dem Sonnengott Surya und der Göttin Chhathi Maiya. Sie fa
+ sten streng\, stehen in Flüssen oder Teichen und reichen der untergehende
+ n Sonne Früchte und Gebäck\, am nächsten Morgen auch der aufgehenden. E
+ s gibt keinen Priester in der Mitte\, die Familien vollziehen das Ritual s
+ elbst.\n\nZum Datum: Eingetragen ist der Haupttag mit dem Abendopfer. Das 
+ Fest umfasst insgesamt vier Tage.\n\nDatum geprüft mit: Drik Panchang\, C
+ hhath 2027\; Drik Panchang\, Hindukalender 2027 (Neu-Delhi)
 CATEGORIES:Hinduismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

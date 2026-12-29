@@ -36,20 +36,21 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:cejna-cemaiya-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T194841Z
+LAST-MODIFIED:20261229T194841Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271014
 SUMMARY;LANGUAGE=de:Cejna Cemaiya\, Fest der Versammlung
-DESCRIPTION;LANGUAGE=de:Einmal im Jahr sollen Jesiden möglichst nach Lalis
- ch pilgern\, wo Scheich Adi begraben liegt\, der ihre Gemeinschaft im 12. 
- Jahrhundert prägte. Sieben Tage lang gibt es Taufen an der heiligen Quell
- e\, Gesänge und Tänze um das Licht. Wer nicht reisen kann\, feiert in de
- r Gemeinde. Seit dem Völkermord von 2014 ist das Wiedersehen für viele b
- esonders wichtig.\n\nDatum geprüft mit: Wikipedia\, Feast of the Assembly
- \; Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversi
- ty-Kalender 2027
+DESCRIPTION;LANGUAGE=de:Einmal im Leben sollen Jesiden möglichst nach Lali
+ sch pilgern\, wer in der Region lebt\, kommt nach Möglichkeit jedes Jahr 
+ zu diesem Fest. Dort liegt Scheich Adi begraben\, der ihre Gemeinschaft im
+  12. Jahrhundert prägte. Sieben Tage lang gibt es Taufen an der heiligen 
+ Quelle\, Gesänge und Tänze um das Licht. Wer nicht reisen kann\, feiert 
+ in der Gemeinde. Seit dem Völkermord von 2014 ist das Wiedersehen für vi
+ ele besonders wichtig.\n\nDatum geprüft mit: Wikipedia\, Feast of the Ass
+ embly\; Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Di
+ versity-Kalender 2027
 CATEGORIES:Jesidentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

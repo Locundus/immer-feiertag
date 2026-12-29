@@ -14,20 +14,21 @@ X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#FFC21A
 BEGIN:VEVENT
 UID:losar-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T194841Z
+LAST-MODIFIED:20261229T194841Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY;LANGUAGE=de:Losar\, tibetisches Neujahr
 DESCRIPTION;LANGUAGE=de:Zuerst wird das alte Jahr hinausgekehrt: Haus putze
- n\, eine Suppe mit Teigklößen essen\, in denen kleine Botschaften verste
- ckt sind\, und Unheil mit Feuer und Lärm vertreiben. Dann folgen Tage mit
-  Besuchen\, neuen Gebetsfahnen\, Gaben auf dem Hausaltar und Klostertänze
- n in Masken. Man wünscht sich Tashi Delek.\n\nZum Datum: Gefeiert wird me
- hrere Tage. In Teilen des Himalaja\, etwa in Nepal\, gelten andere Termine
- .\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\;
-  Stadt Köln\, Diversity-Kalender 2027
+ n\, eine Suppe mit Teigklößen essen\, in denen Dinge wie Wolle\, Chili o
+ der Kohle oder Zettel mit deren Namen stecken und scherzhaft den Charakter
+  verraten\, und Unheil mit Feuer und Lärm vertreiben. Dann folgen Tage mi
+ t Besuchen\, neuen Gebetsfahnen\, Gaben auf dem Hausaltar und Klostertänz
+ en in Masken. Man wünscht sich Tashi Delek.\n\nZum Datum: Gefeiert wird m
+ ehrere Tage. In Teilen des Himalaja\, etwa in Nepal\, gelten andere Termin
+ e.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\
+ ; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Buddhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
