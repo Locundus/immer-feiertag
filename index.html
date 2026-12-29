@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Irgendwo ist immer Feiertag: Kalender der Kulturen 2027</title>
+<meta name="description" content="Kalender mit Festen aus vielen Kulturen und Religionen. Jeder Termin erklärt in den Notizen, was gefeiert wird.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%23111' d='M0 0h16v4H0z'/><path fill='%23ff5a6e' d='M0 5h16v11H0z'/></svg>">
+<meta property="og:title" content="Irgendwo ist immer Feiertag">
+<meta property="og:description" content="Feste aus 15 Kulturen als kostenloses Kalender-Abo, jeder Termin mit Erklärung.">
+<meta property="og:type" content="website">
+<link rel="alternate" type="text/calendar" title="Alle Kulturen" href="ics/alle.ics">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header><h1>Irgendwo ist <span>immer Feiertag</span></h1>
+<div class="vor"><p>Feste aus 15 Kulturen direkt in deinem Kalender. Jeder Termin erklärt, was gefeiert wird.</p><a href="#holen">Kostenlos abonnieren</a></div></header>
+<main>
+  <section class="block" aria-label="Kalenderblatt">
+    <div class="leiste" aria-hidden="true"></div>
+    <div class="stapel"><article id="blatt" aria-live="polite"></article></div>
+    <div class="knoepfe"><button id="zurueck">Zurück</button><button id="weiter">Blatt abreißen</button></div>
+  </section>
+  <section class="wahl">
+    <h2>Welche Feste willst du kennen?</h2>
+    <p id="stand"></p>
+    <div id="register"></div>
+  </section>
+  <section id="holen">
+      <h2>In deinen Kalender</h2>
+      <p>In den Notizen jedes Termins steht, was gefeiert wird und wie sicher das Datum ist.</p>
+      <ul id="abos"></ul>
+      <p role="status" id="meldung"></p>
+      <p id="abohinweis"></p>
+      <details><summary>So geht es auf Mac und iPhone</summary><p>Auf „Abonnieren“ klicken und in der Kalender-App bestätigen. Klappt das am Mac nicht: Adresse kopieren, in der Kalender-App „Ablage“ und dann „Neues Kalenderabonnement“ wählen und einfügen.</p></details>
+      <h3>Lieber einmalig?</h3>
+      <button id="laden"></button>
+      <p class="klein">Die Datei enthält deine Auswahl für 2027. Sie aktualisiert sich nicht von selbst.</p>
+    </section>
+</main>
+<section class="jahr">
+  <h2>2027 am Stück</h2>
+  <p>Jede Farbe ist eine Kultur. Tippe einen Tag an, um sein Blatt zu lesen.</p>
+  <div id="planer"></div>
+</section>
+<footer>
+  <h2>Wie sicher sind die Daten?</h2>
+  <p>Alle Termine sind mit gelesenen Quellen abgeglichen, viele zusätzlich nachgerechnet. Islamische Termine hängen vielerorts von der Mondsichtung ab. Bei indischen Festen gilt das Datum für Neu-Delhi. Wo Berlin abweicht, steht es auf dem Blatt. Im Zweifel weiß es die Gemeinde vor Ort am besten.</p>
+  <p>Die Auswahl ist nicht vollständig. Ein Fest wird oft von Familie zu Familie anders begangen, die Texte beschreiben verbreitete Bräuche.</p>
+  <details><summary>Alle Quellen</summary><ul id="quellen"></ul></details>
+  <p><a href="impressum.html">Impressum und Datenschutz</a></p>
+</footer>
+<noscript><p>Ohne JavaScript geht der Gesamtkalender direkt: <a href="ics/alle.ics">alle.ics</a></p></noscript>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
