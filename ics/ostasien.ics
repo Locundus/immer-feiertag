@@ -52,20 +52,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:tet-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY;LANGUAGE=de:Tết Nguyên Đán (Vietnam)
 DESCRIPTION;LANGUAGE=de:Das vietnamesische Neujahr ist das wichtigste Famil
- ienfest des Landes. Vorher werden Schulden beglichen\, das Haus geputzt un
- d Zweige mit Pfirsich- oder Aprikosenblüten aufgestellt. Auf den Tisch ko
- mmt gefüllter Klebreis\, im Norden viereckig als Bánh chưng. Wer am ers
- ten Tag als Erster das Haus betritt\, soll das Glück des Jahres mitbringe
- n\, also lädt man diese Person gezielt ein.\n\nZum Datum: Schon am Vorabe
- nd wird gefeiert: Freitag\, 5. Februar.\n\nDatum geprüft mit: Office Holi
- days\, Vietnam 2027\; Hong Kong Observatory\, Mondkalender 2027
+ ienfest des Landes. Vorher werden das Haus geputzt und Zweige mit Pfirsich
+ - oder Aprikosenblüten aufgestellt. Auf den Tisch kommt gefüllter Klebre
+ is\, im Norden viereckig als Bánh chưng. Wer am ersten Tag als Erster da
+ s Haus betritt\, soll das Glück des Jahres mitbringen\, also lädt man di
+ ese Person gezielt ein.\n\nZum Datum: Schon am Vorabend wird gefeiert: Fre
+ itag\, 5. Februar.\n\nDatum geprüft mit: Office Holidays\, Vietnam 2027\;
+  Hong Kong Observatory\, Mondkalender 2027
 CATEGORIES:Ostasien
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -112,6 +112,25 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:hinamatsuri-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY;LANGUAGE=de:Hinamatsuri\, Puppenfest (Japan)
+DESCRIPTION;LANGUAGE=de:Familien mit Töchtern stellen Puppen in höfischer
+  Kleidung auf\, oft auf einer Treppe mit rotem Tuch\, oben Kaiser und Kais
+ erin. Damit wünscht man den Mädchen Gesundheit und Glück. Nach dem Fest
+  räumt man die Puppen zügig weg\, denn einem alten Aberglauben nach heir
+ aten die Töchter sonst spät.\n\nDatum geprüft mit: Wikipedia\, Hinamats
+ uri
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:qingming-2027@feste-der-kulturen
 DTSTAMP:20261229T153610Z
 LAST-MODIFIED:20261229T153610Z
@@ -132,18 +151,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:buddhas-geburtstag-ostasien-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY;LANGUAGE=de:Buddhas Geburtstag (Korea\, China)
 DESCRIPTION;LANGUAGE=de:Am achten Tag des vierten Mondmonats feiern Korea\,
   Hongkong und viele chinesische Gemeinden die Geburt des Buddha. In Korea 
- schmücken Tausende Lotoslaternen Tempel und Straßen\, und Besucher bekom
- men dort oft ein einfaches Essen. Auch das Übergießen einer kleinen Budd
- hafigur mit Wasser gehört dazu.\n\nDatum geprüft mit: timeanddate\, Feie
- rtage in Südkorea 2027\; Hong Kong Observatory\, Mondkalender 2027
+ schmücken Lotoslaternen Tempel und Straßen. Auch das Übergießen einer 
+ kleinen Buddhafigur mit Wasser gehört dazu.\n\nDatum geprüft mit: timean
+ ddate\, Feiertage in Südkorea 2027\; Hong Kong Observatory\, Mondkalender
+  2027
 CATEGORIES:Buddhismus,Ostasien
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -169,6 +188,25 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:tanabata-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY;LANGUAGE=de:Tanabata\, Sternenfest (Japan)
+DESCRIPTION;LANGUAGE=de:Zwei Liebende\, für die am Himmel die Sterne Wega 
+ und Altair stehen\, sind durch die Milchstraße getrennt und dürfen sich 
+ nur einmal im Jahr treffen. In Japan schreibt man an diesem Tag Wünsche a
+ uf schmale bunte Papierstreifen und hängt sie an Bambuszweige.\n\nZum Dat
+ um: Manche Orte feiern erst im August\, zum Beispiel Sendai.\n\nDatum gepr
+ üft mit: Wikipedia\, Tanabata
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:qixi-2027@feste-der-kulturen
 DTSTAMP:20261229T153610Z
 LAST-MODIFIED:20261229T153610Z
@@ -188,19 +226,19 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:obon-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270816
 SUMMARY;LANGUAGE=de:Obon (Japan)
 DESCRIPTION;LANGUAGE=de:Für einige Tage kehren die Seelen der Ahnen nach H
  ause zurück. Laternen weisen ihnen den Weg\, Gräber werden gepflegt\, un
  d abends tanzt die Nachbarschaft den Bon Odori. Zum Abschied lässt man ma
- ncherorts Lichter auf Flüssen treiben. Halb Japan ist dann auf Reisen zur
-  Familie.\n\nZum Datum: Einige Gegenden\, darunter Teile von Tokio\, begeh
- en Obon schon Mitte Juli.\n\nDatum geprüft mit: Office Holidays\, Japan 2
- 027\; Stadt Köln\, Diversity-Kalender 2027
+ ncherorts Lichter auf Flüssen treiben. Viele Menschen reisen dann zu ihre
+ r Familie.\n\nZum Datum: Einige Gegenden\, darunter Teile von Tokio\, bege
+ hen Obon schon Mitte Juli.\n\nDatum geprüft mit: Office Holidays\, Japan 
+ 2027\; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Ostasien,Buddhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -266,17 +304,37 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:chongyang-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271008
 DTEND;VALUE=DATE:20271009
 SUMMARY;LANGUAGE=de:Chongyang\, Doppelneunfest (China)
 DESCRIPTION;LANGUAGE=de:Am neunten Tag des neunten Mondmonats steigt man au
  f Berge\, trinkt Chrysanthementee oder Chrysanthemenwein und genießt den 
- Herbst. Die Neun klingt im Chinesischen wie das Wort für lange dauernd. D
- eshalb ist der Tag heute besonders den älteren Menschen gewidmet.\n\nDatu
- m geprüft mit: Hong Kong Observatory\, Mondkalender 2027
+ Herbst. Heute ist der Tag besonders den älteren Menschen gewidmet\, in Ta
+ iwan seit 1966 auch offiziell.\n\nDatum geprüft mit: Hong Kong Observator
+ y\, Mondkalender 2027
+CATEGORIES:Ostasien
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:shichi-go-san-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY;LANGUAGE=de:Shichi-Go-San (Japan)
+DESCRIPTION;LANGUAGE=de:Sieben\, fünf\, drei: Mädchen mit drei und sieben
+  Jahren und Jungen mit fünf\, manchmal auch mit drei\, gehen festlich gek
+ leidet mit ihren Eltern zum Schrein. Gefeiert wird\, dass sie gesund heran
+ wachsen. Die Kinder bekommen lange rot-weiße Bonbonstangen\, die ein lang
+ es Leben verheißen. Ungerade Zahlen gelten als glückbringend.\n\nZum Dat
+ um: Viele Familien gehen an einem Wochenende rund um den 15. November.\n\n
+ Datum geprüft mit: Wikipedia\, Shichi-Go-San
 CATEGORIES:Ostasien
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -284,16 +342,16 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:dongzhi-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271222
 DTEND;VALUE=DATE:20271223
 SUMMARY;LANGUAGE=de:Dongzhi\, Wintersonnenwende (China)
 DESCRIPTION;LANGUAGE=de:Nach der längsten Nacht nimmt das Licht wieder zu\
  , und genau das feiert man. Im Norden Chinas gibt es gefüllte Teigtaschen
  \, im Süden Klöße aus Klebreis in süßer Suppe. Viele Familien essen g
- emeinsam und denken an ihre Ahnen. Korea begeht den Tag mit einem Brei aus
+ emeinsam und gedenken ihrer Ahnen. Korea begeht den Tag mit einem Brei aus
   roten Bohnen.\n\nDatum geprüft mit: Hong Kong Observatory\, Mondkalender
   2027
 CATEGORIES:Ostasien

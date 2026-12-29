@@ -14,21 +14,21 @@ X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#19C8D6
 BEGIN:VEVENT
 UID:carsema-sor-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY;LANGUAGE=de:Çarşema Sor\, jesidisches Neujahr
 DESCRIPTION;LANGUAGE=de:Am Roten Mittwoch kam nach jesidischem Glauben Taus
- î Melek\, der Engel Pfau\, auf die Erde und brachte ihr Leben. Familien f
- ärben Eier\, schmücken die Türen mit roten Blumen und Eierschalen und b
- esuchen die Gräber. In Lalisch im Nordirak\, dem wichtigsten Heiligtum\, 
- brennen am Vorabend viele Öllichter.\n\nZum Datum: Beginnt am Abend davor
- : Dienstag\, 13. April\, mit Sonnenuntergang. Regel: erster Mittwoch ab de
- m 14. April.\n\nDatum geprüft mit: Wikipedia\, Yazidi New Year\; Stadt Do
- rtmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalender
-  2027
+ î Melek\, der Engel Pfau\, auf die Erde. Gott hatte ihn gesandt\, um sie 
+ bewohnbar zu machen. Familien färben Eier\, schmücken die Türen mit rot
+ en Blumen und Eierschalen und besuchen die Gräber. In Lalisch im Nordirak
+ \, dem wichtigsten Heiligtum\, brennen am Vorabend viele Öllichter.\n\nZu
+ m Datum: Beginnt am Abend davor: Dienstag\, 13. April\, mit Sonnenuntergan
+ g. Regel: erster Mittwoch ab dem 14. April.\n\nDatum geprüft mit: Wikiped
+ ia\, Yazidi New Year\; Stadt Dortmund\, Interkultureller Kalender 2027\; S
+ tadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Jesidentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -36,21 +36,21 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:cejna-cemaiya-2027@feste-der-kulturen
-DTSTAMP:20261229T194841Z
-LAST-MODIFIED:20261229T194841Z
-SEQUENCE:1
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271014
 SUMMARY;LANGUAGE=de:Cejna Cemaiya\, Fest der Versammlung
 DESCRIPTION;LANGUAGE=de:Einmal im Leben sollen Jesiden möglichst nach Lali
  sch pilgern\, wer in der Region lebt\, kommt nach Möglichkeit jedes Jahr 
  zu diesem Fest. Dort liegt Scheich Adi begraben\, der ihre Gemeinschaft im
-  12. Jahrhundert prägte. Sieben Tage lang gibt es Taufen an der heiligen 
- Quelle\, Gesänge und Tänze um das Licht. Wer nicht reisen kann\, feiert 
- in der Gemeinde. Seit dem Völkermord von 2014 ist das Wiedersehen für vi
- ele besonders wichtig.\n\nDatum geprüft mit: Wikipedia\, Feast of the Ass
- embly\; Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Di
- versity-Kalender 2027
+  12. Jahrhundert prägte. In diesen Tagen gibt es Taufen an der heiligen Q
+ uelle\, Gesänge und Tänze um das Licht. Wer nicht reisen kann\, feiert i
+ n der Gemeinde. Seit dem Völkermord von 2014 ist das Wiedersehen für vie
+ le besonders wichtig.\n\nDatum geprüft mit: Wikipedia\, Feast of the Asse
+ mbly\; Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Div
+ ersity-Kalender 2027
 CATEGORIES:Jesidentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -58,18 +58,19 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:rojiyen-ezi-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271214
 DTEND;VALUE=DATE:20271217
 SUMMARY;LANGUAGE=de:Fasten zu Ehren Gottes (Rojiyên Êzî)
 DESCRIPTION;LANGUAGE=de:Drei Tage vor dem Fest Îda Êzî essen und trinken
-  Jesiden von der Morgendämmerung bis Sonnenuntergang nichts. Das Fasten i
- st Gott gewidmet und fällt in die dunkelste Zeit des Jahres. Abends brich
- t man es gemeinsam\, oft mit Verwandten und Nachbarn.\n\nZum Datum: Je nac
- h Gemeinde kann der Termin um eine Woche abweichen.\n\nDatum geprüft mit:
-  Stadt Dortmund\, Interkultureller Kalender 2027
+  Jesiden tagsüber bis Sonnenuntergang nichts. Kinder\, Kranke und alte Me
+ nschen sind ausgenommen. Das Fasten ist Gott gewidmet und fällt in die du
+ nkelste Zeit des Jahres. Abends bricht man es gemeinsam\, oft mit Verwandt
+ en und Nachbarn.\n\nZum Datum: Je nach Gemeinde kann der Termin um eine Wo
+ che abweichen.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Ka
+ lender 2027
 CATEGORIES:Jesidentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -77,18 +78,19 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:ida-ezi-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271218
 SUMMARY;LANGUAGE=de:Îda Êzî\, Fest zu Ehren Gottes
 DESCRIPTION;LANGUAGE=de:Auf die drei Fastentage folgt am Freitag das Fest. 
  Man isst zusammen\, besucht einander und gedenkt der Verstorbenen. Kurz vo
  r der Wintersonnenwende schwingt auch die Freude über die Rückkehr des L
- ichts mit\, denn die Sonne hat im jesidischen Glauben einen hohen Rang.\n\
- nZum Datum: Je nach Gemeinde kann der Termin um eine Woche abweichen.\n\nD
- atum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027
+ ichts mit\, denn die Sonne gilt im jesidischen Glauben als sichtbares Zeic
+ hen Gottes.\n\nZum Datum: Je nach Gemeinde kann der Termin um eine Woche a
+ bweichen.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalende
+ r 2027
 CATEGORIES:Jesidentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

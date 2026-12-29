@@ -13,19 +13,81 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#F06AD8
 BEGIN:VEVENT
-UID:inti-raymi-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
+UID:juneteenth-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
 SEQUENCE:0
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY;LANGUAGE=de:Juneteenth (USA)
+DESCRIPTION;LANGUAGE=de:Am 19. Juni 1865 verkündete ein General der Nordst
+ aaten in Galveston\, dass alle versklavten Menschen in Texas frei sind\, m
+ ehr als zwei Jahre nach der Erklärung von Präsident Lincoln. In Delaware
+  und Kentucky endete die Sklaverei sogar erst im Dezember 1865. Schwarze G
+ emeinden feiern den Tag mit Umzügen\, Gottesdiensten\, Musik und gemeinsa
+ mem Essen. Seit 2021 ist er Bundesfeiertag.\n\nDatum geprüft mit: Wikiped
+ ia\, Juneteenth
+CATEGORIES:Amerikas
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:inti-raymi-2027@feste-der-kulturen
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 SUMMARY;LANGUAGE=de:Inti Raymi\, Sonnenfest (Peru)
 DESCRIPTION;LANGUAGE=de:Zur Wintersonnenwende auf der Südhalbkugel ehrten 
  die Inka den Sonnengott Inti und baten um seine Rückkehr. Nach der spanis
- chen Eroberung wurde das Fest verboten. Seit 1944 wird es in Cusco mit Hun
- derten Mitwirkenden neu aufgeführt\, zum großen Teil auf Quechua.\n\nZum
-  Datum: In Ecuador und Argentinien wird einige Tage früher gefeiert.\n\nD
- atum geprüft mit: Wikipedia\, Inti Raymi
+ chen Eroberung wurde das Fest verboten. Seit 1944 wird es in Cusco als gro
+ ßes Schauspiel neu aufgeführt.\n\nZum Datum: Auch in Ecuador und im Nord
+ en Argentiniens feiern indigene Gemeinden\, teils an anderen Tagen im Juni
+ .\n\nDatum geprüft mit: Wikipedia\, Inti Raymi
+CATEGORIES:Amerikas
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:dia-de-muertos-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271103
+SUMMARY;LANGUAGE=de:Día de Muertos (Mexiko)
+DESCRIPTION;LANGUAGE=de:Für kurze Zeit kommen die Verstorbenen zu Besuch\,
+  und man empfängt sie wie Gäste. Auf Altären stehen Fotos\, Kerzen\, Li
+ eblingsspeisen und süßes Totenbrot\, für Kinder auch Spielzeug. Orange 
+ Tagetesblüten weisen mit ihrem Duft den Weg. Das Fest verbindet indigene 
+ und katholische Traditionen\, über ihren jeweiligen Anteil wird gestritte
+ n. Es ist fröhlich und ernst zugleich und kein mexikanisches Halloween.\n
+ \nZum Datum: Je nach Ort gehören auch der 31. Oktober oder spätere Tage 
+ dazu.\n\nDatum geprüft mit: Wikipedia\, Day of the Dead
+CATEGORIES:Amerikas
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:thanksgiving-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY;LANGUAGE=de:Thanksgiving (USA)
+DESCRIPTION;LANGUAGE=de:Am vierten Donnerstag im November reisen viele Mens
+ chen quer durchs Land\, um mit der Familie Truthahn\, Kartoffeln und Kürb
+ iskuchen zu essen. Die Schulbuchgeschichte vom friedlichen Mahl der Pilger
+  mit den Wampanoag blendet aus\, was danach geschah. Seit 1970 begehen Ind
+ igene den Tag in Plymouth daher als nationalen Tag der Trauer.\n\nZum Datu
+ m: Kanada feiert sein Thanksgiving am zweiten Montag im Oktober.\n\nDatum 
+ geprüft mit: Wikipedia\, Thanksgiving (USA)\; Wikipedia\, National Day of
+  Mourning
 CATEGORIES:Amerikas
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

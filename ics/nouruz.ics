@@ -13,6 +13,26 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#12B5A0
 BEGIN:VEVENT
+UID:tschahar-schanbe-suri-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY;LANGUAGE=de:Tschahār Schanbe Suri\, Feuerfest
+DESCRIPTION;LANGUAGE=de:Am Abend vor dem letzten Mittwoch des persischen Ja
+ hres springt man in Iran über kleine Feuer. Dabei gibt man den Flammen di
+ e eigene Blässe und bittet um ihre rote Farbe. Verkleidete schlagen mit L
+ öffeln auf Schüsseln und bitten an den Türen um Naschereien\, dazu isst
+  man Nüsse und Trockenfrüchte. So verabschiedet man Krankheit und Pech d
+ es alten Jahres.\n\nDatum geprüft mit: Wikipedia\, Chaharshanbe Suri\; Wi
+ kipedia\, Nowruz (Mittagsregel\, Tagundnachtgleiche)
+CATEGORIES:Iran und Kurdistan
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:nouruz-1406@feste-der-kulturen
 DTSTAMP:20261229T153610Z
 LAST-MODIFIED:20261229T153610Z

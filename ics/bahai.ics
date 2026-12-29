@@ -55,19 +55,19 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:erklaerung-bab-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY;LANGUAGE=de:Erklärung des Báb
-DESCRIPTION;LANGUAGE=de:Am Abend des 22. Mai 1844 erklärte ein junger Kauf
- mann in Schiras einem Suchenden\, dass mit ihm eine neue Zeit beginne. Er 
- nannte sich Báb\, das Tor. Für Bahá’í ist dieser Abend der Anfang ih
- rer Religion. Gemeinden erinnern daran nach Sonnenuntergang mit Gebeten un
- d Erzählungen.\n\nZum Datum: Beginnt am Abend davor: Sonntag\, 23. Mai\, 
- mit Sonnenuntergang.\n\nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Fei
- ertage 2027\; bahai.org\, Kalender
+DESCRIPTION;LANGUAGE=de:Am Abend des 22. Mai 1844 offenbarte sich ein junge
+ r Kaufmann in Schiras dem Gelehrten Mullá Husayn\, der den verheißenen M
+ ahdi suchte. Er nannte sich Báb\, das Tor. Für Bahá’í ist dieser Abe
+ nd der Anfang ihrer Religion. Gemeinden erinnern daran nach Sonnenuntergan
+ g mit Gebeten und Erzählungen.\n\nZum Datum: Beginnt am Abend davor: Sonn
+ tag\, 23. Mai\, mit Sonnenuntergang.\n\nDatum geprüft mit: Bahá'í-Gemei
+ nde Kanada\, Feiertage 2027\; bahai.org\, Kalender
 CATEGORIES:Bahá’í
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -75,19 +75,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:hinscheiden-bahaullah-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY;LANGUAGE=de:Hinscheiden Bahá’u’lláhs
 DESCRIPTION;LANGUAGE=de:Bahá’u’lláh\, der Stifter der Religion\, star
  b 1892 bei Akko im heutigen Israel\, nach Jahrzehnten in Gefangenschaft un
- d Verbannung. Gläubige versammeln sich in den frühen Morgenstunden zum G
- edenken. Seine Grabstätte in Bahdschí ist für sie der heiligste Ort der
-  Welt.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 28. Mai\, mit Sonne
- nuntergang.\n\nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feiertage 20
- 27\; bahai.org\, Kalender
+ d Verbannung. Seine Grabstätte in Bahdschí ist für sie der heiligste Or
+ t der Welt.\n\nZum Datum: Beginnt am Abend davor: Freitag\, 28. Mai\, mit 
+ Sonnenuntergang.\n\nDatum geprüft mit: Bahá'í-Gemeinde Kanada\, Feierta
+ ge 2027\; bahai.org\, Kalender
 CATEGORIES:Bahá’í
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

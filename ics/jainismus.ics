@@ -14,18 +14,19 @@ X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#8FD400
 BEGIN:VEVENT
 UID:mahavir-jayanti-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY;LANGUAGE=de:Mahavir Jayanti
 DESCRIPTION;LANGUAGE=de:Jains feiern die Geburt Mahaviras\, des 24. und let
- zten Tirthankara\, eines Wegbereiters aus dem Leiden. Er lehrte\, keinem L
- ebewesen zu schaden. Seine Bildnisse werden in Umzügen getragen und gewas
- chen. Viele spenden\, kaufen Schlachttiere frei oder unterstützen Tierhei
- me.\n\nZum Datum: Manche Kalender nennen den 18. April.\n\nDatum geprüft 
- mit: Drik Panchang\, Jain-Kalender 2027
+ zten Tirthankara unseres Zeitalters. So heißen die großen Lehrer\, die d
+ en Weg zur Befreiung zeigen. Er lehrte\, keinem Lebewesen zu schaden. Sein
+ e Bildnisse werden in Umzügen getragen und gewaschen. Viele spenden\, etw
+ a um Rinder vor dem Schlachten zu retten oder Arme zu speisen.\n\nZum Datu
+ m: Manche Kalender nennen den 18. April.\n\nDatum geprüft mit: Drik Panch
+ ang\, Jain-Kalender 2027
 CATEGORIES:Jainismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -72,18 +73,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:samvatsari-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY;LANGUAGE=de:Samvatsari\, Tag der Vergebung
 DESCRIPTION;LANGUAGE=de:Am letzten Tag von Paryushana bitten Jains Familie\
  , Freunde und Kollegen um Verzeihung\, auch für Verletzungen\, von denen 
  sie nichts wissen. Der Satz dazu lautet Micchami Dukkadam\, etwa: Möge da
- s Schlechte\, das ich getan habe\, vergebens sein. Heute kommt er oft auch
-  per Nachricht aufs Telefon.\n\nZum Datum: Einzelne Kalender nennen den 3.
-  September.\n\nDatum geprüft mit: Drik Panchang\, Jain-Kalender 2027
+ s Schlechte\, das ich getan habe\, vergebens sein. Heute sagt man ihn auch
+  am Telefon oder schreibt ihn.\n\nZum Datum: Einzelne Kalender nennen den 
+ 3. September.\n\nDatum geprüft mit: Drik Panchang\, Jain-Kalender 2027
 CATEGORIES:Jainismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -91,20 +92,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:mahavira-nirvana-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY;LANGUAGE=de:Diwali der Jains (Nirvana Mahaviras)
 DESCRIPTION;LANGUAGE=de:Zur selben Zeit\, zu der Hindus Diwali feiern\, eri
  nnern Jains an Mahaviras Tod und seine endgültige Befreiung. Der Überlie
- ferung nach zündeten Fürsten damals Lampen an\, weil das Licht der Erken
- ntnis erloschen war. Viele fasten\, beten und verzichten bewusst auf Feuer
- werk\, das Tiere gefährdet.\n\nZum Datum: Folgt dem Diwali-Termin. Für B
- erlin fällt Diwali rechnerisch auf den 28. Oktober.\n\nDatum geprüft mit
- : Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 
- 2027 (Berlin)
+ ferung nach ließen Könige damals Lichter an ihren Türen leuchten\, um d
+ as Licht seiner Erkenntnis sinnbildlich weiterzutragen. Viele fasten\, bet
+ en und verzichten bewusst auf Feuerwerk\, das Tiere gefährdet.\n\nZum Dat
+ um: Folgt dem Diwali-Termin. Für Berlin fällt Diwali rechnerisch auf den
+  28. Oktober.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (N
+ eu-Delhi)\; Drik Panchang\, Diwali 2027 (Berlin)
 CATEGORIES:Jainismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

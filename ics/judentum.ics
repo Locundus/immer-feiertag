@@ -77,20 +77,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:jom-haschoa-5787@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY;LANGUAGE=de:Jom haScho’a
 DESCRIPTION;LANGUAGE=de:Gedenktag für die sechs Millionen Jüdinnen und Ju
- den\, die im Nationalsozialismus ermordet wurden\, und für den jüdischen
-  Widerstand. In Israel stehen beim Klang der Sirenen Verkehr und Alltag f
- ür zwei Minuten still. Gemeinden weltweit zünden Kerzen an und lesen Nam
- en vor. Kein Festtag\, sondern ein stilles Erinnern.\n\nZum Datum: Beginnt
-  am Abend davor: Montag\, 3. Mai\, mit Sonnenuntergang.\n\nDatum geprüft 
- mit: Hebcal\, jüdische Feiertage 2027\; Stadt Köln\, Diversity-Kalender 
- 2027
+ den\, die von den Nationalsozialisten und ihren Helfern ermordet wurden\, 
+ und für den jüdischen Widerstand. In Israel stehen beim Klang der Sirene
+ n Verkehr und Alltag für zwei Minuten still. Gemeinden weltweit zünden K
+ erzen an und lesen Namen vor. Kein Festtag\, sondern ein stilles Erinnern.
+ \n\nZum Datum: Beginnt am Abend davor: Montag\, 3. Mai\, mit Sonnenunterga
+ ng.\n\nDatum geprüft mit: Hebcal\, jüdische Feiertage 2027\; Stadt Köln
+ \, Diversity-Kalender 2027
 CATEGORIES:Judentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

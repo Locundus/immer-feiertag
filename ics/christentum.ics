@@ -14,9 +14,9 @@ X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#B388FF
 BEGIN:VEVENT
 UID:epiphanias-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY;LANGUAGE=de:Heilige Drei Könige (Epiphanias)
@@ -24,9 +24,10 @@ DESCRIPTION;LANGUAGE=de:Die Bibel erzählt von Sterndeutern\, die einem Ste
  rn zum neugeborenen Jesus folgen. Dass es drei Könige waren\, ist später
  e Überlieferung. Sternsinger ziehen von Haus zu Haus\, sammeln für Kinde
  r in Not und schreiben mit Kreide einen Segen über die Tür: 20*C+M+B*27.
-  Die Buchstaben stehen für Christus mansionem benedicat\, Christus segne 
- dieses Haus.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kale
- nder 2027\; Stadt Köln\, Diversity-Kalender 2027
+  Die Buchstaben liest man als Caspar\, Melchior und Balthasar oder als Chr
+ istus mansionem benedicat\, Christus segne dieses Haus.\n\nDatum geprüft 
+ mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diver
+ sity-Kalender 2027
 CATEGORIES:Christentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -128,18 +129,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:christi-himmelfahrt-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY;LANGUAGE=de:Christi Himmelfahrt
 DESCRIPTION;LANGUAGE=de:Am 40. Tag der Osterzeit kehrte Jesus nach biblisch
- er Erzählung zu Gott zurück. Katholische Gemeinden ziehen betend durch d
- ie Felder\, evangelische feiern den Gottesdienst gern im Freien. Dass am s
- elben Tag Vatertag gefeiert wird\, ist eine weltliche Gewohnheit in Deutsc
- hland.\n\nDatum geprüft mit: Wikipedia\, Date of Easter\; Stadt Dortmund\
- , Interkultureller Kalender 2027
+ er Erzählung zu Gott zurück. In den Tagen davor ziehen viele katholische
+  Gemeinden betend durch die Felder\, evangelische feiern den Gottesdienst 
+ gern im Freien. Dass am selben Tag Vatertag gefeiert wird\, ist eine weltl
+ iche Gewohnheit in Deutschland.\n\nDatum geprüft mit: Wikipedia\, Date of
+  Easter\; Stadt Dortmund\, Interkultureller Kalender 2027
 CATEGORIES:Christentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -185,18 +186,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:mariae-himmelfahrt-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY;LANGUAGE=de:Mariä Himmelfahrt
 DESCRIPTION;LANGUAGE=de:Katholiken feiern\, dass Maria mit Leib und Seele i
  n den Himmel aufgenommen wurde. Zum Tag gehören Sträuße aus Heilkräute
- rn\, die in der Kirche gesegnet werden und das Haus schützen sollen. In v
- ielen Ländern Südeuropas ist es das große Sommerfest.\n\nDatum geprüft
-  mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Dive
- rsity-Kalender 2027
+ rn\, die in der Kirche gesegnet werden und das Haus schützen sollen. In m
+ anchen Ländern und Regionen ist der Tag gesetzlicher Feiertag.\n\nDatum g
+ eprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln
+ \, Diversity-Kalender 2027
 CATEGORIES:Christentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -204,18 +205,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:erntedank-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
 SUMMARY;LANGUAGE=de:Erntedankfest
 DESCRIPTION;LANGUAGE=de:Vor dem Altar liegen Brot\, Obst\, Gemüse und Ähr
- en. Gemeinden danken für die Ernte und geben die Gaben danach oft an Tafe
- ln oder Hilfseinrichtungen weiter. In Deutschland ist der erste Sonntag im
-  Oktober üblich.\n\nZum Datum: Einzelne Gemeinden wählen einen anderen S
- onntag.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 
- 2027\; Stadt Köln\, Diversity-Kalender 2027
+ en. Gemeinden danken für die Ernte und geben die Gaben danach mancherorts
+  an Bedürftige oder Hilfseinrichtungen weiter. In Deutschland ist der ers
+ te Sonntag im Oktober üblich.\n\nZum Datum: Einzelne Gemeinden wählen ei
+ nen anderen Sonntag.\n\nDatum geprüft mit: Stadt Dortmund\, Interkulturel
+ ler Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Christentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -242,17 +243,17 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:allerheiligen-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY;LANGUAGE=de:Allerheiligen
 DESCRIPTION;LANGUAGE=de:Katholiken gedenken aller Heiligen\, auch der unbek
  annten. Viele Familien besuchen schon an diesem Tag die Gräber\, schmück
- en sie mit Gestecken und zünden rote Grablichter an. In mehreren Bundesl
- ändern ist es ein stiller Feiertag.\n\nDatum geprüft mit: Stadt Dortmund
- \, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+ en sie mit Gestecken und zünden Grablichter an. In mehreren Bundesländer
+ n ist es ein stiller Feiertag.\n\nDatum geprüft mit: Stadt Dortmund\, Int
+ erkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Christentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -260,18 +261,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:allerseelen-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271103
 SUMMARY;LANGUAGE=de:Allerseelen
 DESCRIPTION;LANGUAGE=de:Am Tag nach Allerheiligen betet die katholische Kir
  che für die Verstorbenen. Gräber werden gesegnet\, Namen der Toten des J
- ahres verlesen. In manchen Gegenden backt man Seelen oder Seelenzöpfe\, d
- ie früher an Kinder und Arme verschenkt wurden.\n\nDatum geprüft mit: St
- adt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Ka
- lender 2027
+ ahres verlesen. In manchen Gegenden backt man Seelen oder Seelenzöpfe\, m
+ it denen früher Patenkinder und Arme beschenkt wurden.\n\nDatum geprüft 
+ mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diver
+ sity-Kalender 2027
 CATEGORIES:Christentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

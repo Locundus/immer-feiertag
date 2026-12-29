@@ -14,20 +14,21 @@ X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#FF7A00
 BEGIN:VEVENT
 UID:makar-sankranti-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY;LANGUAGE=de:Makar Sankranti und Pongal
 DESCRIPTION;LANGUAGE=de:Die Sonne tritt nach indischer Rechnung in das Zeic
- hen Steinbock\, die Tage werden spürbar länger. Im Norden lässt man Dra
- chen steigen und verschenkt Süßes aus Sesam und Rohzucker. In Tamil Nadu
-  heißt das Erntefest Pongal: Frischer Reis kocht mit Milch auf\, bis er 
- über den Topfrand quillt\, als Zeichen für Fülle.\n\nZum Datum: Manche 
- Kalender nennen den 14. Januar. In Tamil Nadu dauert Pongal mehrere Tage.\
- n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; St
- adt Dortmund\, Interkultureller Kalender 2027
+ hen Steinbock\, damit beginnt die Zeit der länger werdenden Tage. In viel
+ en Gegenden\, besonders in Gujarat\, lässt man Drachen steigen und versch
+ enkt Süßes aus Sesam und Rohzucker. In Tamil Nadu heißt das Erntefest P
+ ongal: Frischer Reis kocht mit Milch auf\, bis er über den Topfrand quill
+ t\, begleitet vom Ruf Pongalo Pongal.\n\nZum Datum: Manche Kalender nennen
+  den 14. Januar. In Tamil Nadu dauert Pongal mehrere Tage.\n\nDatum geprü
+ ft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Stadt Dortmund\, 
+ Interkultureller Kalender 2027
 CATEGORIES:Hinduismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -159,20 +160,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:rath-yatra-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY;LANGUAGE=de:Rath Yatra\, Wagenfest von Puri
 DESCRIPTION;LANGUAGE=de:In Puri an der indischen Ostküste verlassen Jagann
  ath\, sein Bruder Balabhadra und seine Schwester Subhadra ihren Tempel. Me
  nschenmengen ziehen die drei gewaltigen Holzwagen an Seilen durch die Stad
- t. So kommen die Götter auch zu denen\, die den Tempel sonst nicht betret
- en. Umzüge gibt es inzwischen in vielen Ländern.\n\nZum Datum: Umzüge a
- ußerhalb Indiens finden oft an einem anderen Tag im Sommer statt.\n\nDatu
- m geprüft mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panc
- hang\, Hindukalender 2027 (Berlin)
+ t. So können auch Menschen sie sehen\, die den Tempel nicht betreten dür
+ fen\, etwa Nichthindus. Umzüge gibt es inzwischen in vielen Ländern.\n\n
+ Zum Datum: Umzüge außerhalb Indiens finden oft an einem anderen Tag im S
+ ommer statt.\n\nDatum geprüft mit: Drik Panchang\, Hindukalender 2027 (Ne
+ u-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
 CATEGORIES:Hinduismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -199,19 +200,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:raksha-bandhan-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY;LANGUAGE=de:Raksha Bandhan
 DESCRIPTION;LANGUAGE=de:Schwestern binden ihren Brüdern ein geschmücktes 
- Band ums Handgelenk\, das Rakhi. Es steht für Zuneigung und den Wunsch na
- ch Schutz\, der Bruder antwortet mit einem Geschenk und seinem Versprechen
- . Das Band knüpft man auch unter Cousins\, Freunden und Nachbarn\, und vi
- ele Familien verstehen den Schutz heute als gegenseitig.\n\nDatum geprüft
-  mit: Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hin
- dukalender 2027 (Berlin)\; Stadt Köln\, Diversity-Kalender 2027
+ Band ums Handgelenk\, das Rakhi. Es steht für Zuneigung und gegenseitige 
+ Fürsorge\, der Bruder antwortet mit einem Geschenk. Heute knüpft man das
+  Band auch unter Schwestern\, Cousins und Freunden.\n\nDatum geprüft mit:
+  Drik Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukal
+ ender 2027 (Berlin)\; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Hinduismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -219,20 +219,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:janmashtami-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY;LANGUAGE=de:Krishna Janmashtami
 DESCRIPTION;LANGUAGE=de:Krishna soll um Mitternacht geboren sein\, deshalb 
  gipfelt das Fest in der Nacht. Viele fasten bis dahin\, singen und schauke
  ln eine kleine Krishna-Figur in der Wiege. In Maharashtra bilden junge Leu
- te Menschentürme\, um einen hoch aufgehängten Topf mit Quark zu zerschla
- gen\, in Anlehnung an Krishnas Streiche als Kind.\n\nZum Datum: Manche Gem
- einden feiern einen Tag später.\n\nDatum geprüft mit: Drik Panchang\, Hi
- ndukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
- \; Stadt Dortmund\, Interkultureller Kalender 2027
+ te Menschentürme\, um einen hoch aufgehängten Topf mit Joghurt oder Butt
+ er zu zerschlagen\, in Anlehnung an Krishnas Streiche als Kind.\n\nZum Dat
+ um: Manche Gemeinden feiern einen Tag später.\n\nDatum geprüft mit: Drik
+  Panchang\, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender
+  2027 (Berlin)\; Stadt Dortmund\, Interkultureller Kalender 2027
 CATEGORIES:Hinduismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -262,19 +262,19 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:onam-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY;LANGUAGE=de:Onam
 DESCRIPTION;LANGUAGE=de:Kerala feiert die Ernte und die jährliche Heimkehr
-  des sagenhaften Königs Mahabali\, unter dem alle Menschen gleich gewesen
-  sein sollen. Vor den Türen entstehen Teppiche aus Blüten\, auf Bananenb
- lättern wird ein Festessen mit vielen kleinen Gerichten serviert. Auf dem
-  Wasser treten lange Schlangenboote gegeneinander an. Viele feiern unabhä
- ngig von ihrer Religion mit.\n\nDatum geprüft mit: Drik Panchang\, Hinduk
- alender 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
+  des sagenhaften Königs Mahabali\, der als gütiger Herrscher in Erinneru
+ ng ist. Vor den Türen entstehen Teppiche aus Blüten\, auf Bananenblätte
+ rn wird ein Festessen mit vielen kleinen Gerichten serviert. Auf dem Wasse
+ r treten lange Schlangenboote gegeneinander an. Viele feiern unabhängig v
+ on ihrer Religion mit.\n\nDatum geprüft mit: Drik Panchang\, Hindukalende
+ r 2027 (Neu-Delhi)\; Drik Panchang\, Hindukalender 2027 (Berlin)
 CATEGORIES:Hinduismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -322,9 +322,9 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:karva-chauth-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
 SUMMARY;LANGUAGE=de:Karva Chauth
@@ -336,12 +336,13 @@ DESCRIPTION;LANGUAGE=de:Vor allem in Nord- und Westindien fasten verheirate
  hören die Geschichte des Tages. Geht der Mond auf\, sehen sie ihn durch e
  in Sieb an\, bringen ihm Wasser dar und bekommen vom Mann den ersten Schlu
  ck. Karva ist der kleine Tonkrug\, Chauth der vierte Tag nach Vollmond. He
- ute fasten manche Männer mit\, andere sehen den Brauch wegen seines Fraue
- nbildes kritisch.\n\nZum Datum: Entscheidend ist der Mondaufgang am eigene
- n Ort: in Neu-Delhi gegen 19:35 Uhr\, in Berlin rechnerisch gegen 19:57 Uh
- r Sommerzeit. Einzelne indische Kalender nennen den 19. Oktober.\n\nDatum 
- geprüft mit: Drik Panchang\, Karwa Chauth 2027\; Wikipedia\, Karva Chauth
- \; Drik Panchang\, Hindukalender 2027 (Berlin)
+ ute fasten manche Männer mit\, manche kritisieren den Brauch wegen seines
+  Frauenbildes\, andere verteidigen ihn als eigene Entscheidung der Frauen.
+ \n\nZum Datum: Entscheidend ist der Mondaufgang am eigenen Ort: in Neu-Del
+ hi gegen 19:35 Uhr\, in Berlin rechnerisch gegen 19:57 Uhr Sommerzeit. Ein
+ zelne indische Kalender nennen den 19. Oktober.\n\nDatum geprüft mit: Dri
+ k Panchang\, Karwa Chauth 2027\; Wikipedia\, Karva Chauth\; Drik Panchang\
+ , Hindukalender 2027 (Berlin)
 CATEGORIES:Hinduismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -349,23 +350,24 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:diwali-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY;LANGUAGE=de:Diwali
 DESCRIPTION;LANGUAGE=de:In der dunklen Neumondnacht stehen Öllampen in Fen
  stern\, auf Treppen und an Wegen. Sie begrüßen Lakshmi\, die Göttin des
-  Wohlstands\, und erinnern vielerorts an Ramas Heimkehr aus dem Exil. Vorh
- er wird gründlich geputzt\, dann gibt es neue Kleidung\, Süßigkeiten\, 
- Besuche und oft Feuerwerk. Rund um den Haupttag dauert das Lichterfest in 
- Indien fünf Tage\, vom 27. bis 31. Oktober.\n\nZum Datum: Für Berlin nen
- nt Drik Panchang den 28. Oktober\, weil der Neumondtag hier schon am Nachm
- ittag des 29. endet. Viele Familien richten sich trotzdem nach Indien. Im 
- Zweifel die Gemeinde vor Ort fragen.\n\nDatum geprüft mit: Drik Panchang\
- , Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 2027 (Berlin)\; 
- Stadt Dortmund\, Interkultureller Kalender 2027
+  Wohlstands\, und erinnern vielerorts an Ramas Heimkehr aus dem Exil. In B
+ engalen und anderen Teilen Ostindiens gilt die Nacht der Göttin Kali. Vor
+ her wird gründlich geputzt\, dann gibt es neue Kleidung\, Süßigkeiten\,
+  Besuche und oft Feuerwerk. Rund um den Haupttag dauert das Lichterfest in
+  Indien fünf Tage\, vom 27. bis 31. Oktober.\n\nZum Datum: Für Berlin ne
+ nnt Drik Panchang den 28. Oktober\, weil der Neumondtag hier schon am Nach
+ mittag des 29. endet. Viele Familien richten sich trotzdem nach Indien. Im
+  Zweifel die Gemeinde vor Ort fragen.\n\nDatum geprüft mit: Drik Panchang
+ \, Hindukalender 2027 (Neu-Delhi)\; Drik Panchang\, Diwali 2027 (Berlin)\;
+  Stadt Dortmund\, Interkultureller Kalender 2027
 CATEGORIES:Hinduismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

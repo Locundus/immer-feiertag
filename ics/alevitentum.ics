@@ -14,20 +14,19 @@ X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#FF7EB6
 BEGIN:VEVENT
 UID:hizir-fasten-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270212
 SUMMARY;LANGUAGE=de:Hızır-Fasten
 DESCRIPTION;LANGUAGE=de:Drei Tage im Winter fasten viele Aleviten zu Ehren 
- von Hızır\, dem Helfer\, der Menschen in Not beisteht und unerkannt an d
- ie Tür klopfen kann. Deshalb wird niemand abgewiesen. Zum Abschluss teilt
-  man Speisen\, darunter Kavut aus geröstetem Getreide\, und versammelt si
- ch zum Cem\, dem gemeinsamen Gottesdienst.\n\nZum Datum: Je nach Herkunfts
- region fasten Familien in einer anderen Woche zwischen Januar und März.\n
- \nDatum geprüft mit: Stadt Dortmund\, Interkultureller Kalender 2027\; St
- adt Köln\, Diversity-Kalender 2027
+ von Hızır\, dem Helfer\, der Menschen in Not beisteht und ihnen unerkann
+ t begegnen kann. Zum Abschluss teilt man Speisen\, darunter Kavut aus Weiz
+ en\, und versammelt sich zum Cem\, dem gemeinsamen Gottesdienst.\n\nZum Da
+ tum: Je nach Herkunftsregion fasten Familien in einer anderen Woche zwisch
+ en Januar und März.\n\nDatum geprüft mit: Stadt Dortmund\, Interkulturel
+ ler Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Alevitentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -35,18 +34,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:sultan-nevruz-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY;LANGUAGE=de:Nevruz\, Geburtstag des heiligen Ali
 DESCRIPTION;LANGUAGE=de:Zum Frühlingsanfang feiern Aleviten zugleich die G
- eburt Alis\, des Schwiegersohns des Propheten Mohammed\, der für sie eine
-  zentrale Rolle spielt. In den Cem-Häusern wird gemeinsam gebetet\, gesun
- gen und Saz gespielt\, die Langhalslaute. Frauen und Männer drehen sich d
- abei im Semah.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultureller Ka
- lender 2027\; Stadt Köln\, Diversity-Kalender 2027
+ eburt Alis\, des Vetters und Schwiegersohns des Propheten Mohammed\, der f
+ ür sie eine zentrale Rolle spielt. In den Cem-Häusern wird gemeinsam geb
+ etet\, gesungen und Saz gespielt\, die Langhalslaute. Frauen und Männer d
+ rehen sich dabei im Semah.\n\nDatum geprüft mit: Stadt Dortmund\, Interku
+ ltureller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Alevitentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -96,21 +95,22 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:asure-1449@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY;LANGUAGE=de:Aşure-Tag
 DESCRIPTION;LANGUAGE=de:Nach dem Muharrem-Fasten kochen Familien Aşure\, e
- ine süße Speise aus vielen Zutaten\, meist zwölf: Weizen\, Bohnen\, Kic
- hererbsen\, getrocknete Früchte\, Nüsse. Sie wird an Nachbarn verteilt\,
-  ganz gleich\, woran diese glauben. Aleviten danken damit für das Überle
- ben von Zeynel Abidin\, Hüseyins Sohn.\n\nZum Datum: Vorausberechnetes Da
- tum. Je nach Mondsichtung\, Land und Gemeinde kann es einen Tag früher od
- er später sein. Kann um einen Tag abweichen.\n\nDatum geprüft mit: Stadt
-  Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Kalen
- der 2027
+ ine süße Speise aus zwölf Zutaten\, zum Beispiel Weizen\, Bohnen\, Kich
+ ererbsen\, getrocknete Früchte\, Nüsse. Sie wird an Nachbarn verteilt\, 
+ ganz gleich\, woran diese glauben. Aleviten danken damit für das Überleb
+ en von Zeynel Abidin\, Hüseyins Sohn\, der während der Schlacht krank wa
+ r.\n\nZum Datum: Vorausberechnetes Datum. Je nach Mondsichtung\, Land und 
+ Gemeinde kann es einen Tag früher oder später sein. Kann um einen Tag ab
+ weichen\, einzelne Kalender nennen den 17. Juni.\n\nDatum geprüft mit: St
+ adt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diversity-Ka
+ lender 2027
 CATEGORIES:Alevitentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -118,18 +118,18 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:haci-bektas-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20270819
 SUMMARY;LANGUAGE=de:Gedenken an Hacı Bektaş Veli
 DESCRIPTION;LANGUAGE=de:Der Mystiker Hacı Bektaş Veli lebte im 13. Jahrhu
- ndert in Anatolien und lehrte Toleranz\, Bildung auch für Frauen und Güt
- e im Alltag. An seinem Grab in der Stadt Hacıbektaş treffen sich jedes J
- ahr sehr viele Menschen zu Cem\, Musik und Gesprächen.\n\nDatum geprüft 
- mit: Stadt Dortmund\, Interkultureller Kalender 2027\; Stadt Köln\, Diver
- sity-Kalender 2027
+ ndert in Anatolien. Aleviten verehren ihn als Lehrer und Wegbereiter ihres
+  Glaubens und verbinden mit ihm Bildung und Toleranz. An seinem Grab in de
+ r Stadt Hacıbektaş treffen sich jedes Jahr sehr viele Menschen zu Cem\, 
+ Musik und Gesprächen.\n\nDatum geprüft mit: Stadt Dortmund\, Interkultur
+ eller Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Alevitentum
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

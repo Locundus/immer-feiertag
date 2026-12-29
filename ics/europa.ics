@@ -53,6 +53,25 @@ TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
+UID:martisor-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY;LANGUAGE=de:Mărțișor und Baba Marta (Rumänien\, Bulgarien)
+DESCRIPTION;LANGUAGE=de:Zum Frühlingsbeginn verschenkt man in Rumänien\, 
+ Moldau\, Bulgarien und Nordmazedonien kleine Anhänger oder Armbänder aus
+  rot-weißer Schnur. Sie sollen Gesundheit und Glück bringen. Vielerorts 
+ trägt man sie\, bis man den ersten blühenden Baum\, einen Storch oder ei
+ ne Schwalbe sieht\, dann bindet man sie an einen Zweig.\n\nDatum geprüft 
+ mit: Wikipedia\, Mărțișor\; Wikipedia\, Martenitsa
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
 UID:st-patrick-2027@feste-der-kulturen
 DTSTAMP:20261229T153610Z
 LAST-MODIFIED:20261229T153610Z
@@ -73,9 +92,9 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:walpurgisnacht-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195301Z
+LAST-MODIFIED:20261229T195301Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY;LANGUAGE=de:Walpurgisnacht
@@ -83,8 +102,8 @@ DESCRIPTION;LANGUAGE=de:In der Nacht zum 1. Mai sollen sich die Hexen auf d
  em Blocksberg treffen\, dem Brocken im Harz. Dort wird bis heute verkleide
  t gefeiert. Benannt ist die Nacht ausgerechnet nach einer Heiligen\, der 
  Äbtissin Walburga. In Schweden begrüßt man an diesem Abend mit großen 
- Feuern und Chorgesang den Frühling\, anderswo stellt man Maibäume auf.\n
- \nDatum geprüft mit: Stadt Köln\, Diversity-Kalender 2027
+ Feuern und Chorgesang den Frühling.\n\nDatum geprüft mit: Stadt Köln\, 
+ Diversity-Kalender 2027
 CATEGORIES:Europäische Bräuche
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -125,6 +144,25 @@ DESCRIPTION;LANGUAGE=de:Kinder ziehen mit Laternen durch die Straßen\, vor
  hr\, daher kommen Martinsgans und Weckmann. Im Rheinland beginnt zugleich 
  die Karnevalszeit.\n\nDatum geprüft mit: Stadt Dortmund\, Interkulturelle
  r Kalender 2027\; Stadt Köln\, Diversity-Kalender 2027
+CATEGORIES:Europäische Bräuche
+CLASS:PUBLIC
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:lucia-2027@feste-der-kulturen
+DTSTAMP:20261229T195339Z
+LAST-MODIFIED:20261229T195339Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY;LANGUAGE=de:Luciafest (Schweden)
+DESCRIPTION;LANGUAGE=de:Ein Mädchen im weißen Kleid mit rotem Band und ei
+ nem Kranz aus Lichtern führt singend einen Umzug an. Dazu gibt es Safrang
+ ebäck. Gefeiert wird auch in Norwegen\, Dänemark und Finnland. Lucia von
+  Syrakus war eine christliche Märtyrerin\, ihr Name ist mit dem Wort für
+  Licht verwandt. Im alten Kalender fiel ihr Tag in die Zeit der längsten 
+ Nacht.\n\nDatum geprüft mit: Wikipedia\, Saint Lucy’s Day
 CATEGORIES:Europäische Bräuche
 CLASS:PUBLIC
 TRANSP:TRANSPARENT

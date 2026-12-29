@@ -14,19 +14,20 @@ X-PUBLISHED-TTL:P1D
 X-APPLE-CALENDAR-COLOR:#35B6E6
 BEGIN:VEVENT
 UID:guru-gobind-singh-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY;LANGUAGE=de:Geburtstag von Guru Gobind Singh
 DESCRIPTION;LANGUAGE=de:Der zehnte Guru gründete 1699 die Khalsa\, die Gem
- einschaft der getauften Sikhs\, und bestimmte die heilige Schrift zu seine
- m Nachfolger. Er war Dichter und Heerführer. Im Gurdwara\, dem Gebetshaus
-  der Sikhs\, wird aus der Schrift gelesen und gesungen\, danach essen alle
-  gemeinsam.\n\nZum Datum: Nach dem festen Nanakshahi-Kalender feiern manch
- e Gemeinden am 5. Januar.\n\nDatum geprüft mit: University of Southern Ca
- lifornia\, Sikh Holy Days\; Stadt Köln\, Diversity-Kalender 2027
+ einschaft der eingeweihten Sikhs\, und bestimmte die heilige Schrift\, den
+  Guru Granth Sahib\, zum ewigen Guru. Er war Dichter\, Denker und Heerfüh
+ rer. Im Gurdwara\, dem Gebetshaus der Sikhs\, wird aus der Schrift gelesen
+  und gesungen\, danach essen alle gemeinsam.\n\nZum Datum: Nach dem festen
+  Nanakshahi-Kalender feiern manche Gemeinden am 5. Januar.\n\nDatum geprü
+ ft mit: University of Southern California\, Sikh Holy Days\; Stadt Köln\,
+  Diversity-Kalender 2027
 CATEGORIES:Sikhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -53,21 +54,21 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:vaisakhi-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY;LANGUAGE=de:Vaisakhi
 DESCRIPTION;LANGUAGE=de:Im Punjab ist es das Fest der Weizenernte. Für Sik
- hs ist es vor allem der Gründungstag der Khalsa: 1699 taufte Guru Gobind 
+ hs ist es vor allem der Gründungstag der Khalsa: 1699 weihte Guru Gobind 
  Singh die ersten fünf Mitglieder\, die ihr Leben für den Glauben geben w
- ollten. Gemeinden ziehen singend durch die Straßen\, erneuern den Stoff a
- m Fahnenmast des Gurdwaras und verteilen Essen an alle.\n\nZum Datum: Manc
- he Kalender nennen den 13. April. Umzüge in Deutschland finden oft an ein
- em Wochenende danach statt.\n\nDatum geprüft mit: University of Southern 
- California\, Sikh Holy Days\; Stadt Dortmund\, Interkultureller Kalender 2
- 027\; Stadt Köln\, Diversity-Kalender 2027
+ ollten. Gemeinden ziehen singend durch die Straßen\, hissen am Gurdwara d
+ ie Fahne Nishan Sahib und verteilen Essen an alle.\n\nZum Datum: Manche Ka
+ lender nennen den 13. April. Umzüge in Deutschland finden oft an einem Wo
+ chenende danach statt.\n\nDatum geprüft mit: University of Southern Calif
+ ornia\, Sikh Holy Days\; Stadt Dortmund\, Interkultureller Kalender 2027\;
+  Stadt Köln\, Diversity-Kalender 2027
 CATEGORIES:Sikhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -75,19 +76,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:guru-arjan-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY;LANGUAGE=de:Märtyrertod von Guru Arjan
 DESCRIPTION;LANGUAGE=de:Der fünfte Guru stellte die heilige Schrift der Si
- khs zusammen und ließ den Goldenen Tempel in Amritsar vollenden. 1606 sta
- rb er in Lahore nach Folter in der Haft des Mogulherrschers. Weil er in de
- r größten Sommerhitze litt\, verteilen Sikhs an diesem Tag kühle\, sü
- ße Getränke an alle\, die vorbeikommen.\n\nZum Datum: Nach anderer Kalen
- dertradition liegt der Gedenktag an einem anderen Tag im Mai oder Juni.\n\
- nDatum geprüft mit: University of Southern California\, Sikh Holy Days
+ khs zusammen und ließ den Goldenen Tempel in Amritsar vollenden. 1606 wur
+ de er in Lahore auf Befehl des Mogulkaisers Jahangir gefoltert und getöte
+ t. Weil er in der größten Sommerhitze litt\, verteilen Sikhs an diesem T
+ ag kühle\, süße Getränke an alle\, die vorbeikommen.\n\nZum Datum: Nac
+ h anderer Kalendertradition liegt der Gedenktag an einem anderen Tag im Ma
+ i oder Juni.\n\nDatum geprüft mit: University of Southern California\, Si
+ kh Holy Days
 CATEGORIES:Sikhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -116,20 +118,20 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:bandi-chhor-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY;LANGUAGE=de:Bandi Chhor Divas
 DESCRIPTION;LANGUAGE=de:Der Tag der Befreiung: Guru Hargobind durfte die Fe
  stung Gwalior verlassen\, wollte aber nicht ohne 52 gefangene Fürsten geh
- en. Er durfte so viele mitnehmen\, wie seinen Umhang fassen konnten\, und 
- ließ sich einen mit 52 Zipfeln nähen. Der Goldene Tempel wird dafür fes
- tlich beleuchtet\, zur selben Zeit wie zu Diwali.\n\nZum Datum: Folgt dem 
- Diwali-Termin und kann in Europa auf den 28. Oktober fallen.\n\nDatum gepr
- üft mit: University of Southern California\, Sikh Holy Days\; Drik Pancha
- ng\, Hindukalender 2027 (Neu-Delhi)
+ en. Der Überlieferung nach durfte er alle mitnehmen\, die sich an seinem 
+ Umhang festhalten konnten\, und trug deshalb einen mit 52 Bändern. Der Go
+ ldene Tempel wird dafür festlich beleuchtet\, zur selben Zeit wie zu Diwa
+ li.\n\nZum Datum: Folgt dem Diwali-Termin und kann in Europa auf den 28. O
+ ktober fallen.\n\nDatum geprüft mit: University of Southern California\, 
+ Sikh Holy Days\; Drik Panchang\, Hindukalender 2027 (Neu-Delhi)
 CATEGORIES:Sikhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
@@ -137,21 +139,21 @@ X-MICROSOFT-CDO-BUSYSTATUS:FREE
 END:VEVENT
 BEGIN:VEVENT
 UID:guru-nanak-2027@feste-der-kulturen
-DTSTAMP:20261229T153610Z
-LAST-MODIFIED:20261229T153610Z
-SEQUENCE:0
+DTSTAMP:20261229T195259Z
+LAST-MODIFIED:20261229T195259Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
 SUMMARY;LANGUAGE=de:Geburtstag von Guru Nanak
-DESCRIPTION;LANGUAGE=de:Guru Nanak begründete im 15. Jahrhundert den Sikhi
- smus und lehrte einen einzigen Gott\, ehrliche Arbeit und das Teilen mit a
- nderen. Vor dem Fest wird die heilige Schrift ohne Pause vorgelesen\, rund
-  48 Stunden lang. Am Tag selbst gibt es Umzüge\, Gesang und freies Essen 
- für jeden\, der kommt.\n\nZum Datum: Folgt dem Vollmond. Für Berlin fäl
- lt der Vollmondtag Kartika Purnima rechnerisch auf den 13. November.\n\nDa
- tum geprüft mit: University of Southern California\, Sikh Holy Days\; Sta
- dt Köln\, Diversity-Kalender 2027\; Drik Panchang\, Hindukalender 2027 (B
- erlin)
+DESCRIPTION;LANGUAGE=de:Guru Nanak wurde 1469 geboren\, begründete den Sik
+ hismus und lehrte einen einzigen Gott\, ehrliche Arbeit und das Teilen mit
+  anderen. Vor dem Fest wird die heilige Schrift ohne Pause vorgelesen\, ru
+ nd 48 Stunden lang. Am Tag selbst gibt es Umzüge\, Gesang und freies Esse
+ n für jeden\, der kommt.\n\nZum Datum: Folgt dem Vollmond. Für Berlin f
+ ällt der Vollmondtag Kartika Purnima rechnerisch auf den 13. November.\n\
+ nDatum geprüft mit: University of Southern California\, Sikh Holy Days\; 
+ Stadt Köln\, Diversity-Kalender 2027\; Drik Panchang\, Hindukalender 2027
+  (Berlin)
 CATEGORIES:Sikhismus
 CLASS:PUBLIC
 TRANSP:TRANSPARENT
